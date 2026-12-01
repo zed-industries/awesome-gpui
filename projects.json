@@ -122,6 +122,14 @@
       "description": "A native desktop app for working with multiple AI coding agents, with keyboard controls, an embedded terminal, and Neovim."
     },
     {
+      "name": "Ferris IDEA",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/DamienDrash/ferris-idea",
+      "image": "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/packaging/icons/linux/hicolor/scalable/apps/ferris-idea.svg",
+      "description": "An open-source IDE in Rust with a built-in SQL client, where more than 300 of its operations are MCP tools for the AI agent you bring."
+    },
+    {
       "name": "FluxDB",
       "category": "Apps",
       "subcategory": "Developer Tools",
