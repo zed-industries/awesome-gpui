@@ -997,6 +997,14 @@
       "description": "A notepad calculator for Windows, built with Rust and GPUI: type maths in plain text with units, live currencies, percentages and variables, and see each answer as you type."
     },
     {
+      "name": "Tarn",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/Quavon-dev/tarn-browser",
+      "image": "https://raw.githubusercontent.com/Quavon-dev/tarn-browser/main/docs/media/icon.png",
+      "description": "An open-source web browser for macOS, Windows and Linux with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking. GPUI draws its macOS and Windows interface."
+    },
+    {
       "name": "Traydex",
       "category": "Apps",
       "subcategory": "Productivity",
