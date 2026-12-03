@@ -1029,6 +1029,14 @@
       "description": "A Markdown daily journal with WYSIWYG and raw-Markdown editing — wiki-linked pages, embedded PDFs, Mermaid diagrams, whiteboards, and LaTeX math, on macOS, Windows, and Linux."
     },
     {
+      "name": "Arcade Music Editor",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/faithleysath/arcade-music-editor",
+      "image": "https://raw.githubusercontent.com/faithleysath/arcade-music-editor/main/docs/assets/logo.svg",
+      "description": "A native GPU-accelerated rhythm game chart editor for 8-key circular and 6-key hexagonal radial arcade layouts, featuring a Premiere-style waveform timeline, lock-free Symphonia/cpal audio engine, built-in Tap and automatic BPM analyzer, and atomic .arcproj archives."
+    },
+    {
       "name": "Cadence",
       "category": "Apps",
       "subcategory": "Media",
