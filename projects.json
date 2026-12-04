@@ -1314,6 +1314,14 @@
       "description": "A fast native Linux system monitor with live CPU, memory, network, disk, GPU, sensors, and process management."
     },
     {
+      "name": "starlink-tray",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/DFanso/starlink-tray",
+      "image": "https://raw.githubusercontent.com/DFanso/starlink-tray/main/docs/popup-dark.png",
+      "description": "A tray and menu-bar app for Starlink: data usage for the billing cycle, live dish stats, per-hop packet-loss diagnostics, speed tests and a sky view of the satellites overhead."
+    },
+    {
       "name": "sysman",
       "category": "Apps",
       "subcategory": "System Utilities",
