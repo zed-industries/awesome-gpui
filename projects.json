@@ -1061,6 +1061,14 @@
       "description": "An open-source digital audio workstation with Native GPUI, React WebUI, Rust DSP, and native plugin hosting."
     },
     {
+      "name": "Handpic",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/minodisk/handpic",
+      "image": "https://raw.githubusercontent.com/minodisk/handpic/main/crates/app/icons/128x128@2x.png",
+      "description": "A fast, cross-platform culling app for RAW photos: pages through embedded previews, flags the sharpest frame of each burst, and writes stars, picks and color labels to sidecars without touching the RAW."
+    },
+    {
       "name": "Heronite",
       "category": "Apps",
       "subcategory": "Media",
