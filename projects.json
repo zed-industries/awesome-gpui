@@ -1013,6 +1013,14 @@
       "description": "A minimalist, fast CSV viewer and editor for macOS, with sorting, filtering, drag-to-reorder rows and columns, and precise diagnostics for malformed files."
     },
     {
+      "name": "Skald",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/icebit-no/skald",
+      "image": "https://raw.githubusercontent.com/icebit-no/skald/main/assets/icon/app-icon-256.png",
+      "description": "Norwegian push-to-talk dictation for macOS, Windows and Linux: hold a key, speak, and the text is inserted where the cursor is, in bokmål or nynorsk, transcribed on the machine with the National Library of Norway's speech models."
+    },
+    {
       "name": "Skwir",
       "category": "Apps",
       "subcategory": "Productivity",
