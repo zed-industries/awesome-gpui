@@ -1316,6 +1316,14 @@
       "description": "A Bluetooth manager for Linux that talks to BlueZ over D-Bus: pairing, connections, battery, and volume and audio profiles for headphones."
     },
     {
+      "name": "Clickless",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/smresponsibilities/clickless",
+      "image": "https://raw.githubusercontent.com/smresponsibilities/clickless/main/assets/icons/generated/app-1024.png",
+      "description": "A keyboard-driven pointer controller with recursive two-letter target grids, Vi-style H/J/K/L movement and low-level OS event hooks. Built in Rust with a GPUI settings and practice UI; Windows primary, Linux and macOS backends experimental."
+    },
+    {
       "name": "clp",
       "category": "Apps",
       "subcategory": "System Utilities",
