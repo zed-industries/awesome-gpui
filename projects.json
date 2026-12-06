@@ -1276,6 +1276,14 @@
       "description": "A powerful screenshot manager for Windows."
     },
     {
+      "name": "SwatCast",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://swatcast.com/",
+      "image": "https://swatcast.com/logo.png",
+      "description": "A fast podcast app for Mac with bookmarks, playlists and on-device AI"
+    },
+    {
       "name": "Tayf",
       "category": "Apps",
       "subcategory": "Media",
