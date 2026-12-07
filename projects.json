@@ -1189,6 +1189,14 @@
       "description": "An environment for programmatically animating images, videos, and slideshows in the Monocurl language."
     },
     {
+      "name": "Open Photo AI",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/vegidio/open-photo-ai",
+      "image": "https://raw.githubusercontent.com/vegidio/open-photo-ai/main/docs/assets/icon.avif",
+      "description": "An open-source AI photo editor that runs local models for upscaling, denoising, sharpening, face recovery, colorization, light and color adjustment, and object removal."
+    },
+    {
       "name": "opencut",
       "category": "Apps",
       "subcategory": "Media",
