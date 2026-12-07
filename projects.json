@@ -273,6 +273,14 @@
       "description": "A Windows database client for MySQL/MariaDB, PostgreSQL, SQLite, Redis, Oracle and SQL Server, organized like Arc: color-coded Spaces group connections and tabs, with vertical tabs and split panes. Million-row results stream into a virtualized grid, cancelling really stops the query on the server, and Production connections are read-only behind a timed unlock and audit log."
     },
     {
+      "name": "loom",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/aaen-studios/loom",
+      "image": "https://loom.rip/og.png",
+      "description": "A self-hosted app for your own AI agents (Claude Code, Codex, OpenCode and others over ACP), where agents can answer with native charts, tables, forms and small tools."
+    },
+    {
       "name": "Lumi",
       "category": "Apps",
       "subcategory": "Developer Tools",
