@@ -1,6 +1,6 @@
 ---
 name: awesome-gpui-projects
-description: Add or update projects in awesome-gpui, including categories, URLs, images, sorting, schema validation, and generated README checks. Use for any project-list maintenance in this repository.
+description: Add or update projects in awesome-gpui, including categories, URLs, images, sorting, schema validation, and generated README checks. Use for any project-list maintenance in this repository, including drafting or opening pull requests for project-list changes.
 ---
 
 # Awesome GPUI Projects
