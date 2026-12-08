@@ -26,3 +26,7 @@ uv run scripts/generate_readme.py
 ```
 
 Review the generated `README.md` locally, confirm metadata changes are expected, then run `git restore README.md` before committing. The post-merge workflow updates it. Confirm sorting changed only placement and GitHub redirects use canonical URLs. Never commit `.env` or generated Python bytecode.
+
+## Opening a PR
+
+Follow `.github/pull_request_template.md` for the title and body, including when opening a PR with `gh`. Only check off steps you’ve completed. An optional screenshot or demo GIF in the PR body is separate from the `image` field in `projects.json`.
