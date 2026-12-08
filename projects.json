@@ -1660,6 +1660,13 @@
       "description": "shadcn/ui-style components for GPUI that you copy into your app with `cargo hyuskui add`, including charts, a data table and blocks, with live WebAssembly previews at [ui.hyuskui.com](https://ui.hyuskui.com)."
     },
     {
+      "name": "Oxyn",
+      "category": "Libraries",
+      "url": "https://github.com/ismailqureshi72/Oxyn",
+      "image": "https://raw.githubusercontent.com/ismailqureshi72/Oxyn/main/site/public/brand/icon-512.png",
+      "description": "Agent UI components for GPUI and Dioxus: composers, thinking states, tool calls, approvals and diffs, with a CLI and MCP server to add them to your app. Docs at [oxynui.com](https://oxynui.com)."
+    },
+    {
       "name": "plotters-gpui",
       "category": "Libraries",
       "url": "https://github.com/JakkuSakura/plotters-gpui",
