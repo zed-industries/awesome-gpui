@@ -114,6 +114,14 @@
       "description": "A multiplayer environment for coding with agents, built by the creators of Zed."
     },
     {
+      "name": "DuckLocal",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/JetSquirrel/DuckLocal",
+      "image": "https://raw.githubusercontent.com/JetSquirrel/DuckLocal/main/assets/logo.png",
+      "description": "A native desktop workspace for querying CSV, Parquet, JSON, Excel and DuckDB files with SQL, with charts, plain-text dashboards, and a headless JSON CLI for AI agents."
+    },
+    {
       "name": "Eleven",
       "category": "Apps",
       "subcategory": "Developer Tools",
