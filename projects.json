@@ -1085,6 +1085,14 @@
       "description": "An extremely fast file explorer and disk usage analyzer companion for Linux, built for the Zed ecosystem. Config, themes, icons inherited from Zed OOTB."
     },
     {
+      "name": "Zinc",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ABorakati/zinc",
+      "image": "https://raw.githubusercontent.com/ABorakati/zinc/main/gpui-rs/assets/icon.png",
+      "description": "A fast, Zotero-compatible reference manager for Windows, Linux, macOS and the browser, with a PDF reader, Word citations and sandboxed WebAssembly plugins."
+    },
+    {
       "name": "Zorite",
       "category": "Apps",
       "subcategory": "Productivity",
