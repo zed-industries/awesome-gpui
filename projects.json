@@ -1300,6 +1300,14 @@
       "description": "Music, but without the subscription."
     },
     {
+      "name": "Argus",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/Ray-lea/Argus",
+      "image": "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/logo.svg",
+      "description": "A fast, modern, information-rich Windows task manager built with Rust and GPUI."
+    },
+    {
       "name": "bandmeter",
       "category": "Apps",
       "subcategory": "System Utilities",
