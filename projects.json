@@ -1541,6 +1541,13 @@
       "description": "A struct derive macro for deriving gpui-component... components on fields."
     },
     {
+      "name": "gpui-hero",
+      "category": "Libraries",
+      "url": "https://github.com/aimen08/gpui-hero",
+      "image": "https://raw.githubusercontent.com/aimen08/gpui-hero/main/site/assets/analytics-light.png",
+      "description": "HeroUI v3-style components for GPUI: 70+ widgets plus charts, in light and dark themes, matched to heroui.com."
+    },
+    {
       "name": "gpui-hooks",
       "category": "Libraries",
       "url": "https://github.com/leset0ng/gpui-hooks",
