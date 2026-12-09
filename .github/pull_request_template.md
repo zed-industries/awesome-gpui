@@ -7,10 +7,4 @@ PR Body: [<project name>](<source repo URL, or website if the source isn't publi
 
 -->
 
-- [ ] I edited `projects.json`, not the generated `README.md`.
-- [ ] I validated and sorted the project data.
-
-<!-- Run these before checking the validation box:
-uv run check-jsonschema --schemafile projects.schema.json projects.json
-uv run scripts/sort_projects.py --check
--->
+- [ ] I followed the [contribution guide](https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md).
