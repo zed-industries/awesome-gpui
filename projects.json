@@ -925,6 +925,14 @@
       "description": "Look up words anywhere on screen, with on-device OCR, offline dictionaries, and AI-powered context."
     },
     {
+      "name": "Nimbra",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/nimbra-mail/desktop",
+      "image": "https://raw.githubusercontent.com/nimbra-mail/desktop/main/.github/assets/app-icon-512.png",
+      "description": "A fast, keyboard-first email client for macOS, Windows and Linux, with Split Inbox, snooze and reminders for Gmail, Outlook and IMAP."
+    },
+    {
       "name": "nohrs",
       "category": "Apps",
       "subcategory": "Productivity",
