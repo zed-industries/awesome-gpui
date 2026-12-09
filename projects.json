@@ -18,6 +18,14 @@
       "description": "Fast and lightweight api client."
     },
     {
+      "name": "Athas",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/athasdev/athas",
+      "image": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/logo.png",
+      "description": "A lightweight, cross-platform code editor with Git integration, AI agents, LSP support, an integrated terminal and vim keybindings."
+    },
+    {
       "name": "Bare Compare",
       "category": "Apps",
       "subcategory": "Developer Tools",
