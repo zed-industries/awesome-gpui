@@ -504,6 +504,14 @@
       "description": "A native workspace for Claude Code, Codex, OpenCode and other coding agents, with terminals, an editor, Git and browser tabs beside each chat."
     },
     {
+      "name": "sonda",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/M0Rf30/sonda",
+      "image": "https://raw.githubusercontent.com/M0Rf30/sonda/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.Sonda.svg",
+      "description": "Disassembler, decompiler, emulator and debugger for x86-64 and AArch64 ELF binaries."
+    },
+    {
       "name": "SQLly",
       "category": "Apps",
       "subcategory": "Developer Tools",
