@@ -1339,6 +1339,14 @@
       "description": "A treemap for finding and removing what fills your disk, for Omarchy."
     },
     {
+      "name": "emporio",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/M0Rf30/emporio",
+      "image": "https://raw.githubusercontent.com/M0Rf30/emporio/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.Emporio.svg",
+      "description": "Flatpak app store modelled on Bazaar: browse Flathub, install, update and manage permissions and repositories."
+    },
+    {
       "name": "Ferrite",
       "category": "Apps",
       "subcategory": "System Utilities",
