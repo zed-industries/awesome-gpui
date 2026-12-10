@@ -1,0 +1,8 @@
+{
+  "name": "Scoria",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "url": "https://github.com/ragtux/Scoria",
+  "image": "https://raw.githubusercontent.com/ragtux/Scoria/main/docs/img/scoria_v3_fixed.svg",
+  "description": "A native knowledge base in Rust and GPUI that opens Obsidian vaults unchanged — same folder, .obsidian config, Markdown dialect, canvas and base files, with no import step."
+}

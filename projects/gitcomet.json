@@ -1,0 +1,8 @@
+{
+  "name": "GitComet",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://github.com/Auto-Explore/GitComet",
+  "image": "https://raw.githubusercontent.com/Auto-Explore/GitComet/main/assets/gitcomet_logo.svg",
+  "description": "GitComet is fastest open source user interface for GIT workflows."
+}

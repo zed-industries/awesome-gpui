@@ -1,0 +1,8 @@
+{
+  "name": "Rind",
+  "category": "Apps",
+  "subcategory": "System Utilities",
+  "url": "https://github.com/ahjdzx/rind",
+  "image": "https://raw.githubusercontent.com/ahjdzx/rind/main/docs/images/icon-256.png",
+  "description": "An explainable, undoable macOS uninstaller and cleaner: every leftover comes with its evidence, and everything moves to the Trash with one-click restore."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "React Native GPUI",
+  "category": "Tooling",
+  "url": "https://github.com/nucleus-os/nucleus",
+  "description": "An out-of-tree platform for React Native desktop applications, implementing RN Fabric architecture with Rust and GPUI."
+}

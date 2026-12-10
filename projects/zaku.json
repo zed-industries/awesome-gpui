@@ -1,0 +1,8 @@
+{
+  "name": "Zaku",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://github.com/buildzaku/zaku",
+  "image": "https://raw.githubusercontent.com/buildzaku/zaku/main/crates/zaku/resources/app-icon-no-padding.png",
+  "description": "A native Rust, local-first, open-source API client engineered for speed and productivity."
+}

@@ -1,0 +1,7 @@
+{
+  "name": "gpui-video-player",
+  "category": "Libraries",
+  "url": "https://github.com/cijiugechu/gpui-video-player",
+  "image": "https://raw.githubusercontent.com/cijiugechu/gpui-video-player/main/assets/screenshot.png",
+  "description": "Video player for gpui."
+}
