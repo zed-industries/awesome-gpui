@@ -249,6 +249,14 @@
       "description": "A Windows database client for MySQL/MariaDB, PostgreSQL, SQLite, Redis, Oracle and SQL Server, organized like Arc: color-coded Spaces group connections and tabs, with vertical tabs and split panes. Million-row results stream into a virtualized grid, cancelling really stops the query on the server, and Production connections are read-only behind a timed unlock and audit log."
     },
     {
+      "name": "Loomfox",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/loomfoxAI/loomfox",
+      "image": "https://raw.githubusercontent.com/loomfoxAI/loomfox/main/docs/assets/readme/icon.png",
+      "description": "An agentic development environment (ADE) for running teams of coding agents (Claude Code, Codex, Gemini CLI and more) side by side, with a worktree per task, terminals, diffs and merges, plus a Companies mode with org charts, tasks and budgets."
+    },
+    {
       "name": "Lumi",
       "category": "Apps",
       "subcategory": "Developer Tools",
