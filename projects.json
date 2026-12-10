@@ -949,6 +949,14 @@
       "description": "Free, open-source file tools for macOS, Windows and Linux: PDF, image, video and audio, OCR, ID photos, file search and a disk map, all on your device, with community plugins that run as sandboxed WebAssembly."
     },
     {
+      "name": "Paraige",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/paraige/paraige",
+      "image": "https://raw.githubusercontent.com/paraige/paraige/main/crates/app/assets/icon/icon.png",
+      "description": "A free desktop app to follow a household's bank accounts, savings, investments and loans."
+    },
+    {
       "name": "Quiet.md",
       "category": "Apps",
       "subcategory": "Productivity",
