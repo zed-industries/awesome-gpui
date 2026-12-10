@@ -1,0 +1,8 @@
+{
+  "name": "orf",
+  "category": "Apps",
+  "subcategory": "Media",
+  "image": "https://raw.githubusercontent.com/M0Rf30/orf/main/crates/orf-ui/assets/icon-256.png",
+  "description": "Soulseek client with a desktop and web UI from one gpui codebase, a daemon with a slskd-compatible API, and streaming.",
+  "repo_url": "https://github.com/M0Rf30/orf"
+}
