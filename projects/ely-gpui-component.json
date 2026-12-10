@@ -3,5 +3,6 @@
   "category": "Libraries",
   "repo_url": "https://github.com/ELY-Open-Source/Ely-GPUI-Components",
   "icon": "https://raw.githubusercontent.com/ELY-Open-Source/Ely-GPUI-Components/main/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/ELY-Open-Source/Ely-GPUI-Components/main/frontend/public/shots/forms--pathinput-dark.jpg",
   "description": "A GPUI component library with light and dark themes and a live WebAssembly gallery."
 }

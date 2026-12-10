@@ -4,5 +4,6 @@
   "subcategory": "Media",
   "repo_url": "https://github.com/vegidio/open-photo-ai",
   "icon": "https://raw.githubusercontent.com/vegidio/open-photo-ai/main/docs/assets/icon.avif",
+  "screenshot": "https://raw.githubusercontent.com/vegidio/open-photo-ai/main/docs/assets/gui-screenshot.avif",
   "description": "An open-source AI photo editor that runs local models for upscaling, denoising, sharpening, face recovery, colorization, light and color adjustment, and object removal."
 }

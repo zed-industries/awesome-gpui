@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/s0lda/hadron",
   "icon": "https://raw.githubusercontent.com/s0lda/hadron/main/assets/hadron_app_icon.png",
+  "screenshot": "https://raw.githubusercontent.com/s0lda/hadron/main/assets/demo.png",
   "description": "Run a swarm of AI coding agents side by side — each in its own git worktree, with a shared event bus, live token telemetry, and an automatic merge gate."
 }

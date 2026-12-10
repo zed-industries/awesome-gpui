@@ -3,5 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/your-moon/tern",
+  "icon": "https://raw.githubusercontent.com/your-moon/tern/main/packaging/macos/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/your-moon/tern/main/docs/screenshots/sftp.jpg",
   "description": "Native SSH client for macOS with an encrypted vault, password-manager logins and sync to your own Git repo."
 }

@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/vinhnx/VTCode",
+  "icon": "https://raw.githubusercontent.com/vinhnx/VTCode/main/resources/icons/vtcode-app-dark-512.png",
   "description": "A native macOS GPUI client for the open-source VT Code terminal coding agent: the GUI drives a local service process while the shared runloop keeps providers, sandboxing, and sessions, so desktop and CLI reuse the same config and credentials.",
   "screenshot": "https://raw.githubusercontent.com/vinhnx/VTCode/main/resources/screenshots/vtcode-desktop-light.png"
 }

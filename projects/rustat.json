@@ -3,5 +3,6 @@
   "category": "Apps",
   "subcategory": "System Utilities",
   "repo_url": "https://github.com/salman0ansari/rustat",
+  "screenshot": "https://raw.githubusercontent.com/salman0ansari/rustat/main/docs/rustat-dashboard.png",
   "description": "A fast native Linux system monitor with live CPU, memory, network, disk, GPU, sensors, and process management."
 }

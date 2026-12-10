@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/o8-run/o8",
   "icon": "https://raw.githubusercontent.com/o8-run/o8/main/assets/o8-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/o8-run/o8/main/docs/screenshots/sidebar/sidebar-review-dark-400-after.png",
   "description": "The review and merge layer for coding agents: agents write the code, o8 reviews it, sends it back until it's right, and merges it."
 }

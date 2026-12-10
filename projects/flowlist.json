@@ -4,5 +4,6 @@
   "subcategory": "Productivity",
   "repo_url": "https://github.com/Vulkan1125/flowlist",
   "icon": "https://raw.githubusercontent.com/Vulkan1125/flowlist/main/assets/icons/Flowlist.png",
+  "screenshot": "https://raw.githubusercontent.com/Vulkan1125/flowlist/main/docs/images/hero.png",
   "description": "A fast, local-first task manager for macOS and Android, with a native GUI, CLI and MCP server."
 }

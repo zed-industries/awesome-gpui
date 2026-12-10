@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/DFanso/key-vault-for-llm",
   "icon": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/tray-home.png",
   "description": "A local secrets vault for AI coding agents: they use API keys, tokens and database passwords by name through MCP, never see the values, and each use can wait for your approval in its GPUI window."
 }

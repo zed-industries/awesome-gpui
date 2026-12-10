@@ -3,5 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "website_url": "https://sqlly.app/",
+  "icon": "https://sqlly.app/apple-touch-icon.png",
+  "screenshot": "https://sqlly.app/assets/reels/nb-hero-light-start.webp",
   "description": "A cross-platform SQL client with IntelliSense and schema intelligence for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, Redis and more."
 }

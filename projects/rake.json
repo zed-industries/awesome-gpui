@@ -2,5 +2,6 @@
   "name": "Rake",
   "category": "Tooling",
   "repo_url": "https://github.com/1bye/rake",
+  "icon": "https://raw.githubusercontent.com/1bye/rake/main/crates/rake-build/assets/default-icon.svg",
   "description": "A framework for building native and browser GPUI apps from one Rust codebase, with typed routes, managed async work, packaging and updates, plus a CLI and DevTools integration that let AI agents inspect and control the running app."
 }

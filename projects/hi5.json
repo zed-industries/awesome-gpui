@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/jondot/hi5",
+  "icon": "https://raw.githubusercontent.com/jondot/hi5/main/assets/hi5-1024.png",
   "description": "A macOS menu-bar app for approving pull requests with zero friction, built with Rust and GPUI.",
   "screenshot": "https://raw.githubusercontent.com/jondot/hi5/main/docs/screenshots/inbox.png"
 }

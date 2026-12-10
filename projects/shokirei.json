@@ -4,5 +4,6 @@
   "subcategory": "Media",
   "repo_url": "https://github.com/kakilangit/shokirei",
   "icon": "https://raw.githubusercontent.com/kakilangit/shokirei/main/assets/icons/shokirei-256.png",
+  "screenshot": "https://raw.githubusercontent.com/kakilangit/static/main/shokirei/shokirei_screenshot.png",
   "description": "A native macOS app that makes screenshots beautiful: put a capture, an image, or a code snippet on a gradient backdrop with padding, rounded corners, and a shadow, then mark it up with arrows, boxes, text, and blur."
 }

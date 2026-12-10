@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/samurmaykrr/zqlz",
   "icon": "https://raw.githubusercontent.com/samurmaykrr/zqlz/main/crates/zqlz-app/resources/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/samurmaykrr/zqlz/main/ss.png",
   "description": "A database IDE built with Rust and GPUI, supporting SQLite, PostgreSQL, MySQL, and Redis."
 }

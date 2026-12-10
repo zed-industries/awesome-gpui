@@ -4,5 +4,6 @@
   "subcategory": "System Utilities",
   "repo_url": "https://github.com/ahjdzx/rind",
   "icon": "https://raw.githubusercontent.com/ahjdzx/rind/main/docs/images/icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/ahjdzx/rind/main/docs/images/en/apps.jpg",
   "description": "An explainable, undoable macOS uninstaller and cleaner: every leftover comes with its evidence, and everything moves to the Trash with one-click restore."
 }

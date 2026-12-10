@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/arximus88/slicenv",
+  "screenshot": "https://raw.githubusercontent.com/arximus88/slicenv/main/packaging/screenshots/02-prepare.png",
   "description": "A fast native 3D-printing app for Linux, Windows and macOS: arrange models, preview toolpaths in layers or as a photo-like render, and send prints to your printer, with OrcaSlicer or Bambu Studio doing the slicing.",
   "icon": "https://raw.githubusercontent.com/arximus88/slicenv/main/crates/app/assets/app/slicenv.svg"
 }

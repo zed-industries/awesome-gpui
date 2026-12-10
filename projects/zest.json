@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/dungmv/zest",
   "icon": "https://raw.githubusercontent.com/dungmv/zest/main/crates/app/resources/app_icon_256.png",
+  "screenshot": "https://raw.githubusercontent.com/dungmv/zest/main/assets/screenshot.png",
   "description": "A native, Git-friendly REST API client with YAML-based workspaces, built-in Git tools, WebSocket and gRPC support, and request scripting."
 }

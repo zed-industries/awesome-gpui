@@ -2,5 +2,6 @@
   "name": "gpui-book",
   "category": "Resources",
   "repo_url": "https://github.com/MatinAniss/gpui-book",
+  "screenshot": "https://raw.githubusercontent.com/MatinAniss/gpui-book/main/src/examples/images/counter.webp",
   "description": "A book teaching you the concepts you need to create your own gpui application."
 }

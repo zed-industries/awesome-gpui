@@ -2,7 +2,8 @@
   "name": "zex",
   "category": "Apps",
   "subcategory": "Productivity",
-  "repo_url": "https://github.com/shdwmtr/zex",
+  "repo_url": "https://github.com/ejalxndr/zex",
   "icon": "https://raw.githubusercontent.com/shdwmtr/zex/main/assets/icon.png",
+  "screenshot": "https://github.com/user-attachments/assets/cfb421d0-2fbb-4c20-8302-95d4346c6c5f",
   "description": "An extremely fast file explorer and disk usage analyzer companion for Linux, built for the Zed ecosystem. Config, themes, icons inherited from Zed OOTB."
 }

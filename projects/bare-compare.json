@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "website_url": "https://barecompare.app",
   "icon": "https://barecompare.app/icon.png",
+  "screenshot": "https://barecompare.app/img/clip-editing-light.png",
   "description": "A folder and file comparison tool with aligned side-by-side diffs, in-place editing, git branches and commits as folders, and image, hex and zip views."
 }

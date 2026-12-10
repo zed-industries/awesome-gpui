@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/salomohutapea/streamglass",
   "icon": "https://raw.githubusercontent.com/salomohutapea/streamglass/main/assets/streamglass.svg",
+  "screenshot": "https://raw.githubusercontent.com/salomohutapea/streamglass/main/docs/images/streamglass.png",
   "description": "A macOS debugging proxy for HTTP, HTTPS and server-sent events. Inspect what an app sends, pause and edit a response or a single SSE event at a breakpoint, map, rewrite and replay requests, and let AI agents work with captured traffic over a local MCP server."
 }

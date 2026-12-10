@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/jarven97/SwitchHostsLite",
   "icon": "https://raw.githubusercontent.com/jarven97/SwitchHostsLite/main/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/jarven97/SwitchHostsLite/main/assets/screenshots/main-dark.png",
   "description": "A lightweight native GPUI hosts switcher for macOS and Windows with local and remote entries, folders, groups, backups, and browser profiles."
 }

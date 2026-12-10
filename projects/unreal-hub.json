@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/Mossworm/unreal-hub",
   "icon": "https://raw.githubusercontent.com/Mossworm/unreal-hub/main/assets/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/Mossworm/unreal-hub/main/docs/screenshots/hero.png",
   "description": "A fast, lightweight launcher for Unreal Engine that finds your projects and installed engines and opens each project with the right engine."
 }

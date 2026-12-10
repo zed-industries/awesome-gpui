@@ -4,5 +4,6 @@
   "subcategory": "Media",
   "repo_url": "https://github.com/zealsprince/rox",
   "icon": "https://raw.githubusercontent.com/zealsprince/rox/main/crates/rox/assets/app/rox.png",
+  "screenshot": "https://raw.githubusercontent.com/zealsprince/rox/main/crates/rox/assets/workspaces/Default_Dark.png",
   "description": "A Foobar2000-style music player for large local libraries: composable panels, shareable themes, and tagging that holds up at tens of thousands of tracks."
 }

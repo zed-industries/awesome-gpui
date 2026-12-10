@@ -2,5 +2,6 @@
   "name": "gpui-agent",
   "category": "Tooling",
   "repo_url": "https://github.com/wsp-labs/gpui-agent",
+  "screenshot": "https://raw.githubusercontent.com/wsp-labs/gpui-agent/main/docs/annotated.png",
   "description": "CLI, MCP server and Rust crate for coding agents to inspect and drive instrumented GPUI apps using semantic snapshots, input, waits and screenshots."
 }

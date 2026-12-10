@@ -4,5 +4,6 @@
   "subcategory": "Productivity",
   "repo_url": "https://github.com/stevyhacker/LokalBot/tree/master/LinuxWindows",
   "icon": "https://raw.githubusercontent.com/stevyhacker/LokalBot/master/LinuxWindows/packaging/icons/lokalbot-256.png",
+  "screenshot": "https://raw.githubusercontent.com/stevyhacker/LokalBot/master/LinuxWindows/docs/screenshots/windows-desktop-today.png",
   "description": "Your personal context engine: private, on-device meeting transcription, screen recall, dictation and autocomplete, with an MCP server for AI agents. The Windows and Linux app (alpha) is built with GPUI."
 }

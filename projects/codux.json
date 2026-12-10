@@ -4,5 +4,6 @@
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/duxweb/codux",
   "icon": "https://raw.githubusercontent.com/duxweb/codux/main/docs/images/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/duxweb/codux/main/docs/images/screenshot.png",
   "description": "A native AI coding terminal built with Rust and GPUI, spanning desktop, mobile, and headless hosts. Archived; succeeded by [Sailry](https://github.com/sailry/sailry-harness)."
 }

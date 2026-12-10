@@ -4,5 +4,6 @@
   "subcategory": "Productivity",
   "repo_url": "https://github.com/LeadcodeDev/remindr",
   "icon": "https://raw.githubusercontent.com/LeadcodeDev/remindr/main/crates/gpui/assets/icons/remindr1024x1024@2x.png",
+  "screenshot": "https://github.com/user-attachments/assets/457064ea-9f84-4099-b20c-8be5f2dfe9d6",
   "description": "An open-source and self-hostable alternative to Notion."
 }
