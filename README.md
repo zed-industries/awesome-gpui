@@ -2,7 +2,7 @@
 
 A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, designed to support a wide variety of applications.
 
-- [website](https://www.gpui.rs)
+- [gpui.rs](https://www.gpui.rs)
 - [crates.io](https://crates.io/crates/gpui)
 
 <!-- This file is generated from README.template.md and projects/. -->
@@ -54,7 +54,7 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 | <img src="https://raw.githubusercontent.com/joordih/krad-ade/main/packaging/icon/png/krad-ade-256.png" alt="" height="64"> | [Krad ADE](https://github.com/joordih/krad-ade) | An agentic development environment for running Claude Code, opencode and Codex side by side, with a lead that directs worker agents, an Editor mode, libghostty-vt terminals and remote hosts over SSH. | 9 | 🟢 |
 | <img src="https://krill.page/icon-192.png" alt="" height="64"> | [Krill](https://github.com/craftowen/krill) | A native Rust workspace for running parallel AI coding agents in Git worktrees, with terminal sessions that survive app restarts. | 20 | 🟢 |
 | <img src="https://raw.githubusercontent.com/ellie/lgtm/main/screenies/lgtm.jpeg" alt="" height="64"> | [lgtm](https://github.com/ellie/lgtm) | A fast, native code review app built with Rust and GPUI. | 108 | ⚪ |
-| <img src="https://raw.githubusercontent.com/sao-coding/locus/main/crates/app/assets/app-icon.svg" alt="" height="64"> | [Locus](https://github.com/sao-coding/locus) | A Windows database client for MySQL/MariaDB, PostgreSQL, SQLite, Redis, Oracle and SQL Server, organized like Arc: color-coded Spaces group connections and tabs, with vertical tabs and split panes. Million-row results stream into a virtualized grid, cancelling really stops the query on the server, and Production connections are read-only behind a timed unlock and audit log. | 292 | 🟢 |
+| <img src="https://raw.githubusercontent.com/sao-coding/locus/main/crates/app/assets/app-icon.svg" alt="" height="64"> | [Locus](https://github.com/sao-coding/locus) | A Windows database client for MySQL/MariaDB, PostgreSQL, SQLite, Redis, Oracle and SQL Server, organized like Arc: color-coded Spaces group connections and tabs, with vertical tabs and split panes. Million-row results stream into a virtualized grid, cancelling really stops the query on the server, and Production connections are read-only behind a timed unlock and audit log. | 293 | 🟢 |
 | <img src="https://raw.githubusercontent.com/CES-Ltd/Lumi/main/apps/lumi-gpui/docs/media/01-chat.png" alt="" height="64"> | [Lumi](https://github.com/CES-Ltd/Lumi) | A Unified Cowork & Code Agent to control - Cursor, Claude, Crush/ OpenCode , Hermes, Codex | 42 | ⚪ |
 | <img src="https://trymao.dev/icon-512.png" alt="" height="64"> | [MAO](https://trymao.dev/) | A native, GPU-rendered canvas for running Claude Code, Codex, Gemini CLI, Grok, OpenCode and shell agents as connected terminal nodes that hand tasks to each other, with git worktree layers for parallel work. | N/A | N/A |
 | <img src="https://raw.githubusercontent.com/kakilangit/matcha/main/assets/icons/matcha-256.png" alt="" height="64"> | [Matcha](https://github.com/kakilangit/matcha) | A native regex workbench for macOS and Linux, with live match highlighting, numbered and named capture groups, replace preview, pattern library, and two regex engines. | 2 | 🟢 |
