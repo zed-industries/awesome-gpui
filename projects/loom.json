@@ -1,0 +1,8 @@
+{
+  "name": "loom",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://github.com/aaen-studios/loom",
+  "image": "https://raw.githubusercontent.com/aaen-studios/loom/main/design/logo/png/app-256.png",
+  "description": "A self-hosted app for your own AI agents (Claude Code, Codex, OpenCode and others over ACP), where agents can answer with native charts, tables, forms and small tools."
+}
