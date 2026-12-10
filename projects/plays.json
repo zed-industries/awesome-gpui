@@ -1,0 +1,9 @@
+{
+  "name": "Plays",
+  "category": "Apps",
+  "subcategory": "Media",
+  "repo_url": "https://github.com/velocityzen/Plays",
+  "icon": "https://raw.githubusercontent.com/velocityzen/Plays/main/docs/images/icon.png",
+  "description": "A video and audio player for macOS and Linux that plays many files at once, side by side, each in a block of its own: HDR and Dolby Vision, hardware decoding, streams, every kind of subtitle, and casting to Chromecast, DLNA and AirPlay.",
+  "screenshot": "https://raw.githubusercontent.com/velocityzen/Plays/main/docs/images/windows.webp"
+}
