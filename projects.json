@@ -254,7 +254,7 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/loomfoxAI/loomfox",
       "image": "https://raw.githubusercontent.com/loomfoxAI/loomfox/main/docs/assets/readme/icon.png",
-      "description": "An agentic development environment (ADE) for running teams of coding agents (Claude Code, Codex, Gemini CLI and more) side by side, with a worktree per task, terminals, diffs and merges, plus a Companies mode with org charts, tasks and budgets."
+      "description": "Build and run an AI company on your own machine: hire coding agents (Claude Code, Codex, Gemini CLI and more) as workers in an org chart, hand them tasks with approvals and budgets, and code alongside them in an agentic development environment (ADE) with a worktree per task, terminals, diffs and merges."
     },
     {
       "name": "Lumi",
