@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "icon": "https://raw.githubusercontent.com/xavortm/llmtodo/main/crates/ui/assets/icon/HardHat-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/xavortm/llmtodo/main/docs/images/app.png",
   "description": "A local, Linear-style task tracker for coding agents: agents work through a CLI that covers every feature, and people watch and steer from a native macOS app built with GPUI Kit.",
   "repo_url": "https://github.com/xavortm/llmtodo"
 }

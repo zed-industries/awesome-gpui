@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "icon": "https://raw.githubusercontent.com/paraige/paraige/main/crates/app/assets/icon/icon.png",
+  "screenshot": "https://paraige.github.io/assets/img/home-en.webp",
   "description": "A free desktop app to follow a household's bank accounts, savings, investments and loans.",
   "repo_url": "https://github.com/paraige/paraige"
 }
