@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Media",
   "repo_url": "https://github.com/irori-app/irori",
-  "image": "https://raw.githubusercontent.com/irori-app/irori/main/assets/brand/irori-mark.svg",
+  "icon": "https://raw.githubusercontent.com/irori-app/irori/main/assets/brand/irori-mark.svg",
   "description": "A fast, native game launcher for Linux, macOS, and Windows that gathers your Epic Games, GOG, Amazon, itch.io, Steam, and emulated games into one library."
 }

@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Media",
   "repo_url": "https://github.com/monocurl/monocurl",
-  "image": "https://raw.githubusercontent.com/monocurl/monocurl/main/assets/AppIcon.appiconset/monocurl-1024.png",
+  "icon": "https://raw.githubusercontent.com/monocurl/monocurl/main/assets/AppIcon.appiconset/monocurl-1024.png",
   "description": "An environment for programmatically animating images, videos, and slideshows in the Monocurl language."
 }

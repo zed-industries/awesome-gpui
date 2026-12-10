@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "website_url": "https://insensical.com",
-  "image": "https://insensical.com/logo.svg",
+  "icon": "https://insensical.com/logo.svg",
   "description": "A terminal multiplexer with its own native window. Every pane shows whether it's working, waiting on you, done or failed, and one shortcut jumps you to whichever needs you most."
 }

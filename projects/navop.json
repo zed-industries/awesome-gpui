@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/feigeCode/navop",
-  "image": "https://raw.githubusercontent.com/feigeCode/navop/dev/resources/navop-icon.png",
+  "icon": "https://raw.githubusercontent.com/feigeCode/navop/dev/resources/navop-icon.png",
   "description": "A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI."
 }

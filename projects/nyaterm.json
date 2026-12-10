@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/nyakang/nyaterm",
-  "image": "https://raw.githubusercontent.com/nyakang/nyaterm/main/docs-site/static/img/nyaterm.svg",
-  "description": "A cross-platform native remote terminal workspace built with Rust and GPUI, combining SSH, local shells, SFTP, RDP/VNC, port forwarding, AI assistance, and encrypted sync."
+  "icon": "https://raw.githubusercontent.com/nyakang/nyaterm/main/docs-site/static/img/nyaterm.svg",
+  "description": "A cross-platform native remote terminal workspace built with Rust and GPUI, combining SSH, local shells, SFTP, RDP/VNC, port forwarding, AI assistance, and encrypted sync.",
+  "screenshot": "https://raw.githubusercontent.com/nyakang/nyaterm/HEAD/docs-site/static/img/home/product-light.png"
 }

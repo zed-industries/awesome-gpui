@@ -50,6 +50,16 @@ def test_catalog_enforces_uri_format(tmp_path, field):
         load_projects(tmp_path)
 
 
+def test_catalog_accepts_optional_https_screenshot(tmp_path):
+    url = "https://example.com/preview.webp"
+    write_project(tmp_path, "preview", website_url="https://example.com", screenshot=url)
+    assert load_projects(tmp_path)[0]["screenshot"] == url
+
+    write_project(tmp_path, "preview", website_url="https://example.com", screenshot="http://example.com/preview.webp")
+    with pytest.raises(ValueError, match=r"\$\.screenshot"):
+        load_projects(tmp_path)
+
+
 def test_catalog_rejects_duplicate_urls(tmp_path):
     write_project(tmp_path, "first", repo_url="https://EXAMPLE.com/project")
     write_project(tmp_path, "second", website_url="https://example.com/project/")

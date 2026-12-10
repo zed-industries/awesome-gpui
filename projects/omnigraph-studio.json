@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/modernrelay/omnigraph-studio",
-  "image": "https://avatars.githubusercontent.com/u/206314331",
+  "icon": "https://avatars.githubusercontent.com/u/206314331",
   "description": "[The Knowledge IDE](https://www.omnigraph.dev/studio), based on [Omnigraph](https://omnigraph.dev). A blazing fast, GPU-rendered desktop app to visualize your ontology and graph, inspect knowledge, and review changes before they merge."
 }

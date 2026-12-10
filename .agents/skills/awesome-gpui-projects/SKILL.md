@@ -12,11 +12,11 @@ For each project:
 - The README generator fetches stars and activity from GitHub `repo_url` values. Listings without a GitHub repository show `N/A`; failed GitHub lookups show unknown values.
 - Choose a schema-defined `category`.
 - Apps must have a schema-defined `subcategory`; other categories must not.
-- `image` is optional and must be an HTTPS URL. Prefer a stable repository-hosted square icon over a screenshot or badge.
+- `icon` and `screenshot` are optional and must be HTTPS URLs. Prefer a stable repository-hosted square logo for `icon` and a still image showing the project in use for `screenshot`.
 - Keep descriptions concise and preserve existing style.
 
 Follow the [contribution guide](../../../CONTRIBUTING.md). Validate the catalog and check that metadata changes in the README preview are expected. If GitHub redirects a project URL, use the canonical URL. Never commit `.env` or generated Python bytecode.
 
 ## Opening a PR
 
-Use the [PR template](../../../.github/pull_request_template.md) for the title and body, including when opening a PR with `gh`. Check the box only after following the guide. The optional PR screenshot or demo is separate from the `image` field in the project's JSON file.
+Use the [PR template](../../../.github/pull_request_template.md) for the title and body, including when opening a PR with `gh`. Check the box only after following the guide. The optional PR screenshot or demo is separate from the `screenshot` field in the project's JSON file.

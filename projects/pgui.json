@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/duanebester/pgui",
-  "image": "https://raw.githubusercontent.com/duanebester/pgui/main/assets/screenshots/pgui-dual.png",
-  "description": "A GUI to query & manage postgres databases."
+  "description": "A GUI to query & manage postgres databases.",
+  "screenshot": "https://raw.githubusercontent.com/duanebester/pgui/main/assets/screenshots/pgui-dual.png"
 }

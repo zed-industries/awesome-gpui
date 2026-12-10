@@ -120,8 +120,8 @@ def render_table(projects: list[dict[str, Any]], results: dict[int, dict[str, An
         link = project.get("repo_url") or project["website_url"]
         name = escape_cell(project["name"])
         description = escape_cell(project["description"])
-        image = project.get("image")
-        image_cell = f'<img src="{escape(image, quote=True)}" alt="" height="64">' if image else ""
+        icon = project.get("icon")
+        image_cell = f'<img src="{escape(icon, quote=True)}" alt="" height="64">' if icon else ""
         lines.append(
             f"| {image_cell} | [{name}]({link}) | {description} | {result['stars']} | "
             f"{result['status']} |"

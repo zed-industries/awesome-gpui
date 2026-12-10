@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "System Utilities",
   "repo_url": "https://github.com/zuoxinyu/xrose",
-  "image": "https://raw.githubusercontent.com/zuoxinyu/xrose/main/crates/xrose-app/assets/app-icon.png",
+  "icon": "https://raw.githubusercontent.com/zuoxinyu/xrose/main/crates/xrose-app/assets/app-icon.png",
   "description": "A cross-platform desktop client for sing-box and Xray with built-in EasyTier and Tailscale mesh networking, featuring native vibrancy and Mica window effects, live connection and process traffic monitoring, routing rules, DNS, and diagnostics."
 }

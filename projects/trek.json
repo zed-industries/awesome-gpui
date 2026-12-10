@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/dokyit/Trek",
-  "image": "https://raw.githubusercontent.com/dokyit/Trek/main/docs/assets/trek-icon.png",
+  "icon": "https://raw.githubusercontent.com/dokyit/Trek/main/docs/assets/trek-icon.png",
   "description": "A free, open-source desktop app that runs Claude Code, Codex, OpenCode, Cursor, Copilot and other ACP agents, plus API and local models, from one inbox, with per-turn diffs, worktrees and an iPhone companion."
 }

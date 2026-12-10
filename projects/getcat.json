@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/finch-xu/GetCat",
-  "image": "https://raw.githubusercontent.com/finch-xu/GetCat/main/crates/getcat-app/assets/logo/getcat.png",
-  "description": "No Postman, Just GetCat! A native, cross-platform HTTP API client built with Rust and GPUI — send requests, browse huge responses smoothly, import cURL commands, and generate code snippets."
+  "icon": "https://raw.githubusercontent.com/finch-xu/GetCat/main/crates/getcat-app/assets/logo/getcat.png",
+  "description": "No Postman, Just GetCat! A native, cross-platform HTTP API client built with Rust and GPUI — send requests, browse huge responses smoothly, import cURL commands, and generate code snippets.",
+  "screenshot": "https://raw.githubusercontent.com/finch-xu/GetCat/main/assets/screenshot.webp"
 }

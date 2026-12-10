@@ -2,6 +2,6 @@
   "name": "gpui-devtools",
   "category": "Tooling",
   "repo_url": "https://github.com/joris-gallot/gpui-devtools",
-  "image": "https://raw.githubusercontent.com/joris-gallot/gpui-devtools/main/.github/assets/icon.svg",
+  "icon": "https://raw.githubusercontent.com/joris-gallot/gpui-devtools/main/.github/assets/icon.svg",
   "description": "Inspect and debug GPUI applications with an element picker, layout information, source locations, computed values, and style details."
 }

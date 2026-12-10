@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "website_url": "https://usequbit.app",
-  "image": "https://raw.githubusercontent.com/loopyreviews/qubit/main/assets/qubit-icon.png",
+  "icon": "https://raw.githubusercontent.com/loopyreviews/qubit/main/assets/qubit-icon.png",
   "description": "A native app for Kubernetes and SSH on macOS, Windows and Linux: every cluster resource, logs and exec, plus SSH hosts, keys, SFTP and port forwarding."
 }

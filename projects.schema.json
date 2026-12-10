@@ -36,11 +36,17 @@
           "type": "string",
           "minLength": 1
         },
-        "image": {
+        "icon": {
           "type": "string",
           "format": "uri",
           "pattern": "^https://",
-          "description": "Optional image displayed alongside the project."
+          "description": "Optional icon displayed alongside the project name."
+        },
+        "screenshot": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Optional screenshot displayed in the web catalog."
         },
         "repo_url": {
           "type": "string",

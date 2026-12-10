@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/packetThrower/Baudrun",
-  "image": "https://raw.githubusercontent.com/packetThrower/Baudrun/main/build/appicon.png",
+  "icon": "https://raw.githubusercontent.com/packetThrower/Baudrun/main/build/appicon.png",
   "description": "A cross-platform serial terminal for network engineers, with saved profiles, multi-window, auto-reconnect, and XMODEM/YMODEM file transfer."
 }

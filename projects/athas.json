@@ -2,7 +2,7 @@
   "name": "Athas",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "image": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/logo.png",
+  "icon": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/logo.png",
   "description": "A lightweight, cross-platform code editor with Git integration, AI agents, LSP support, an integrated terminal and vim keybindings.",
   "repo_url": "https://github.com/athasdev/athas"
 }

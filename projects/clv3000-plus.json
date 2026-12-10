@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "System Utilities",
   "repo_url": "https://github.com/sopaco/CLV3000-Plus",
-  "image": "https://raw.githubusercontent.com/sopaco/CLV3000-Plus/main/assets/icons/icon_app.png",
+  "icon": "https://raw.githubusercontent.com/sopaco/CLV3000-Plus/main/assets/icons/icon_app.png",
   "description": "A disk cleaner that understands agent work. Blazing-fast and safe, built with GPUI."
 }
