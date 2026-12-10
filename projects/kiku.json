@@ -1,0 +1,8 @@
+{
+  "name": "Kiku",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "image": "https://raw.githubusercontent.com/iad1tya/Kiku/main/assets/branding/banner.png",
+  "description": "Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases with free BYO Cloudflare D1 sync and kiku-cli.",
+  "repo_url": "https://github.com/iad1tya/Kiku"
+}
