@@ -1,6 +1,6 @@
 {
   "name": "gpui-book",
   "category": "Resources",
-  "url": "https://github.com/MatinAniss/gpui-book",
+  "repo_url": "https://github.com/MatinAniss/gpui-book",
   "description": "A book teaching you the concepts you need to create your own gpui application."
 }

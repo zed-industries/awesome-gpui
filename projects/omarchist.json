@@ -2,7 +2,7 @@
   "name": "omarchist",
   "category": "Apps",
   "subcategory": "System Utilities",
-  "url": "https://github.com/tahayvr/omarchist",
+  "repo_url": "https://github.com/tahayvr/omarchist",
   "image": "https://raw.githubusercontent.com/tahayvr/omarchist/main/assets/logo/omarchist.png",
   "description": "A full Rust rewrite of the Omarchy control center."
 }

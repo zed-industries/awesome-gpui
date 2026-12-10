@@ -1,6 +1,6 @@
 {
   "name": "gpui-px",
   "category": "Libraries",
-  "url": "https://github.com/pierreaubert/sotf/tree/master/gpui-px",
+  "repo_url": "https://github.com/pierreaubert/sotf/tree/master/gpui-px",
   "description": "a high level plotting library 100% in rust inspired by [plotly express](https://plotly.com/python/plotly-express/) and using d3rs."
 }

@@ -5,12 +5,11 @@ import pytest
 from scripts.project_catalog import load_projects
 
 
-def write_project(directory, slug, *, name=None, category="Libraries", url=None, **extra):
+def write_project(directory, slug, *, name=None, category="Libraries", **extra):
     (directory / f"{slug}.json").write_text(
         json.dumps({
             "name": name or slug,
             "category": category,
-            "url": url or f"https://example.com/{slug}",
             "description": slug,
             **extra,
         }),
@@ -19,27 +18,40 @@ def write_project(directory, slug, *, name=None, category="Libraries", url=None,
 
 
 def test_catalog_sort_uses_schema_order_and_project_name(tmp_path):
-    write_project(tmp_path, "a", name="Zulu", category="Apps", subcategory="Developer Tools")
-    write_project(tmp_path, "b", name="alpha", category="Apps", subcategory="Productivity")
-    write_project(tmp_path, "c", name="beta", category="Apps", subcategory="Developer Tools")
-    write_project(tmp_path, "d", name="Able")
+    write_project(tmp_path, "a", name="Zulu", category="Apps", subcategory="Developer Tools", repo_url="https://github.com/owner/a")
+    write_project(tmp_path, "b", name="alpha", category="Apps", subcategory="Productivity", website_url="https://example.com/b")
+    write_project(tmp_path, "c", name="beta", category="Apps", subcategory="Developer Tools", website_url="https://example.com/c")
+    write_project(tmp_path, "d", name="Able", website_url="https://example.com/d", repo_url="https://github.com/owner/d")
     assert [entry["name"] for entry in load_projects(tmp_path)] == ["beta", "Zulu", "alpha", "Able"]
 
 
 def test_catalog_reports_invalid_entry_filename(tmp_path):
-    write_project(tmp_path, "invalid", category="Apps")
+    write_project(tmp_path, "Bad", website_url="https://example.com")
+    with pytest.raises(ValueError, match=r"Bad\.json: expected a lowercase"):
+        load_projects(tmp_path)
+
+
+def test_catalog_requires_app_subcategory(tmp_path):
+    write_project(tmp_path, "invalid", category="Apps", website_url="https://example.com")
     with pytest.raises(ValueError, match=r"invalid\.json: .*subcategory"):
         load_projects(tmp_path)
 
 
-def test_catalog_enforces_uri_format(tmp_path):
-    write_project(tmp_path, "invalid", url="https://example.com/invalid path")
+def test_catalog_requires_at_least_one_link(tmp_path):
+    write_project(tmp_path, "missing")
+    with pytest.raises(ValueError, match=r"missing\.json: .*not valid under any"):
+        load_projects(tmp_path)
+
+
+@pytest.mark.parametrize("field", ["repo_url", "website_url"])
+def test_catalog_enforces_uri_format(tmp_path, field):
+    write_project(tmp_path, "invalid", **{field: "https://example.com/invalid path"})
     with pytest.raises(ValueError, match=r"invalid\.json: .*is not a 'uri'"):
         load_projects(tmp_path)
 
 
 def test_catalog_rejects_duplicate_urls(tmp_path):
-    write_project(tmp_path, "first", url="https://EXAMPLE.com/project")
-    write_project(tmp_path, "second", url="https://example.com/project/")
+    write_project(tmp_path, "first", repo_url="https://EXAMPLE.com/project")
+    write_project(tmp_path, "second", website_url="https://example.com/project/")
     with pytest.raises(ValueError, match=r"second\.json: duplicate project URL .*first\.json"):
         load_projects(tmp_path)

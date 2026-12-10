@@ -2,7 +2,7 @@
   "name": "Kiri",
   "category": "Apps",
   "subcategory": "Media",
-  "url": "https://github.com/Moltenship/kiri",
+  "repo_url": "https://github.com/Moltenship/kiri",
   "image": "https://raw.githubusercontent.com/Moltenship/kiri/main/src/icon.png",
   "description": "A lightweight open-source screenshot tool for macOS and Windows: capture an area, a window, or a scrolling page, then annotate it with arrows, text, blur, and measurements."
 }

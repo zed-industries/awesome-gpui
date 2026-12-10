@@ -1,6 +1,6 @@
 {
   "name": "gpui-pdf",
   "category": "Libraries",
-  "url": "https://github.com/packetThrower/zorite/tree/main/crates/gpui-pdf",
+  "repo_url": "https://github.com/packetThrower/zorite/tree/main/crates/gpui-pdf",
   "description": "Page-virtualized PDF viewing built on the pure-Rust hayro rasterizer — zoom, navigation, full-text search, and bounded memory, with no native dependencies."
 }

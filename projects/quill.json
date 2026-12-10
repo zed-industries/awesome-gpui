@@ -2,7 +2,7 @@
   "name": "Quill",
   "category": "Apps",
   "subcategory": "Productivity",
-  "url": "https://github.com/shinycake/quill",
+  "repo_url": "https://github.com/shinycake/quill",
   "image": "https://raw.githubusercontent.com/shinycake/quill/main/site/img/icon-256.png",
   "description": "An unofficial, open-source Telegram desktop client for macOS, Windows and Linux, built with Rust, GPUI Kit and TDLib. In beta."
 }

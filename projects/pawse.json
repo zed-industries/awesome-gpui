@@ -2,7 +2,7 @@
   "name": "Pawse",
   "category": "Apps",
   "subcategory": "Media",
-  "url": "https://github.com/popovpsk/pawse",
+  "repo_url": "https://github.com/popovpsk/pawse",
   "image": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/icon.png",
   "description": "A cross-platform music player with bit-perfect/exclusive output and a customizable UI."
 }

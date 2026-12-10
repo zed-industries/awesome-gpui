@@ -2,7 +2,7 @@
   "name": "Arbor",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/penso/arbor",
+  "repo_url": "https://github.com/penso/arbor",
   "image": "https://raw.githubusercontent.com/penso/arbor/main/assets/screenshot.png",
   "description": "Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs."
 }

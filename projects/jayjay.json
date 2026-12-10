@@ -2,7 +2,7 @@
   "name": "JayJay",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/hewigovens/jayjay",
+  "repo_url": "https://github.com/hewigovens/jayjay",
   "image": "https://raw.githubusercontent.com/hewigovens/jayjay/main/docs/apple-touch-icon.png",
   "description": "A native, keyboard-driven GUI for Jujutsu with DAG navigation, side-by-side diffs, conflict resolution, and a GPUI shell targeting Linux."
 }

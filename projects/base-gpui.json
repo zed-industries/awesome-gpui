@@ -1,7 +1,7 @@
 {
   "name": "Base GPUI",
   "category": "Libraries",
-  "url": "https://github.com/LukeTandjung/base-gpui",
+  "repo_url": "https://github.com/LukeTandjung/base-gpui",
   "image": "https://raw.githubusercontent.com/LukeTandjung/base-gpui/main/assets/logo.png",
   "description": "A GPUI-native port of Base UI's rich, headless component APIs."
 }

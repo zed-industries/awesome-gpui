@@ -2,7 +2,7 @@
   "name": "kv",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/DFanso/key-vault-for-llm",
+  "repo_url": "https://github.com/DFanso/key-vault-for-llm",
   "image": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/logo.svg",
   "description": "A local secrets vault for AI coding agents: they use API keys, tokens and database passwords by name through MCP, never see the values, and each use can wait for your approval in its GPUI window."
 }

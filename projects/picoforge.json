@@ -2,7 +2,7 @@
   "name": "picoforge",
   "category": "Apps",
   "subcategory": "System Utilities",
-  "url": "https://github.com/librekeys/picoforge",
+  "repo_url": "https://github.com/librekeys/picoforge",
   "image": "https://raw.githubusercontent.com/librekeys/picoforge/main/static/appIcons/in.suyogtandel.picoforge.svg",
   "description": "A commissioning tool for pico-fido firmware based hardware keys."
 }

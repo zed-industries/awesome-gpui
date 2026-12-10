@@ -7,8 +7,9 @@ description: Add or update projects in awesome-gpui, including categories, URLs,
 
 For each project:
 
-- Use its canonical `https://` URL.
-- The README generator fetches stars and activity for GitHub repositories. Non-GitHub links show `N/A`; failed GitHub lookups show unknown values.
+- Provide at least one canonical `https://` link: `repo_url` for source and `website_url` for the homepage or resource page. Use both when available.
+- The README links to `repo_url` when present and falls back to `website_url` otherwise.
+- The README generator fetches stars and activity from GitHub `repo_url` values. Listings without a GitHub repository show `N/A`; failed GitHub lookups show unknown values.
 - Choose a schema-defined `category`.
 - Apps must have a schema-defined `subcategory`; other categories must not.
 - `image` is optional and must be an HTTPS URL. Prefer a stable repository-hosted square icon over a screenshot or badge.

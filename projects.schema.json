@@ -8,7 +8,11 @@
     "project": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "category", "url", "description"],
+      "required": ["name", "category", "description"],
+      "anyOf": [
+        { "required": ["repo_url"] },
+        { "required": ["website_url"] }
+      ],
       "properties": {
         "name": {
           "type": "string",
@@ -38,11 +42,17 @@
           "pattern": "^https://",
           "description": "Optional image displayed alongside the project."
         },
-        "url": {
+        "repo_url": {
           "type": "string",
           "format": "uri",
           "pattern": "^https://",
-          "description": "Canonical project URL. GitHub URLs are used to fetch stars and activity."
+          "description": "Source repository or project directory within it. GitHub repositories are used to fetch stars and activity."
+        },
+        "website_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Project homepage or resource page, displayed when no repository URL is provided."
         }
       },
       "allOf": [

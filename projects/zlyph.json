@@ -2,6 +2,6 @@
   "name": "zlyph",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/douglance/zlyph",
+  "repo_url": "https://github.com/douglance/zlyph",
   "description": "A minimal text editor built with GPUI."
 }

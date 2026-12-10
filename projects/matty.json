@@ -2,7 +2,7 @@
   "name": "Matty",
   "category": "Apps",
   "subcategory": "Productivity",
-  "url": "https://github.com/karyalabs/matty",
+  "repo_url": "https://github.com/karyalabs/matty",
   "image": "https://raw.githubusercontent.com/karyalabs/matty/master/packaging/icons/matty-icon.svg",
   "description": "An unofficial Mattermost client built with GPUI and gpuicn for macOS, Linux, Windows and the web, with threads, multiple servers and offline messaging."
 }

@@ -5,10 +5,11 @@ from urllib.error import URLError
 from scripts import generate_readme as generator
 
 
-def project(name, url):
+def project(name, repo_url=None, **links):
     return {
         "name": name,
-        "url": url,
+        **({"repo_url": repo_url} if repo_url else {}),
+        **links,
         "category": "Libraries",
         "description": name,
     }
@@ -64,10 +65,10 @@ def test_requests_overlap_with_at_most_eight_workers(monkeypatch):
 
 def test_shared_targets_are_deduplicated_and_non_github_is_skipped(monkeypatch):
     projects = [
-        project("Root", "https://github.com/owner/repo"),
+        project("Root", "https://github.com/owner/repo", website_url="https://example.com"),
         project("Path", "https://github.com/owner/repo/tree/main/src"),
         project("Same path", "https://github.com/owner/repo/tree/main/src"),
-        project("Website", "https://example.com"),
+        project("Website", website_url="https://github.com/website-only/project"),
     ]
     calls = []
 
@@ -87,6 +88,11 @@ def test_shared_targets_are_deduplicated_and_non_github_is_skipped(monkeypatch):
     assert results[id(projects[1])] == results[id(projects[2])]
     assert results[id(projects[3])]["stars"] == "N/A"
     assert results[id(projects[3])]["status"] == "N/A"
+    table = generator.render_table(projects, results)
+    assert "[Root](https://github.com/owner/repo)" in table
+    assert "https://example.com" not in table
+    assert "[Path](https://github.com/owner/repo/tree/main/src)" in table
+    assert "[Website](https://github.com/website-only/project)" in table
 
 
 def test_failures_preserve_fallbacks_and_sorted_warnings(monkeypatch, capsys):

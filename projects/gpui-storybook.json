@@ -1,6 +1,6 @@
 {
   "name": "gpui-storybook",
   "category": "Libraries",
-  "url": "https://github.com/stayhydated/gpui-storybook",
+  "repo_url": "https://github.com/stayhydated/gpui-storybook",
   "description": "Storybook-like library for GPUI applications."
 }

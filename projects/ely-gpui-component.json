@@ -1,7 +1,7 @@
 {
   "name": "Ely GPUI Component",
   "category": "Libraries",
-  "url": "https://github.com/ELY-Open-Source/Ely-GPUI-Components",
+  "repo_url": "https://github.com/ELY-Open-Source/Ely-GPUI-Components",
   "image": "https://raw.githubusercontent.com/ELY-Open-Source/Ely-GPUI-Components/main/logo.png",
   "description": "A GPUI component library with light and dark themes and a live WebAssembly gallery."
 }

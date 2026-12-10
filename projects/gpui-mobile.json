@@ -1,6 +1,6 @@
 {
   "name": "gpui-mobile",
   "category": "Libraries",
-  "url": "https://github.com/itsbalamurali/gpui-mobile",
+  "repo_url": "https://github.com/itsbalamurali/gpui-mobile",
   "description": "A mobile platform layer for running GPUI applications natively on iOS and Android with wgpu."
 }

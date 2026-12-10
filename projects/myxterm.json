@@ -2,7 +2,7 @@
   "name": "MyXterm",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/adramelech/MyXterm",
+  "repo_url": "https://github.com/adramelech/MyXterm",
   "image": "https://raw.githubusercontent.com/adramelech/MyXterm/main/packaging/icon/png/tile-256.png",
   "description": "An SSH client and connection manager for macOS, Windows and Linux, with tabbed SSH, Telnet and serial terminals, an SFTP panel, tunnels, X11 forwarding and built-in RDP and VNC tabs."
 }

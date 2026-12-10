@@ -2,7 +2,7 @@
   "name": "FluxDB",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/fluxdb-alt/fluxDB",
+  "repo_url": "https://github.com/fluxdb-alt/fluxDB",
   "image": "https://raw.githubusercontent.com/fluxdb-alt/fluxDB/main/apps/fluxdb-desktop/assets/app-icon.svg",
   "description": "A beautiful, intuitive native database client built with Rust and GPUI, featuring smart SQL editing, schema and data management, support for MySQL, PostgreSQL, SQLite, and Redis, and an extensible connector architecture designed for more databases."
 }

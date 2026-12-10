@@ -2,7 +2,7 @@
   "name": "hummingbird",
   "category": "Apps",
   "subcategory": "Media",
-  "url": "https://github.com/hummingbird-player/hummingbird",
+  "repo_url": "https://github.com/hummingbird-player/hummingbird",
   "image": "https://raw.githubusercontent.com/hummingbird-player/hummingbird/master/res/macos-icon.svg",
   "description": "Modern music player written in Rust using gpui with a focus on design and performance."
 }

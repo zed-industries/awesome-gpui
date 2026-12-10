@@ -1,6 +1,6 @@
 {
   "name": "create-gpui-app",
   "category": "Tooling",
-  "url": "https://github.com/zed-industries/create-gpui-app",
+  "repo_url": "https://github.com/zed-industries/create-gpui-app",
   "description": "Create a new gpui app in a single command."
 }

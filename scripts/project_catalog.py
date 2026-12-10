@@ -35,10 +35,14 @@ def load_projects(directory=ROOT / "projects"):
         if error is not None:
             raise ValueError(f"{path}: {error.json_path}: {error.message}")
 
-        key = url_key(entry["url"])
-        if key in urls:
-            raise ValueError(f"{path}: duplicate project URL {entry['url']} (also in {urls[key]})")
-        urls[key] = path
+        for field in ("repo_url", "website_url"):
+            if field not in entry:
+                continue
+            url = entry[field]
+            key = url_key(url)
+            if key in urls:
+                raise ValueError(f"{path}: duplicate project URL {url} (also in {urls[key]})")
+            urls[key] = path
         projects.append(entry)
 
     properties = schema["$defs"]["project"]["properties"]

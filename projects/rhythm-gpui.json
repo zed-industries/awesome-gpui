@@ -1,6 +1,6 @@
 {
   "name": "rhythm-gpui",
   "category": "Libraries",
-  "url": "https://github.com/P233/rhythm-gpui",
+  "repo_url": "https://github.com/P233/rhythm-gpui",
   "description": "Print-inspired vertical rhythm for GPUI, with baseline offsets computed from real font metrics."
 }

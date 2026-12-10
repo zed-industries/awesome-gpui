@@ -2,7 +2,7 @@
   "name": "hunk",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://github.com/smolcars/hunk",
+  "repo_url": "https://github.com/smolcars/hunk",
   "image": "https://raw.githubusercontent.com/smolcars/hunk/master/assets/icons/hunk_new.png",
   "description": "A cross platform and super fast diff viewer and Codex orchestrator."
 }

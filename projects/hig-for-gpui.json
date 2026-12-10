@@ -1,6 +1,6 @@
 {
   "name": "HIG for GPUI",
   "category": "Libraries",
-  "url": "https://github.com/lavs9/hig-gpui",
+  "repo_url": "https://github.com/lavs9/hig-gpui",
   "description": "A comprehensive implementation of Apple Human Interface Guidelines for GPUI desktop applications."
 }

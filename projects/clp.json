@@ -2,6 +2,6 @@
   "name": "clp",
   "category": "Apps",
   "subcategory": "System Utilities",
-  "url": "https://github.com/lostf1sh/clp",
+  "repo_url": "https://github.com/lostf1sh/clp",
   "description": "A minimal, GPU-accelerated Wayland clipboard manager with image support and pinned entries."
 }

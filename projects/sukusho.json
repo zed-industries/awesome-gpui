@@ -2,7 +2,7 @@
   "name": "sukusho",
   "category": "Apps",
   "subcategory": "Media",
-  "url": "https://github.com/ssut/sukusho",
+  "repo_url": "https://github.com/ssut/sukusho",
   "image": "https://raw.githubusercontent.com/ssut/sukusho/main/docs/screenshot.webp",
   "description": "A powerful screenshot manager for Windows."
 }

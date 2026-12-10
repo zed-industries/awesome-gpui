@@ -2,7 +2,7 @@
   "name": "Vellum",
   "category": "Apps",
   "subcategory": "Productivity",
-  "url": "https://github.com/wzzc-dev/vellum",
+  "repo_url": "https://github.com/wzzc-dev/vellum",
   "image": "https://raw.githubusercontent.com/wzzc-dev/vellum/master/docs/vellum-screenshot.png",
   "description": "A WYSIWYG desktop Markdown editor built with Rust and GPUI."
 }

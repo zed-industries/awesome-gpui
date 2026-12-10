@@ -2,7 +2,7 @@
   "name": "disktree",
   "category": "Apps",
   "subcategory": "System Utilities",
-  "url": "https://github.com/tobi/disktree",
+  "repo_url": "https://github.com/tobi/disktree",
   "image": "https://raw.githubusercontent.com/tobi/disktree/main/assets/disktree.svg",
   "description": "A treemap for finding and removing what fills your disk, for Omarchy."
 }

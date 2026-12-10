@@ -117,7 +117,7 @@ def render_table(projects: list[dict[str, Any]], results: dict[int, dict[str, An
     ]
     for project in projects:
         result = results[id(project)]
-        link = project["url"]
+        link = project.get("repo_url") or project["website_url"]
         name = escape_cell(project["name"])
         description = escape_cell(project["description"])
         image = project.get("image")
@@ -167,7 +167,10 @@ def render_catalog(
 
 
 def collect_metadata(projects: list[dict[str, Any]], token: str | None) -> dict[int, dict[str, Any]]:
-    targets = {id(project): github_target(project["url"]) for project in projects}
+    targets = {
+        id(project): github_target(project["repo_url"]) if "repo_url" in project else None
+        for project in projects
+    }
     repositories: dict[str, dict[str, Any] | None] = {}
     errors: set[str] = set()
 

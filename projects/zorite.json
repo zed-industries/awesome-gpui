@@ -2,7 +2,7 @@
   "name": "Zorite",
   "category": "Apps",
   "subcategory": "Productivity",
-  "url": "https://github.com/packetThrower/zorite",
+  "repo_url": "https://github.com/packetThrower/zorite",
   "image": "https://raw.githubusercontent.com/packetThrower/zorite/main/resources/icons/icon.png",
   "description": "A Markdown daily journal with WYSIWYG and raw-Markdown editing — wiki-linked pages, embedded PDFs, Mermaid diagrams, whiteboards, and LaTeX math, on macOS, Windows, and Linux."
 }

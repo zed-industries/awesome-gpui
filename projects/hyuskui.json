@@ -1,7 +1,7 @@
 {
   "name": "hyuskui",
   "category": "Libraries",
-  "url": "https://github.com/hyuskui/ui",
+  "repo_url": "https://github.com/hyuskui/ui",
   "image": "https://raw.githubusercontent.com/hyuskui/ui/main/brand/hyuskui-icon-512.png",
   "description": "shadcn/ui-style components for GPUI that you copy into your app with `cargo hyuskui add`, including charts, a data table and blocks, with live WebAssembly previews at [ui.hyuskui.com](https://ui.hyuskui.com)."
 }

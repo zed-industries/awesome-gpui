@@ -2,7 +2,7 @@
   "name": "DbCat",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://dbcat.forzens.com/",
+  "website_url": "https://dbcat.forzens.com/",
   "image": "https://dbcat.forzens.com/apple-touch-icon.png",
   "description": "A free, native database client for macOS and Windows covering MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, ClickHouse, Redis, MongoDB and more, with ER diagrams, query plan graphs and a built-in MCP server."
 }

@@ -1,6 +1,6 @@
 {
   "name": "gpui-form",
   "category": "Libraries",
-  "url": "https://github.com/stayhydated/gpui-form",
+  "repo_url": "https://github.com/stayhydated/gpui-form",
   "description": "A struct derive macro for deriving gpui-component... components on fields."
 }

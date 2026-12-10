@@ -2,6 +2,6 @@
   "name": "SQLly",
   "category": "Apps",
   "subcategory": "Developer Tools",
-  "url": "https://sqlly.app/",
+  "website_url": "https://sqlly.app/",
   "description": "A cross-platform SQL client with IntelliSense and schema intelligence for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, Redis and more."
 }
