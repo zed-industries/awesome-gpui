@@ -1,0 +1,9 @@
+{
+  "name": "Quiet.md",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "repo_url": "https://github.com/s1dashu/quiet-md",
+  "icon": "https://raw.githubusercontent.com/s1dashu/quiet-md/main/site/public/icon.png",
+  "description": "A local-first notes app for macOS, Windows, and Linux with as-you-type Markdown formatting, rich-text editing, and whiteboards embedded in notes.",
+  "screenshot": "https://raw.githubusercontent.com/s1dashu/quiet-md/HEAD/docs/images/readme-home.webp"
+}

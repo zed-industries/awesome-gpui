@@ -1,0 +1,6 @@
+{
+  "name": "gpui-symbols",
+  "category": "Libraries",
+  "repo_url": "https://github.com/AprilNEA/gpui-symbols",
+  "description": "Native SF Symbols for GPUI with type-safe Icon component."
+}

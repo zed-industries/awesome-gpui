@@ -1,0 +1,7 @@
+{
+  "name": "Oxyn",
+  "category": "Libraries",
+  "icon": "https://raw.githubusercontent.com/ismailqureshi72/Oxyn/main/site/public/brand/icon-512.png",
+  "description": "Agent UI components for GPUI and Dioxus: composers, thinking states, tool calls, approvals and diffs, with a CLI and MCP server to add them to your app. Docs at [oxynui.com](https://oxynui.com).",
+  "repo_url": "https://github.com/ismailqureshi72/Oxyn"
+}

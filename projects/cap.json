@@ -1,0 +1,8 @@
+{
+  "name": "Cap",
+  "category": "Apps",
+  "subcategory": "Media",
+  "repo_url": "https://github.com/CapSoftware/Cap",
+  "icon": "https://raw.githubusercontent.com/CapSoftware/Cap/main/apps/desktop-gpui/assets/dock-icon.png",
+  "description": "An open-source screen recorder and Loom alternative with a GPUI desktop app, built-in video editor, and instant sharing."
+}

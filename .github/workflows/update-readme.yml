@@ -8,12 +8,13 @@ on:
     branches:
       - main
     paths:
-      - projects.json
+      - projects/**
       - projects.schema.json
       - pyproject.toml
       - uv.lock
       - README.template.md
       - scripts/generate_readme.py
+      - scripts/project_catalog.py
       - .github/workflows/update-readme.yml
 
 permissions:
@@ -54,7 +55,6 @@ jobs:
             # commit and regenerate instead of rebasing generated Markdown.
             git reset --hard origin/main
             base=$(git rev-parse HEAD)
-            uv run check-jsonschema --schemafile projects.schema.json projects.json
             uv run scripts/generate_readme.py
             if git diff --quiet -- README.md; then
               echo "README.md is already current."

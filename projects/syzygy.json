@@ -1,0 +1,8 @@
+{
+  "name": "SyZyGy",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/ppmpreetham/syzygy",
+  "icon": "https://raw.githubusercontent.com/ppmpreetham/syzygy/main/assets/syzygy.png",
+  "description": "A HTTP toolkit for security research, written in [Zopra](https://github.com/ppmpreetham/zopra) & Rust."
+}

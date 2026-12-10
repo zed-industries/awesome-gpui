@@ -1,0 +1,7 @@
+{
+  "name": "gpui-maps",
+  "category": "Libraries",
+  "repo_url": "https://github.com/swatmobility/gpui-maps",
+  "icon": "https://raw.githubusercontent.com/swatmobility/gpui-maps/master/site/favicon.svg",
+  "description": "A native vector-map engine for GPUI: MapLibre styles, PMTiles, a globe, 3D buildings and data overlays, drawn on the GPU."
+}

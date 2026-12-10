@@ -1,0 +1,8 @@
+{
+  "name": "Mezzotint",
+  "category": "Apps",
+  "subcategory": "Media",
+  "icon": "https://raw.githubusercontent.com/TerrorSquad/mezzotint/main/crates/mezzotint-app/assets/icon-256.png",
+  "description": "A fast, private gallery app: browse, view and download image galleries, with an optionally encrypted library.",
+  "repo_url": "https://github.com/TerrorSquad/mezzotint"
+}

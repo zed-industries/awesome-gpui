@@ -1,0 +1,8 @@
+{
+  "name": "Traydex",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "repo_url": "https://github.com/ipavlin98/traydex",
+  "icon": "https://raw.githubusercontent.com/ipavlin98/traydex/main/assets/traydex.png",
+  "description": "A native drag-and-drop shelf for Windows: keep files, images, text and links at hand, or drop them on tiles to zip, convert, compress, OCR and upload."
+}

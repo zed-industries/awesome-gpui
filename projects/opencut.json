@@ -1,0 +1,7 @@
+{
+  "name": "opencut",
+  "category": "Apps",
+  "subcategory": "Media",
+  "repo_url": "https://github.com/waterblower/opencut",
+  "description": "An open source video editor built with Rust and GPUI, with a GStreamer-backed player and timeline editor."
+}

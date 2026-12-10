@@ -1,0 +1,7 @@
+{
+  "name": "Herdr GUI",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/undivisible/herdr-gui",
+  "description": "A GUI surface for [herdr.dev](https://herdr.dev) + more. Built with [Crepuscularity](https://crepuscularity.tsc.hk) + GPUI."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Loomfox",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "icon": "https://raw.githubusercontent.com/loomfoxAI/loomfox/main/docs/assets/readme/icon.png",
+  "description": "Build and run an AI company on your own machine: hire bots that run on coding agents (Claude Code, Codex, Gemini CLI and more) into an org chart, hand them tasks with approvals and budgets, and code alongside them in an agentic development environment (ADE) with a worktree per task, terminals, diffs and merges.",
+  "repo_url": "https://github.com/loomfoxAI/loomfox"
+}

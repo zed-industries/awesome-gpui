@@ -1,0 +1,8 @@
+{
+  "name": "gpui-list",
+  "category": "Apps",
+  "subcategory": "Demos & Examples",
+  "repo_url": "https://github.com/duanebester/gpui-list",
+  "description": "Basic list examples in gpui.",
+  "screenshot": "https://raw.githubusercontent.com/duanebester/gpui-list/main/resources/SimpleList.png"
+}

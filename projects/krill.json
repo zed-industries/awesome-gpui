@@ -1,0 +1,8 @@
+{
+  "name": "Krill",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/craftowen/krill",
+  "icon": "https://krill.page/icon-192.png",
+  "description": "A native Rust workspace for running parallel AI coding agents in Git worktrees, with terminal sessions that survive app restarts."
+}

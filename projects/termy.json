@@ -1,0 +1,8 @@
+{
+  "name": "termy",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/lassejlv/termy",
+  "icon": "https://raw.githubusercontent.com/lassejlv/termy/main/assets/termy_icon.png",
+  "description": "A Lightweight & GPU-rendered terminal emulator, written in Rust."
+}

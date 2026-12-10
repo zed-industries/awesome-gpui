@@ -1,0 +1,8 @@
+{
+  "name": "Sikemux",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/nodelike/sikemux",
+  "icon": "https://raw.githubusercontent.com/nodelike/sikemux/main/brand/icon/icon-dark-rounded-256.png",
+  "description": "A native workspace for Claude Code, Codex, OpenCode and other coding agents, with terminals, an editor, Git and browser tabs beside each chat."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "emporio",
+  "category": "Apps",
+  "subcategory": "System Utilities",
+  "icon": "https://raw.githubusercontent.com/M0Rf30/emporio/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.Emporio.svg",
+  "description": "Flatpak app store modelled on Bazaar: browse Flathub, install, update and manage permissions and repositories.",
+  "repo_url": "https://github.com/M0Rf30/emporio"
+}

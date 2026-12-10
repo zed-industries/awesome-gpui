@@ -1,0 +1,7 @@
+{
+  "name": "gpui-base64",
+  "category": "Apps",
+  "subcategory": "Demos & Examples",
+  "repo_url": "https://github.com/badgooooor/gpui-base64",
+  "description": "Base64 encoder/decoder example with gpui and gpui-component."
+}

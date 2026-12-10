@@ -1,0 +1,8 @@
+{
+  "name": "Aviary",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "repo_url": "https://github.com/Catvert/aviary",
+  "icon": "https://raw.githubusercontent.com/Catvert/aviary/main/packaging/aviary.svg",
+  "description": "A desktop email, calendar, and kanban client for Microsoft 365, Gmail, and IMAP/SMTP, built with Rust and GPUI Kit."
+}

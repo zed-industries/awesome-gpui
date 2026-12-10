@@ -1,0 +1,8 @@
+{
+  "name": "aulos",
+  "category": "Apps",
+  "subcategory": "Media",
+  "icon": "https://raw.githubusercontent.com/M0Rf30/aulos/main/resources/icons/hicolor/scalable/apps/io.github.m0rf30.Aulos.svg",
+  "description": "Music player for local libraries, MPD, Subsonic, podcasts and radio, with a tag editor and visualizer.",
+  "repo_url": "https://github.com/M0Rf30/aulos"
+}

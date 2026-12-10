@@ -1,0 +1,9 @@
+{
+  "name": "Rabbitty",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/mauscoelho/rabbitty-app",
+  "icon": "https://rabbitty.app/assets/logo.png",
+  "description": "A keyboard-driven terminal that runs the AI CLIs you already use, tracking each agent across git worktrees and telling you which one needs you.",
+  "screenshot": "https://raw.githubusercontent.com/mauscoelho/rabbitty-app/HEAD/.github/assets/screenshot.png"
+}

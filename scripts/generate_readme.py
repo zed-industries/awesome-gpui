@@ -1,5 +1,5 @@
 #!/usr/bin/env -S uv run --script
-"""Generate README.md from projects.json and current GitHub metadata."""
+"""Generate README.md from projects/ and current GitHub metadata."""
 
 from __future__ import annotations
 
@@ -18,8 +18,12 @@ from urllib.request import Request, urlopen
 
 from dotenv import load_dotenv
 
+if __package__:
+    from .project_catalog import load_projects
+else:
+    from project_catalog import load_projects
+
 ROOT = Path(__file__).resolve().parent.parent
-PROJECTS_PATH = ROOT / "projects.json"
 TEMPLATE_PATH = ROOT / "README.template.md"
 README_PATH = ROOT / "README.md"
 PLACEHOLDER = "<!-- PROJECTS -->"
@@ -113,11 +117,11 @@ def render_table(projects: list[dict[str, Any]], results: dict[int, dict[str, An
     ]
     for project in projects:
         result = results[id(project)]
-        link = project["url"]
+        link = project.get("repo_url") or project["website_url"]
         name = escape_cell(project["name"])
         description = escape_cell(project["description"])
-        image = project.get("image")
-        image_cell = f'<img src="{escape(image, quote=True)}" alt="" height="64">' if image else ""
+        icon = project.get("icon")
+        image_cell = f'<img src="{escape(icon, quote=True)}" alt="" height="64">' if icon else ""
         lines.append(
             f"| {image_cell} | [{name}]({link}) | {description} | {result['stars']} | "
             f"{result['status']} |"
@@ -163,7 +167,10 @@ def render_catalog(
 
 
 def collect_metadata(projects: list[dict[str, Any]], token: str | None) -> dict[int, dict[str, Any]]:
-    targets = {id(project): github_target(project["url"]) for project in projects}
+    targets = {
+        id(project): github_target(project["repo_url"]) if "repo_url" in project else None
+        for project in projects
+    }
     repositories: dict[str, dict[str, Any] | None] = {}
     errors: set[str] = set()
 
@@ -248,8 +255,10 @@ def main() -> int:
 
     load_dotenv(ROOT / ".env")
     token = os.environ.get("GITHUB_TOKEN")
-    data = json.loads(PROJECTS_PATH.read_text(encoding="utf-8"))
-    projects = data["projects"]
+    try:
+        projects = load_projects()
+    except ValueError as error:
+        parser.exit(1, f"{error}\n")
     template = TEMPLATE_PATH.read_text(encoding="utf-8")
     if template.count(PLACEHOLDER) != 1:
         raise ValueError(f"{TEMPLATE_PATH.name} must contain exactly one {PLACEHOLDER} marker")

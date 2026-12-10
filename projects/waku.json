@@ -1,0 +1,8 @@
+{
+  "name": "Waku",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/egoist/waku",
+  "icon": "https://raw.githubusercontent.com/egoist/waku/main/website/public/app-icon.png",
+  "description": "A fast, native desktop app for working with local coding agents."
+}

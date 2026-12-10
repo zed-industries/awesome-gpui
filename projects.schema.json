@@ -3,25 +3,16 @@
   "$id": "https://github.com/zed-industries/awesome-gpui/blob/main/projects.schema.json",
   "title": "Awesome GPUI projects",
   "description": "Schema for projects and resources listed by awesome-gpui.",
-  "type": "object",
-  "additionalProperties": false,
-  "required": ["projects"],
-  "properties": {
-    "$schema": {
-      "type": "string"
-    },
-    "projects": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/project"
-      }
-    }
-  },
+  "$ref": "#/$defs/project",
   "$defs": {
     "project": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "category", "url", "description"],
+      "required": ["name", "category", "description"],
+      "anyOf": [
+        { "required": ["repo_url"] },
+        { "required": ["website_url"] }
+      ],
       "properties": {
         "name": {
           "type": "string",
@@ -45,17 +36,29 @@
           "type": "string",
           "minLength": 1
         },
-        "image": {
+        "icon": {
           "type": "string",
           "format": "uri",
           "pattern": "^https://",
-          "description": "Optional image displayed alongside the project."
+          "description": "Optional icon displayed alongside the project name."
         },
-        "url": {
+        "screenshot": {
           "type": "string",
           "format": "uri",
           "pattern": "^https://",
-          "description": "Canonical project URL. GitHub URLs are used to fetch stars and activity."
+          "description": "Optional screenshot displayed in the web catalog."
+        },
+        "repo_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Source repository or project directory within it. GitHub repositories are used to fetch stars and activity."
+        },
+        "website_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Project homepage or resource page, displayed when no repository URL is provided."
         }
       },
       "allOf": [

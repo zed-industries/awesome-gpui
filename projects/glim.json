@@ -1,0 +1,9 @@
+{
+  "name": "Glim",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "repo_url": "https://github.com/NeoPanic/Glim",
+  "icon": "https://raw.githubusercontent.com/NeoPanic/Glim/main/assets/branding/glim.png",
+  "description": "A free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.",
+  "screenshot": "https://raw.githubusercontent.com/NeoPanic/Glim/main/assets/branding/workspace.png"
+}

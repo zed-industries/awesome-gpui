@@ -1,0 +1,8 @@
+{
+  "name": "kōan",
+  "category": "Apps",
+  "subcategory": "Media",
+  "repo_url": "https://github.com/radiosilence/koan",
+  "icon": "https://raw.githubusercontent.com/radiosilence/koan/main/crates/koan-gui/packaging/AppIcon.svg",
+  "description": "A bit-perfect music player and OpenSubsonic server in Rust: desktop, iPhone, iPad and Apple TV apps, plus Android, a terminal UI and the web; play on or control any of your devices, UPnP output, per-device EQ and convolution, and an MCP server so assistants can drive your music."
+}
