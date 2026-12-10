@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/buildzaku/zaku",
-  "image": "https://raw.githubusercontent.com/buildzaku/zaku/main/crates/zaku/resources/app-icon-no-padding.png",
+  "icon": "https://raw.githubusercontent.com/buildzaku/zaku/main/crates/zaku/resources/app-icon-no-padding.png",
   "description": "A native Rust, local-first, open-source API client engineered for speed and productivity."
 }

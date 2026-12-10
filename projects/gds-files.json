@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/GanDesktop/gds/tree/main/bin/files",
-  "image": "https://raw.githubusercontent.com/GanDesktop/gds/main/assets/files/icon-desktop.svg",
+  "icon": "https://raw.githubusercontent.com/GanDesktop/gds/main/assets/files/icon-desktop.svg",
   "description": "A beautiful, easy-to-use, full-featured file manager for Wayland, with an integrated terminal and system theme synchronization."
 }

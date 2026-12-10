@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/aimen08/tallypad",
-  "image": "https://raw.githubusercontent.com/aimen08/tallypad/main/assets/tallypad-128.png",
+  "icon": "https://raw.githubusercontent.com/aimen08/tallypad/main/assets/tallypad-128.png",
   "description": "A notepad calculator for Windows, built with Rust and GPUI: type maths in plain text with units, live currencies, percentages and variables, and see each answer as you type."
 }

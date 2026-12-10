@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Media",
   "repo_url": "https://github.com/amr3k/tayf",
-  "image": "https://raw.githubusercontent.com/amr3k/tayf/main/resources/icons/512x512.png",
+  "icon": "https://raw.githubusercontent.com/amr3k/tayf/main/resources/icons/512x512.png",
   "description": "A fast, native Lottie animation viewer built with Rust, GPUI, and ThorVG, with playback controls, metadata inspection, GIF/MP4 export, and English/Arabic RTL support."
 }

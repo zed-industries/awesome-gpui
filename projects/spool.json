@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/wes/spool",
-  "image": "https://raw.githubusercontent.com/wes/spool/master/crates/app/icons/spool.png",
+  "icon": "https://raw.githubusercontent.com/wes/spool/master/crates/app/icons/spool.png",
   "description": "An email client for macOS with a keyboard-driven three-pane UI, full-text search across hundreds of thousands of messages, Gmail and IMAP accounts, and WebAssembly extensions."
 }

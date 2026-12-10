@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/Auto-Explore/GitComet",
-  "image": "https://raw.githubusercontent.com/Auto-Explore/GitComet/main/assets/gitcomet_logo.svg",
+  "icon": "https://raw.githubusercontent.com/Auto-Explore/GitComet/main/assets/gitcomet_logo.svg",
   "description": "GitComet is fastest open source user interface for GIT workflows."
 }

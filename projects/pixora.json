@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Media",
   "repo_url": "https://github.com/Galaxy-VN/Pixora",
-  "image": "https://raw.githubusercontent.com/Galaxy-VN/Pixora/main/assets/logo.png",
+  "icon": "https://raw.githubusercontent.com/Galaxy-VN/Pixora/main/assets/logo.png",
   "description": "Fast, lightweight photo viewer for Windows built with Rust and GPUI: gallery, EXIF info, culling, basic edits, and Windows file associations."
 }

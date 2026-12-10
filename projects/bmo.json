@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/rubbieKelvin/bmo",
-  "image": "https://raw.githubusercontent.com/rubbieKelvin/bmo/master/.screenshots/bmo.png",
-  "description": "Pomorodo timer written with rust & gpui."
+  "description": "Pomorodo timer written with rust & gpui.",
+  "screenshot": "https://raw.githubusercontent.com/rubbieKelvin/bmo/master/.screenshots/bmo.png"
 }

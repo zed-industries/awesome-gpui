@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/bryaneaton13/bible-reader-desktop",
-  "image": "https://raw.githubusercontent.com/bryaneaton13/bible-reader-desktop/main/assets/AppIcon-256.png",
+  "icon": "https://raw.githubusercontent.com/bryaneaton13/bible-reader-desktop/main/assets/AppIcon-256.png",
   "description": "An offline Bible reader for macOS, built with Rust and GPUI Kit, featuring topical search, tabs, split view, verse highlights, and notes."
 }

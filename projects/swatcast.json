@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Media",
   "website_url": "https://swatcast.com/",
-  "image": "https://swatcast.com/logo.png",
+  "icon": "https://swatcast.com/logo.png",
   "description": "A fast podcast app for Mac with bookmarks, playlists and on-device AI"
 }

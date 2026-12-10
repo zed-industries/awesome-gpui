@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/fulgur-app/Fulgur",
-  "image": "https://raw.githubusercontent.com/fulgur-app/Fulgur/main/assets/icon_square.webp",
+  "icon": "https://raw.githubusercontent.com/fulgur-app/Fulgur/main/assets/icon_square.webp",
   "description": "A lightning-fast, multiplatform, fully themed text & code editor with secured file sync between devices."
 }

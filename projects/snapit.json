@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Media",
   "repo_url": "https://github.com/jarven97/snapit",
-  "image": "https://raw.githubusercontent.com/jarven97/snapit/main/assets/snapit-icon.png",
+  "icon": "https://raw.githubusercontent.com/jarven97/snapit/main/assets/snapit-icon.png",
   "description": "A native GPUI screenshot tool for macOS and Windows with scrolling capture, OCR, annotations, pinning, and GIF/APNG/MP4 recording."
 }

@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/Killusions/terminaste",
-  "image": "https://raw.githubusercontent.com/Killusions/terminaste/main/assets/icons/icon-256.png",
+  "icon": "https://raw.githubusercontent.com/Killusions/terminaste/main/assets/icons/icon-256.png",
   "description": "A native terminal built with Rust and GPUI, featuring an IDE-style input, structured command and output blocks, tabs, split panes, and session restoration."
 }

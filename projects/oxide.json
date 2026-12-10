@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/niklabh/oxide",
-  "image": "https://raw.githubusercontent.com/niklabh/oxide/main/oxide-landing/logo.png",
+  "icon": "https://raw.githubusercontent.com/niklabh/oxide/main/oxide-landing/logo.png",
   "description": "A binary-first browser that runs WebAssembly modules instead of HTML/CSS/JS, built with GPUI."
 }

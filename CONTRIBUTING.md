@@ -4,6 +4,8 @@ Add one JSON file under `projects/`, using an existing file as a model. Name it 
 
 Provide at least one canonical HTTPS link: `repo_url` for the source repository (or the project's directory within it), and `website_url` for the homepage or resource page. The README links the project name to `repo_url` when present and falls back to `website_url` otherwise. GitHub stars and activity come from `repo_url`.
 
+Use `icon` for a square project logo and `screenshot` for an image showing the project in use in the web catalog preview. Both fields are optional and take stable HTTPS image URLs.
+
 Validate and preview your change with [uv](https://docs.astral.sh/uv/):
 
 ```sh

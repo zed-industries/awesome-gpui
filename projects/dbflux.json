@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Developer Tools",
   "repo_url": "https://github.com/0xErwin1/dbflux",
-  "image": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/icon.png",
+  "icon": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/icon.png",
   "description": "A keyboard-first, multi-engine database client for SQLite, PostgreSQL, MySQL, MongoDB, Redis, and DynamoDB with integrated MCP governance for AI agents."
 }

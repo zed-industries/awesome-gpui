@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "repo_url": "https://github.com/AungMyoKyaw/motaa-desktop",
-  "image": "https://raw.githubusercontent.com/AungMyoKyaw/motaa-desktop/master/assets/app-icon-256.png",
+  "icon": "https://raw.githubusercontent.com/AungMyoKyaw/motaa-desktop/master/assets/app-icon-256.png",
   "description": "An offline-first Myanmar astrology workspace for macOS, Windows, and Linux built with Rust and GPUI, featuring natal and transit charts, traditional Burmese chart geometry, and SQLite birth profiles."
 }

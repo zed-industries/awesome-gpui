@@ -3,6 +3,6 @@
   "category": "Apps",
   "subcategory": "System Utilities",
   "repo_url": "https://github.com/emamoah/bandmeter",
-  "image": "https://raw.githubusercontent.com/emamoah/bandmeter/main/doc/images/bandmeter-gui.png",
-  "description": "Per-program network usage monitor for Linux."
+  "description": "Per-program network usage monitor for Linux.",
+  "screenshot": "https://raw.githubusercontent.com/emamoah/bandmeter/main/doc/images/bandmeter-gui.png"
 }

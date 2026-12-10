@@ -2,7 +2,7 @@
   "name": "Verve",
   "category": "Apps",
   "subcategory": "System Utilities",
-  "image": "https://raw.githubusercontent.com/wangdiandao/verve/main/assets/verve-icon.png",
+  "icon": "https://raw.githubusercontent.com/wangdiandao/verve/main/assets/verve-icon.png",
   "description": "A native desktop client for the Mihomo proxy kernel on Windows, built with Rust, GPUI, and Material 3 — featuring subscription and proxy group management, system proxy and TUN mode, YAML/JS overrides with a built-in editor, live connections and logs, and WebDAV sync.",
   "repo_url": "https://github.com/wangdiandao/verve"
 }
