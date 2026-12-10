@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "icon": "https://raw.githubusercontent.com/ABorakati/zinc/main/gpui-rs/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ABorakati/zinc/main/docs/screenshots/library-cards-light.png",
   "description": "A fast, Zotero-compatible reference manager for Windows, Linux, macOS and the browser, with a PDF reader, Word citations and sandboxed WebAssembly plugins.",
   "repo_url": "https://github.com/ABorakati/zinc"
 }
