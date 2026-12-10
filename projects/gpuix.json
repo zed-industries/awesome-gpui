@@ -1,0 +1,6 @@
+{
+  "name": "GPUIX",
+  "category": "Libraries",
+  "url": "https://github.com/remorses/gpuix",
+  "description": "React bindings for building native GPU-accelerated GPUI desktop applications without Electron."
+}

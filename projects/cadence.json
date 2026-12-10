@@ -1,0 +1,8 @@
+{
+  "name": "Cadence",
+  "category": "Apps",
+  "subcategory": "Media",
+  "url": "https://github.com/infomiho/cadence",
+  "image": "https://raw.githubusercontent.com/infomiho/cadence/main/assets/AppIcon.svg",
+  "description": "A minimal native Spotify player for macOS built with Rust and GPUI, using librespot and rspotify."
+}

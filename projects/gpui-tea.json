@@ -1,0 +1,6 @@
+{
+  "name": "gpui-tea",
+  "category": "Libraries",
+  "url": "https://github.com/inkwadra/gpui-tea",
+  "description": "Runtime primitives for building Elm-style GPUI applications."
+}

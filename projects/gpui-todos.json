@@ -1,0 +1,8 @@
+{
+  "name": "gpui-todos",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "url": "https://github.com/duanebester/gpui-todos",
+  "image": "https://raw.githubusercontent.com/duanebester/gpui-todos/main/screengrab.png",
+  "description": "A todo app written in gpui."
+}

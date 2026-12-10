@@ -1,0 +1,6 @@
+{
+  "name": "gpui-d3rs",
+  "category": "Libraries",
+  "url": "https://github.com/pierreaubert/sotf/tree/master/gpui-d3rs",
+  "description": "a low level plotting library 100% in rust with the familiar [d3js](https://d3js.org/) components."
+}

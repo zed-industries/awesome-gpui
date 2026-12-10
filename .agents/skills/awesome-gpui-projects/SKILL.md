@@ -14,8 +14,8 @@ For each project:
 - `image` is optional and must be an HTTPS URL. Prefer a stable repository-hosted square icon over a screenshot or badge.
 - Keep descriptions concise and preserve existing style.
 
-Follow the [contribution guide](../../../CONTRIBUTING.md). Check that the sorter didn’t change any project values and that metadata changes in the README preview are expected. If GitHub redirects a project URL, use the canonical URL. Never commit `.env` or generated Python bytecode.
+Follow the [contribution guide](../../../CONTRIBUTING.md). Validate the catalog and check that metadata changes in the README preview are expected. If GitHub redirects a project URL, use the canonical URL. Never commit `.env` or generated Python bytecode.
 
 ## Opening a PR
 
-Use the [PR template](../../../.github/pull_request_template.md) for the title and body, including when opening a PR with `gh`. Check the box only after following the guide. The optional PR screenshot or demo is separate from the `image` field in `projects.json`.
+Use the [PR template](../../../.github/pull_request_template.md) for the title and body, including when opening a PR with `gh`. Check the box only after following the guide. The optional PR screenshot or demo is separate from the `image` field in the project's JSON file.

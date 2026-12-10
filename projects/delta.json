@@ -1,0 +1,8 @@
+{
+  "name": "Delta",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://delta.dev/",
+  "image": "https://delta.dev/favicon.svg",
+  "description": "A multiplayer environment for coding with agents, built by the creators of Zed."
+}

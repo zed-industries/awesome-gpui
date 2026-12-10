@@ -1,5 +1,5 @@
 #!/usr/bin/env -S uv run --script
-"""Generate README.md from projects.json and current GitHub metadata."""
+"""Generate README.md from projects/ and current GitHub metadata."""
 
 from __future__ import annotations
 
@@ -18,8 +18,12 @@ from urllib.request import Request, urlopen
 
 from dotenv import load_dotenv
 
+if __package__:
+    from .project_catalog import load_projects
+else:
+    from project_catalog import load_projects
+
 ROOT = Path(__file__).resolve().parent.parent
-PROJECTS_PATH = ROOT / "projects.json"
 TEMPLATE_PATH = ROOT / "README.template.md"
 README_PATH = ROOT / "README.md"
 PLACEHOLDER = "<!-- PROJECTS -->"
@@ -248,8 +252,10 @@ def main() -> int:
 
     load_dotenv(ROOT / ".env")
     token = os.environ.get("GITHUB_TOKEN")
-    data = json.loads(PROJECTS_PATH.read_text(encoding="utf-8"))
-    projects = data["projects"]
+    try:
+        projects = load_projects()
+    except ValueError as error:
+        parser.exit(1, f"{error}\n")
     template = TEMPLATE_PATH.read_text(encoding="utf-8")
     if template.count(PLACEHOLDER) != 1:
         raise ValueError(f"{TEMPLATE_PATH.name} must contain exactly one {PLACEHOLDER} marker")
