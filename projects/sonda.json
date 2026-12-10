@@ -1,0 +1,8 @@
+{
+  "name": "sonda",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "image": "https://raw.githubusercontent.com/M0Rf30/sonda/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.Sonda.svg",
+  "description": "Disassembler, decompiler, emulator and debugger for x86-64 and AArch64 ELF binaries.",
+  "repo_url": "https://github.com/M0Rf30/sonda"
+}
