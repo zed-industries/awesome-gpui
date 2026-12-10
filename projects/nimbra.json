@@ -3,6 +3,7 @@
   "category": "Apps",
   "subcategory": "Productivity",
   "icon": "https://raw.githubusercontent.com/nimbra-mail/desktop/main/.github/assets/app-icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/nimbra-mail/desktop/main/.github/assets/showcase-light.png",
   "description": "A fast, keyboard-first email client for macOS, Windows and Linux, with Split Inbox, snooze and reminders for Gmail, Outlook and IMAP.",
   "repo_url": "https://github.com/nimbra-mail/desktop"
 }
