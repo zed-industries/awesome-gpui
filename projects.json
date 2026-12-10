@@ -50,6 +50,14 @@
       "description": "A cross-platform serial terminal for network engineers, with saved profiles, multi-window, auto-reconnect, and XMODEM/YMODEM file transfer."
     },
     {
+      "name": "Beacon",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/yoogoc/beacon",
+      "image": "https://raw.githubusercontent.com/yoogoc/beacon/main/assets/app-icon/icon-256.png",
+      "description": "A native Kubernetes desktop client for comparing resources across clusters, inspecting Pod logs, and exploring Argo Workflows."
+    },
+    {
       "name": "Blackholes",
       "category": "Apps",
       "subcategory": "Developer Tools",
