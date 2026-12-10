@@ -6,11 +6,11 @@ on:
     branches:
       - main
     paths:
-      - projects.json
+      - projects/**
       - projects.schema.json
       - pyproject.toml
       - uv.lock
-      - scripts/sort_projects.py
+      - scripts/project_catalog.py
       - scripts/generate_readme.py
       - tests/**
       - .github/workflows/validate.yml
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   projects:
-    name: Validate projects.json
+    name: Validate projects
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -32,7 +32,7 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           if ! git diff --quiet "origin/${{ github.base_ref }}...HEAD" -- README.md; then
-            echo "::error::README.md is generated. Pull Requests should only edit \`projects.json\`."
+            echo "::error::README.md is generated. Edit project entries in projects/ instead."
             exit 1
           fi
 
@@ -40,10 +40,7 @@ jobs:
         uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
 
       - name: Validate project data
-        run: uv run check-jsonschema --schemafile projects.schema.json projects.json
-
-      - name: Check project ordering
-        run: uv run scripts/sort_projects.py --check
+        run: uv run scripts/project_catalog.py
 
       - name: Test README generation
         run: uv run pytest

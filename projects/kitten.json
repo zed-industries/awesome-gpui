@@ -1,0 +1,8 @@
+{
+  "name": "Kitten",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://mittai.app/kitten/beta",
+  "image": "https://raw.githubusercontent.com/abishek77s/kitten-community/main/icon.png",
+  "description": "Fast and lightweight API client."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "starlink-tray",
+  "category": "Apps",
+  "subcategory": "System Utilities",
+  "url": "https://github.com/DFanso/starlink-tray",
+  "image": "https://raw.githubusercontent.com/DFanso/starlink-tray/main/assets/starlink-48.png",
+  "description": "A tray and menu-bar app for Starlink: data usage for the billing cycle, live dish stats, per-hop packet-loss diagnostics, speed tests and a sky view of the satellites overhead."
+}

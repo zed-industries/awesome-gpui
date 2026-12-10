@@ -3,20 +3,7 @@
   "$id": "https://github.com/zed-industries/awesome-gpui/blob/main/projects.schema.json",
   "title": "Awesome GPUI projects",
   "description": "Schema for projects and resources listed by awesome-gpui.",
-  "type": "object",
-  "additionalProperties": false,
-  "required": ["projects"],
-  "properties": {
-    "$schema": {
-      "type": "string"
-    },
-    "projects": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/project"
-      }
-    }
-  },
+  "$ref": "#/$defs/project",
   "$defs": {
     "project": {
       "type": "object",

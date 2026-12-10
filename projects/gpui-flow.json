@@ -1,0 +1,7 @@
+{
+  "name": "gpui-flow",
+  "category": "Libraries",
+  "url": "https://github.com/pacifio/gpui-flow",
+  "image": "https://raw.githubusercontent.com/pacifio/gpui-flow/main/media/mindmap.png",
+  "description": "Visual node editor react flow for GPUI."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Fast Forward",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "url": "https://github.com/gaauwe/fast-forward",
+  "image": "https://raw.githubusercontent.com/gaauwe/fast-forward/develop/assets/app_icon.png",
+  "description": "A window switcher for macOS."
+}

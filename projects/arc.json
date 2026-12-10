@@ -1,0 +1,8 @@
+{
+  "name": "arc",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://github.com/Muhammad-Owais-Warsi/arc",
+  "image": "https://raw.githubusercontent.com/Muhammad-Owais-Warsi/arc/master/assets/logo/arc.png",
+  "description": "Fast and lightweight api client."
+}

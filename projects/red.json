@@ -1,0 +1,8 @@
+{
+  "name": "RED",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "url": "https://github.com/vojir-mikulas/red",
+  "image": "https://raw.githubusercontent.com/vojir-mikulas/red/main/assets/red.svg",
+  "description": "A fast, native database explorer, featuring an AI assistant that understands your schema, drafts queries for approval, and turns results into charts."
+}

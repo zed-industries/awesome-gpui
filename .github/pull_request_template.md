@@ -7,4 +7,4 @@ PR Body: [<project name>](<source repo URL, or website if the source isn't publi
 
 -->
 
-- [ ] I followed the [contribution guide](https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md).
+- [ ] I added or updated my project's JSON file in `projects/` and followed the [contribution guide](https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md).
