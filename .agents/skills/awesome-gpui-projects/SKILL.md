@@ -11,7 +11,6 @@ For each project:
 - The catalog links project names to `repo_url` when present and falls back to `website_url` otherwise.
 - Pages fetches stars and activity from GitHub `repo_url` values. The default local build skips this step. Missing metadata is not displayed.
 - Choose a schema-defined `category`.
-- Apps must have a schema-defined `subcategory`; other categories must not.
 - `icon` and `screenshot` are optional and must be HTTPS URLs. Prefer a stable repository-hosted square logo for `icon` and a still image showing the project in use for `screenshot`.
 - Keep descriptions concise and preserve existing style.
 
