@@ -17,11 +17,11 @@ Counts and activity are fetched at build time, not in the browser. Projects with
 sort after projects with a count (including zero); ties sort alphabetically.
 
 Use **Category** to browse apps, libraries, tooling, or resources.
-The existing `subcategory` still drives the README. Search, category, and sorting are shareable through the URL.
+Search, category, and sorting are shareable through the URL.
 
 ## Publishing
 
 The **Publish catalog** workflow builds `main` at 08:37 and 20:37 UTC and
 deploys `dist/` to GitHub Pages. To refresh sooner, choose **Actions → Publish
 catalog → Run workflow** on `main`. Pull requests build without GitHub metadata
-and check JavaScript syntax; they do not deploy. README generation is separate.
+and check JavaScript syntax; they do not deploy.
