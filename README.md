@@ -1,9 +1,9 @@
 # Awesome GPUI
 
-**[Browse the catalog →](https://zed-industries.github.io/awesome-gpui/)**
+Apps, libraries, and tools built with or for GPUI.
 
-Explore apps, libraries, and tools built with or for GPUI, a GPU-accelerated UI framework for Rust.
+[View the catalog](https://zed-industries.github.io/awesome-gpui/) · [Add your project](CONTRIBUTING.md)
+
+---
 
 [gpui.rs](https://www.gpui.rs) · [crates.io](https://crates.io/crates/gpui)
-
-To add or update a project, see the [contribution guide](CONTRIBUTING.md).
