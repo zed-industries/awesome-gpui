@@ -22,16 +22,6 @@
           "type": "string",
           "enum": ["Apps", "Libraries", "Tooling", "Resources"]
         },
-        "subcategory": {
-          "type": "string",
-          "enum": [
-            "Developer Tools",
-            "Productivity",
-            "Media",
-            "System Utilities",
-            "Demos & Examples"
-          ]
-        },
         "description": {
           "type": "string",
           "minLength": 1
@@ -60,27 +50,7 @@
           "pattern": "^https://",
           "description": "Project homepage or resource page, displayed when no repository URL is provided."
         }
-      },
-      "allOf": [
-        {
-          "if": {
-            "properties": {
-              "category": {
-                "const": "Apps"
-              }
-            },
-            "required": ["category"]
-          },
-          "then": {
-            "required": ["subcategory"]
-          },
-          "else": {
-            "not": {
-              "required": ["subcategory"]
-            }
-          }
-        }
-      ]
+      }
     }
   }
 }

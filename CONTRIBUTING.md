@@ -1,18 +1,34 @@
 # Add your GPUI project
 
-Add one JSON file under `projects/`, using an existing file as a model. Name it after the project using lowercase letters, digits, and hyphens (for example, `projects/my-app.json`). To update a listing, edit its existing file.
+Each project has its own JSON file in [`projects/`](projects/). If you're updating a listing, edit that file. If you're adding a project, copy [Zed's listing](projects/zed.json) and rename it after your project. Use lowercase letters, numbers, and hyphens, like `my-app.json`.
 
-Provide at least one canonical HTTPS link: `repo_url` for the source repository (or the project's directory within it), and `website_url` for the homepage or resource page. The README links the project name to `repo_url` when present and falls back to `website_url` otherwise. GitHub stars and activity come from `repo_url`.
+Fill in your project's `name` and write a short `description` of what it does. For `category`, pick `Apps`, `Libraries`, `Tooling`, or `Resources`.
 
-Use `icon` for a square project logo and `screenshot` for an image showing the project in use in the web catalog preview. Both fields are optional and take stable HTTPS image URLs.
+## Where can people find it?
 
-Validate and preview your change with [uv](https://docs.astral.sh/uv/):
+Include at least one of these links, or both if you have them:
+
+- `repo_url`: Where the code lives. If your project shares a repo with others, link to its folder.
+- `website_url`: Your project's homepage or the page you want people to visit.
+
+The project name links to the repo if you include one. Otherwise, it links to the website. We use the GitHub repo to look up stars and recent activity.
+
+You can also include an `icon` (a square logo) and a `screenshot` showing your project in use. Link directly to the image files somewhere they'll stay available. Use `https://` for all links and leave out any fields you don't need.
+
+## Preview your listing
+
+From the root of this repo, run these commands with [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv run scripts/project_catalog.py
-uv run scripts/generate_readme.py
+uv run scripts/build_catalog.py
+uv run python -m http.server --bind 127.0.0.1 --directory dist 8000
 ```
 
-Review the generated `README.md`, then run `git restore README.md` and open a pull request with just your project file change. The generator sorts the entries for you.
+Open the [local preview](http://127.0.0.1:8000/?category=) and search for your project. Check that the description looks right, the links work, and any images load. You won't see stars or activity in this preview, so you don't need a GitHub token.
+
+## Send us your change
+
+Open a pull request with just your project's JSON file. We update the [catalog](https://zed-industries.github.io/awesome-gpui/) twice a day, so it may take a few hours for your change to show up after we merge it.
 
 If your open PR still edits the old `projects.json`, you don't need to resolve the conflict yourself. A maintainer will move the entry into its own file during review.

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome GPUI</title>
+<link rel="stylesheet" href="./catalog.css">
+<script type="module" src="./catalog.js"></script>
+<main>
+  <header>
+    <h1>Awesome GPUI</h1>
+    <a class="contribute" href="https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md">Add a project ↗</a>
+    <p>Explore apps, libraries, and tools built with or for <a href="https://www.gpui.rs">GPUI</a>.</p>
+  </header>
+  <form id="filters" aria-label="Catalog filters">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="q" type="search" aria-label="Search projects" placeholder="Search projects…">
+    </label>
+    <label class="choice">Category<select id="category"><option value="">All</option></select></label>
+    <label class="choice">Sort by<select id="sort"><option value="stars" selected>Stars</option><option value="az">Name</option></select></label>
+  </form>
+  <p id="star-note" hidden>No star counts in this build. Rebuild with <code>--github-metadata</code> to fetch them.</p>
+  <p id="status" role="status">Loading projects…</p>
+  <section id="results" class="grid" aria-label="Projects"></section>
+</main>
+<dialog id="preview" aria-labelledby="preview-name">
+  <form method="dialog"><strong id="preview-name"></strong><button aria-label="Close preview" autofocus>×</button></form>
+  <img alt="">
+</dialog>
+</html>

@@ -1,7 +1,6 @@
 {
   "name": "Futureboard Studio",
   "category": "Apps",
-  "subcategory": "Media",
   "repo_url": "https://github.com/futureboard/Futureboard",
   "icon": "https://raw.githubusercontent.com/futureboard/futureboard/main/packages/shared/app/icons/app.png",
   "description": "An open-source digital audio workstation with Native GPUI, React WebUI, Rust DSP, and native plugin hosting."

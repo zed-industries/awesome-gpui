@@ -1,0 +1,9 @@
+{
+  "name": "Ardia",
+  "category": "Apps",
+  "repo_url": "https://github.com/ardia-browser/ardia",
+  "website_url": "https://ardia.dev",
+  "icon": "https://raw.githubusercontent.com/ardia-browser/ardia/main/apps/site/src/assets/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ardia-browser/ardia/main/apps/site/src/assets/shots/window.webp",
+  "description": "A native cross-platform web browser built with Rust, GPUI, and Chromium, featuring a vertical sidebar, spaces, split views, custom themes, and an opt-in plugin system."
+}

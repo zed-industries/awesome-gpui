@@ -1,0 +1,8 @@
+{
+  "name": "Brainstorm",
+  "category": "Apps",
+  "repo_url": "https://github.com/agustinrobledo/brainstorm",
+  "website_url": "https://brainstorm.agustinrobledo.com",
+  "icon": "https://raw.githubusercontent.com/agustinrobledo/brainstorm/main/crates/brain-app/assets/icon/AppIcon.png",
+  "description": "An infinite canvas for notes, links, images and files that Claude reads and writes through a local MCP server."
+}
