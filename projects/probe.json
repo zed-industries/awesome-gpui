@@ -1,7 +1,6 @@
 {
   "name": "Probe",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/crizant/probe",
   "icon": "https://raw.githubusercontent.com/crizant/probe/refs/heads/main/docs/assets/probe-app-icon.png",
   "description": "A native, local-first HTTP, GraphQL, and WebSocket client for macOS, Windows, and Linux, built with Rust and GPUI, with a CLI for automation and Git-friendly OpenCollection files."

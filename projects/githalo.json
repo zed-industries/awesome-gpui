@@ -1,7 +1,6 @@
 {
   "name": "GitHalo",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/chobitsX/githalo",
   "icon": "https://raw.githubusercontent.com/chobitsX/githalo/main/docs/design/githalo-logo.png",
   "description": "Open-source native desktop Git client for macOS and Windows with a grouped multi-repo sync board, first-class Git worktree workspace, interactive rebase, 3-way conflict editor, hunk staging, and unified Stash/Shelf."
