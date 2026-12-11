@@ -1,4 +1,4 @@
-"""Validate and load the project catalog in README display order."""
+"""Validate and load the project catalog in schema category order."""
 
 import json
 import re

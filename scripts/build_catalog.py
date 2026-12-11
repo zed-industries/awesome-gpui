@@ -1,4 +1,4 @@
-"""Build the static catalog prototype into dist/."""
+"""Build the static catalog into dist/."""
 
 import argparse
 import hashlib
@@ -8,7 +8,7 @@ import shutil
 
 from dotenv import load_dotenv
 
-from generate_readme import collect_metadata
+from github_metadata import add_metadata
 from project_catalog import ROOT, load_projects
 
 
@@ -18,13 +18,12 @@ def main():
                         help="Fetch GitHub repository stars and activity")
     args = parser.parse_args()
     projects = load_projects()
-    metadata = {}
     if args.github_metadata:
         load_dotenv(ROOT / ".env")
         token = os.environ.get("GITHUB_TOKEN")
         if not token:
             parser.error("--github-metadata requires GITHUB_TOKEN to avoid GitHub's anonymous rate limit")
-        metadata = collect_metadata(projects, token)
+        add_metadata(projects, token)
     source = ROOT / "site"
     output = ROOT / "dist"
     output.mkdir(exist_ok=True)
@@ -38,11 +37,6 @@ def main():
     (output / "index.html").write_text(html, encoding="utf-8")
     for filename in ("github.svg", "gitlab.svg", "star.svg", "THIRD-PARTY-NOTICES.md"):
         shutil.copyfile(source / filename, output / filename)
-    for project in projects:
-        result = metadata.get(id(project), {})
-        repository = result.get("metadata") or {}
-        project["stars"] = repository.get("stargazers_count")
-        project["activity"] = {"🟢": "active", "🟡": "quiet", "⚪": "dormant", "📦": "archived"}.get(result.get("status"))
     (output / "catalog.json").write_text(json.dumps(projects, ensure_ascii=False), encoding="utf-8")
     print(f"Built dist/ with {len(projects)} projects.")
 
