@@ -1,7 +1,6 @@
 {
   "name": "Lumi",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/CES-Ltd/Lumi",
   "description": "A Unified Cowork & Code Agent to control - Cursor, Claude, Crush/ OpenCode , Hermes, Codex",
   "screenshot": "https://raw.githubusercontent.com/CES-Ltd/Lumi/main/apps/lumi-gpui/docs/media/01-chat.png"

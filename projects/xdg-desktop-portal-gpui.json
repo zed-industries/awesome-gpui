@@ -1,7 +1,6 @@
 {
   "name": "xdg-desktop-portal-gpui",
   "category": "Apps",
-  "subcategory": "System Utilities",
   "screenshot": "https://raw.githubusercontent.com/M0Rf30/xdg-desktop-portal-gpui/main/docs/app-chooser.png",
   "description": "xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, screen capture, printing and more, without GTK or Qt.",
   "repo_url": "https://github.com/M0Rf30/xdg-desktop-portal-gpui"

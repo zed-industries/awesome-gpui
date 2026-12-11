@@ -1,7 +1,6 @@
 {
   "name": "WEEP",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/ragtux/WEEP",
   "icon": "https://raw.githubusercontent.com/ragtux/WEEP/main/crates/weep/assets/icons/weep/weep.png",
   "description": "A native code editor in the shape of JetBrains Fleet, with Files, Search, Git, Terminal and Run tools, a rust-analyzer Smart Mode, and Fleet's own theme, keymap and settings files loaded unchanged.",

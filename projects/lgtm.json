@@ -1,7 +1,6 @@
 {
   "name": "lgtm",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/ellie/lgtm",
   "description": "A fast, native code review app built with Rust and GPUI.",
   "screenshot": "https://raw.githubusercontent.com/ellie/lgtm/main/screenies/lgtm.jpeg"

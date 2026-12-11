@@ -1,7 +1,6 @@
 {
   "name": "postman-gpui",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/847850277/postman-gpui",
   "icon": "https://raw.githubusercontent.com/847850277/postman-gpui/main/image.png",
   "description": "A simple graphical user interface application for making HTTP requests, inspired by Postman."
