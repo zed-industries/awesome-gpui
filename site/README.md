@@ -11,7 +11,7 @@ Open http://localhost:8000. Build again after changing project data or site file
 `dist/` is disposable and not checked in. No GitHub login, metadata fetch, or
 deployment is required.
 
-To try **Most stars** with live counts, supply `GITHUB_TOKEN` through your
+To try **Stars** with live counts, supply `GITHUB_TOKEN` through your
 environment or local `.env`, then run `uv run scripts/build_catalog.py --github-metadata`.
 Counts and activity are fetched at build time, not in the browser. Projects without a count
 sort after projects with a count (including zero); ties sort alphabetically.

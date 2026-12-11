@@ -152,13 +152,12 @@ async function start() {
       const text = `${project.name} ${project.description}`.toLowerCase();
       return words.every(word => text.includes(word));
     });
-    const direction = sort.value === "za" ? -1 : 1;
     matches.sort((a, b) => {
       if (sort.value === "stars") {
         const byStars = (b.stars ?? -1) - (a.stars ?? -1);
         if (byStars) return byStars;
       }
-      return direction * collator.compare(a.name, b.name);
+      return collator.compare(a.name, b.name);
     });
     results.replaceChildren(...matches.map(project => {
       if (!cards.has(project)) cards.set(project, card(project));
