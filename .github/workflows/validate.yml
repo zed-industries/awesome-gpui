@@ -12,6 +12,8 @@ on:
       - uv.lock
       - scripts/project_catalog.py
       - scripts/generate_readme.py
+      - scripts/build_catalog.py
+      - site/**
       - tests/**
       - .github/workflows/validate.yml
 
@@ -44,3 +46,8 @@ jobs:
 
       - name: Test README generation
         run: uv run pytest
+
+      - name: Build static catalog without GitHub metadata
+        run: |
+          uv run --locked scripts/build_catalog.py
+          node --check dist/catalog.js
