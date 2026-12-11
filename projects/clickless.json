@@ -1,7 +1,6 @@
 {
   "name": "Clickless",
   "category": "Apps",
-  "subcategory": "System Utilities",
   "repo_url": "https://github.com/smresponsibilities/clickless",
   "icon": "https://raw.githubusercontent.com/smresponsibilities/clickless/main/assets/icons/generated/app-1024.png",
   "description": "A keyboard-driven pointer controller with recursive two-letter target grids, Vi-style H/J/K/L movement and low-level OS event hooks. Built in Rust with a GPUI settings and practice UI; Windows primary, Linux and macOS backends experimental."
