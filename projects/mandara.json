@@ -1,0 +1,9 @@
+{
+  "name": "Mandara",
+  "category": "Apps",
+  "icon": "https://raw.githubusercontent.com/theHamdiz/mandara/main/assets/brand/mandara-256.png",
+  "screenshot": "https://raw.githubusercontent.com/theHamdiz/mandara/main/docs/screenshots/bar-style-expressive.webp",
+  "description": "A Wayland desktop shell with bar presets, a dock, launcher, notifications, a live design studio and built-in plugins, theming GTK, Qt and terminals from one palette, across niri, Hyprland, Sway, River and other compositors.",
+  "repo_url": "https://github.com/theHamdiz/mandara",
+  "website_url": "https://thehamdiz.github.io/mandara/"
+}
