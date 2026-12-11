@@ -1,5 +1,25 @@
+/* Match the typefaces and font sources used by gpui.rs. */
+@font-face {
+  font-family: "IBM Plex Serif";
+  src: url("https://cdn.delta.dev/fonts/IBMPlexSerif-Var.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("https://cdn.delta.dev/fonts/iAWriterQuattroV.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lilex";
+  src: url("https://cdn.zed.dev/fonts/Lilex-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
 :root {
   color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
   --bg: #f7f8fa;
   --panel: #fff;
   --text: #191e29;
@@ -7,7 +27,7 @@
   --line: #dfe3ea;
   --accent: #2857cb;
   --chip: #eef3ff;
-  font: 16px/1.5 system-ui, sans-serif;
+  font: 16px/1.5 "iA Writer Quattro S", ui-sans-serif, system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -21,9 +41,11 @@ a { color: var(--accent); text-underline-offset: .2em; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 main { max-width: 77rem; margin: auto; padding-inline: clamp(1rem, 4vw, 3rem); }
 header { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; margin: clamp(1.75rem, 5vw, 4rem) 0 2rem; }
-h1 { margin: 0; font-size: clamp(1.65rem, 5vw, 2.9rem); line-height: 1.15; letter-spacing: -.05em; }
+h1, h2, #preview-name { font-family: "IBM Plex Serif", ui-serif, Georgia, serif; }
+code, .stars { font-family: "Lilex", ui-monospace, monospace; }
+h1 { margin: 0; font-size: clamp(1.65rem, 5vw, 2.9rem); font-weight: 400; line-height: 1.15; letter-spacing: -.05em; }
 header p { flex-basis: 100%; color: var(--muted); margin: 0; font-size: .95rem; }
-.contribute { margin-left: auto; background: var(--text); color: var(--panel); font-size: .85rem; font-weight: 600; text-decoration: none; padding: .55rem .95rem; border-radius: .55rem; }
+.contribute { margin-left: auto; background: var(--text); color: var(--panel); font-size: .85rem; text-decoration: none; padding: .55rem .95rem; border-radius: .55rem; }
 .contribute:hover { background: var(--accent); }
 input, select, button { min-width: 0; font: inherit; color: inherit; background: none; border: 0; padding: 0; }
 button, select { cursor: pointer; }
@@ -37,7 +59,6 @@ button, select { cursor: pointer; }
 .choice::before { content: ""; position: absolute; inset-block: 22%; inset-inline-start: 0; border-inline-start: 1px solid var(--line); }
 #filters :is(input, select) { color: var(--text); height: 100%; outline: none; }
 input { flex: 1; }
-select { font-weight: 550; }
 #status, #star-note { color: var(--muted); font-size: .825rem; margin: 1.25rem 0 .75rem; }
 #results { display: grid; gap: .75rem; padding-bottom: 3rem; }
 .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
@@ -80,7 +101,7 @@ select { font-weight: 550; }
 .icon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; flex: none; border-radius: .6rem; color: var(--accent); font-weight: 700; overflow: hidden; }
 .icon:not(:has(img)) { background: var(--chip); }
 .icon img { width: 100%; height: 100%; object-fit: contain; }
-h2 { font-size: 1.05rem; font-weight: 650; letter-spacing: -.02em; margin: 0; overflow-wrap: anywhere; }
+h2 { font-size: 1.05rem; font-weight: 500; letter-spacing: -.02em; margin: 0; overflow-wrap: anywhere; }
 h2 a { color: inherit; text-decoration: none; }
 h2 a:hover, .project-link:hover { color: var(--accent); }
 .category { color: var(--muted); font-size: .8rem; }
