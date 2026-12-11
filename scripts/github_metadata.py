@@ -11,17 +11,16 @@ from urllib.request import Request, urlopen
 METADATA_WORKERS = 8
 
 
-def github_get(path: str, token: str | None, params: dict[str, str] | None = None) -> Any:
+def github_get(path: str, token: str, params: dict[str, str] | None = None) -> Any:
     url = f"https://api.github.com{path}"
     if params:
         url = f"{url}?{urlencode(params)}"
     headers = {
         "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
         "User-Agent": "awesome-gpui-catalog",
         "X-GitHub-Api-Version": "2022-11-28",
     }
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
     with urlopen(Request(url, headers=headers), timeout=30) as response:
         return json.load(response)
 
@@ -62,7 +61,7 @@ def github_target(url: str) -> tuple[str, str | None] | None:
     return f"{owner}/{repository_name}", path
 
 
-def add_metadata(projects: list[dict[str, Any]], token: str | None) -> None:
+def add_metadata(projects: list[dict[str, Any]], token: str) -> None:
     """Enrich entries in place, sharing requests across projects in the same repo."""
     targets = [github_target(project.get("repo_url", "")) for project in projects]
     errors = set()

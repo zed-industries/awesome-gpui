@@ -14,7 +14,7 @@ from project_catalog import ROOT, load_projects
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--github-metadata", "--github-stars", action="store_true",
+    parser.add_argument("--github-metadata", action="store_true",
                         help="Fetch GitHub repository stars and activity")
     args = parser.parse_args()
     projects = load_projects()

@@ -75,11 +75,11 @@ def test_shared_targets_are_deduplicated_and_non_github_is_skipped(monkeypatch):
         return [] if params else metadata()
 
     monkeypatch.setattr(github_metadata, "github_get", fetch)
-    github_metadata.add_metadata(projects, None)
+    github_metadata.add_metadata(projects, "test-token")
 
     assert calls == [
-        ("/repos/owner/repo", None, None),
-        ("/repos/owner/repo/commits", None, {"path": "src", "per_page": "1"}),
+        ("/repos/owner/repo", "test-token", None),
+        ("/repos/owner/repo/commits", "test-token", {"path": "src", "per_page": "1"}),
     ]
     assert projects[0]["activity"] == "active"
     assert projects[1]["activity"] is projects[2]["activity"] is None
@@ -108,7 +108,7 @@ def test_failures_preserve_fallbacks_and_sorted_warnings(monkeypatch, capsys):
         return metadata(archived=path.endswith("/archive"))
 
     monkeypatch.setattr(github_metadata, "github_get", fetch)
-    github_metadata.add_metadata(projects, None)
+    github_metadata.add_metadata(projects, "test-token")
 
     assert ("/repos/z/missing/commits", {"path": "src", "per_page": "1"}) not in calls
     assert "stars" not in projects[0]
