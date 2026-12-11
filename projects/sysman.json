@@ -1,7 +1,6 @@
 {
   "name": "sysman",
   "category": "Apps",
-  "subcategory": "System Utilities",
   "repo_url": "https://github.com/mah3uz/sysman",
   "icon": "https://raw.githubusercontent.com/mah3uz/sysman/main/assets/logo.svg",
   "description": "A system monitor for Linux desktops: a small collector daemon that records what your machine is doing, and a native app that shows it live and as history."
