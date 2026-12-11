@@ -17,8 +17,7 @@ Counts and activity are fetched at build time, not in the browser. Projects with
 sort after projects with a count (including zero); ties sort alphabetically.
 
 Use **Category** to browse apps, libraries, tooling, or resources.
-The existing `subcategory` still drives the README. Search, category, sorting, and view are shareable through
-the URL.
+The existing `subcategory` still drives the README. Search, category, and sorting are shareable through the URL.
 
 ## Publishing
 

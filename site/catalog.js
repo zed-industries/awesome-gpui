@@ -1,7 +1,6 @@
 const form = document.querySelector("#filters");
 const fields = [...form.querySelectorAll("input, select")];
 const [search, category, sort] = fields;
-const views = form.querySelectorAll("[data-view]");
 const preview = document.querySelector("#preview");
 preview.addEventListener("click", event => {
   if (event.target === preview) preview.close();
@@ -144,10 +143,6 @@ async function start() {
   }
   const defaults = new Map(fields.map(field => [field, field.value]));
   if ([...category.options].some(option => option.value === "Apps")) defaults.set(category, "Apps");
-  function setView(value) {
-    results.className = value === "list" ? "list" : "grid";
-    for (const button of views) button.setAttribute("aria-pressed", button.dataset.view === results.className);
-  }
   const cards = new Map();
   function render() {
     starNote.hidden = sort.value !== "stars" || hasStars;
@@ -180,14 +175,12 @@ async function start() {
       field.value = params.get(field.id) ?? defaults.get(field);
       if (field instanceof HTMLSelectElement && field.selectedIndex < 0) field.value = defaults.get(field);
     }
-    setView(params.get("view"));
     render();
   }
 
   function saveFilters() {
     const url = new URL(location.href);
-    if (results.className === "list") url.searchParams.set("view", "list");
-    else url.searchParams.delete("view");
+    url.searchParams.delete("view");
     url.searchParams.delete("type");
     url.searchParams.delete("tag");
     for (const field of fields) {
@@ -196,10 +189,6 @@ async function start() {
     }
     history.replaceState(null, "", url);
   }
-  for (const button of views) button.addEventListener("click", () => {
-    setView(button.dataset.view);
-    saveFilters();
-  });
   form.addEventListener("input", () => {
     render();
     saveFilters();
