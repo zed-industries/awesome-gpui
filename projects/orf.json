@@ -2,7 +2,7 @@
   "name": "orf",
   "category": "Apps",
   "subcategory": "Media",
-  "icon": "https://raw.githubusercontent.com/M0Rf30/orf/main/crates/orf-ui/assets/icon-256.png",
-  "description": "Soulseek client with a desktop and web UI from one gpui codebase, a daemon with a slskd-compatible API, and streaming.",
+  "icon": "https://raw.githubusercontent.com/M0Rf30/orf/main/resources/icons/hicolor/scalable/apps/io.github.m0rf30.orf.svg",
+  "description": "Soulseek client on par with Nicotine+, plus an slskd-compatible daemon with a web UI, a download-to-library pipeline, and streaming of Soulseek files to Subsonic players.",
   "repo_url": "https://github.com/M0Rf30/orf"
 }

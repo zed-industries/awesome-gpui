@@ -2,8 +2,8 @@
   "name": "emporio",
   "category": "Apps",
   "subcategory": "System Utilities",
-  "icon": "https://raw.githubusercontent.com/M0Rf30/emporio/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.Emporio.svg",
+  "icon": "https://raw.githubusercontent.com/M0Rf30/emporio/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.emporio.svg",
   "screenshot": "https://raw.githubusercontent.com/M0Rf30/emporio/main/design/shots/01-explore.png",
-  "description": "Flatpak app store modelled on Bazaar: browse Flathub, install, update and manage permissions and repositories.",
+  "description": "Software center for Linux: Flatpak apps modelled on Bazaar, OS updates through systemd-sysupdate and firmware updates through fwupd, in one queue.",
   "repo_url": "https://github.com/M0Rf30/emporio"
 }
