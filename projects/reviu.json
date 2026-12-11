@@ -1,7 +1,6 @@
 {
   "name": "Reviu",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/reviu-dev/reviu",
   "icon": "https://raw.githubusercontent.com/reviu-dev/reviu/main/.github/assets/icon.png",
   "description": "A native Rust and GPUI desktop app for reviewing agent-written code, with local Git workflows, inline diff feedback, and pull request review."

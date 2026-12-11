@@ -1,7 +1,6 @@
 {
   "name": "rustyfiles",
   "category": "Apps",
-  "subcategory": "Productivity",
   "repo_url": "https://github.com/gelenmedya/rustyfiles",
   "icon": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/crates/rf-app/assets/rustyfiles.png",
   "description": "A file manager for Windows that never freezes: tabs and dual panes, Explorer's own context menus, fast copying, a built-in archive engine, quick previews, and an optional dock, Start menu and desktop that can stand in for Explorer's shell.",

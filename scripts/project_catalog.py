@@ -47,12 +47,10 @@ def load_projects(directory=ROOT / "projects"):
 
     properties = schema["$defs"]["project"]["properties"]
     categories = properties["category"]["enum"]
-    subcategories = properties["subcategory"]["enum"]
     return sorted(
         projects,
         key=lambda entry: (
             categories.index(entry["category"]),
-            subcategories.index(entry["subcategory"]) if "subcategory" in entry else len(subcategories),
             entry["name"].casefold(),
             entry["name"],
         ),

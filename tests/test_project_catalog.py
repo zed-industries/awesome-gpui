@@ -18,11 +18,11 @@ def write_project(directory, slug, *, name=None, category="Libraries", **extra):
 
 
 def test_catalog_sort_uses_schema_order_and_project_name(tmp_path):
-    write_project(tmp_path, "a", name="Zulu", category="Apps", subcategory="Developer Tools", repo_url="https://github.com/owner/a")
-    write_project(tmp_path, "b", name="alpha", category="Apps", subcategory="Productivity", website_url="https://example.com/b")
-    write_project(tmp_path, "c", name="beta", category="Apps", subcategory="Developer Tools", website_url="https://example.com/c")
+    write_project(tmp_path, "a", name="Zulu", category="Apps", repo_url="https://github.com/owner/a")
+    write_project(tmp_path, "b", name="alpha", category="Apps", website_url="https://example.com/b")
+    write_project(tmp_path, "c", name="beta", category="Apps", website_url="https://example.com/c")
     write_project(tmp_path, "d", name="Able", website_url="https://example.com/d", repo_url="https://github.com/owner/d")
-    assert [entry["name"] for entry in load_projects(tmp_path)] == ["beta", "Zulu", "alpha", "Able"]
+    assert [entry["name"] for entry in load_projects(tmp_path)] == ["alpha", "beta", "Zulu", "Able"]
 
 
 def test_catalog_reports_invalid_entry_filename(tmp_path):
@@ -31,8 +31,8 @@ def test_catalog_reports_invalid_entry_filename(tmp_path):
         load_projects(tmp_path)
 
 
-def test_catalog_requires_app_subcategory(tmp_path):
-    write_project(tmp_path, "invalid", category="Apps", website_url="https://example.com")
+def test_catalog_rejects_obsolete_subcategory(tmp_path):
+    write_project(tmp_path, "invalid", category="Apps", subcategory="Media", website_url="https://example.com")
     with pytest.raises(ValueError, match=r"invalid\.json: .*subcategory"):
         load_projects(tmp_path)
 

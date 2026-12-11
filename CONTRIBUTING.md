@@ -2,7 +2,7 @@
 
 Add one JSON file under `projects/`, using an existing file as a model. Name it after the project using lowercase letters, digits, and hyphens (for example, `projects/my-app.json`). To update a listing, edit its existing file.
 
-Choose a `category` from the [schema](projects.schema.json). Include a `subcategory` only for apps, where it is required.
+Choose a `category` from the [schema](projects.schema.json): `Apps`, `Libraries`, `Tooling`, or `Resources`.
 
 Provide at least one canonical HTTPS link: `repo_url` for the source repository (or the project's directory within it), and `website_url` for the homepage or resource page. Include both when available. The catalog links the project name to `repo_url` first and uses GitHub repositories for stars and activity.
 
