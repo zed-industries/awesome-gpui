@@ -1,0 +1,9 @@
+{
+  "name": "Parallax",
+  "category": "Libraries",
+  "repo_url": "https://github.com/xuckless/parallax",
+  "website_url": "https://xuckless.github.io/parallax/",
+  "icon": "https://raw.githubusercontent.com/xuckless/parallax/main/assets/brand/mark.svg",
+  "screenshot": "https://raw.githubusercontent.com/xuckless/parallax/3dcdcc2c28ff1c6b7ee6c6a68a6cabf62aeaae28/examples/widgets/goldens/neutral-dark.png",
+  "description": "Takes GPUI apps to Android, iOS, the web and touchscreens, and keeps up with Zed's GPUI. Adds touch and text input ported from Flutter, ready-made widgets that all animate, CSS-like styling, custom shaders, native views and accessibility."
+}

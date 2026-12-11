@@ -1,7 +1,6 @@
 {
   "name": "Pulsar-Native",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/Far-Beyond-Pulsar/Pulsar-Native",
   "icon": "https://github.com/user-attachments/assets/e36bfc3b-f5e8-437e-a50a-967ee254a0eb",
   "description": "The next-generation game engine that you deserve implemented in rust on top of GPUI."
