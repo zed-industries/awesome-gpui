@@ -1,0 +1,8 @@
+{
+  "name": "Kver",
+  "category": "Apps",
+  "subcategory": "Productivity",
+  "repo_url": "https://github.com/JonGretar/Kver",
+  "icon": "https://raw.githubusercontent.com/JonGretar/Kver/main/assets/icons/png/256.png",
+  "description": "A keyboard-friendly PDF reader that keeps document reading at front and centre"
+}
