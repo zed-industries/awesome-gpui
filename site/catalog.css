@@ -27,11 +27,14 @@ header p { flex-basis: 100%; color: var(--muted); margin: 0; font-size: .95rem; 
 .contribute:hover { background: var(--accent); }
 input, select, button { min-width: 0; font: inherit; color: inherit; background: none; border: 0; padding: 0; }
 button, select { cursor: pointer; }
-#filters { display: flex; gap: .65rem; flex-wrap: wrap; font-size: .875rem; }
-#filters label { display: flex; align-items: center; height: 2.7rem; padding-inline: .75rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--panel); gap: .5rem; color: var(--muted); }
-#filters label:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px var(--chip); }
+#filters { display: flex; font-size: .875rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--panel); }
+#filters label { display: flex; align-items: center; height: 2.75rem; padding-inline: .75rem; gap: .5rem; color: var(--muted); }
+#filters:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px var(--chip); }
+#filters label:focus-within { color: var(--accent); }
 #filters svg { width: 1.1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.search { flex: 1 1 15rem; }
+.search { flex: 1; }
+.choice { position: relative; }
+.choice::before { content: ""; position: absolute; inset-block: 22%; inset-inline-start: 0; border-inline-start: 1px solid var(--line); }
 #filters :is(input, select) { color: var(--text); height: 100%; outline: none; }
 input { flex: 1; }
 select { font-weight: 550; }
@@ -101,11 +104,17 @@ dialog form { display: flex; align-items: center; justify-content: space-between
 dialog button { font-size: 1.5rem; width: 2rem; }
 dialog img { display: block; width: min(86vw, 70rem); max-width: 100%; max-height: 77dvh; object-fit: contain; margin: auto; }
 @media (max-width: 48rem) {
-  .search { flex-basis: 100%; }
+  #filters { flex-wrap: wrap; }
+  .search { flex-basis: 100%; border-bottom: 1px solid var(--line); font-size: 1rem; }
+  .search + .choice::before { display: none; }
   .choice { flex: 1; justify-content: space-between; }
 }
 @media (max-width: 30rem) {
   .contribute { font-size: .78rem; padding: .4rem .5rem; }
-  #filters .choice { flex-direction: column; align-items: start; height: auto; border: 0; background: none; padding: 0; gap: .15rem; font-size: .8rem; }
-  #filters select { font-size: .875rem; height: 2rem; max-width: 100%; }
+  #filters .choice { padding-inline: .5rem; gap: .25rem; font-size: .8rem; }
+  #filters select { font-size: .875rem; }
+}
+@media (max-width: 24rem) {
+  .choice span { display: none; }
+  .choice select { width: 100%; text-align: center; }
 }

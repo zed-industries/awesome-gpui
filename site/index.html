@@ -16,8 +16,14 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
       <input id="q" type="search" aria-label="Search projects" placeholder="Search projects…">
     </label>
-    <label class="choice">Category<select id="category"><option value="">All</option></select></label>
-    <label class="choice">Sort by<select id="sort"><option value="stars" selected>Stars</option><option value="az">Name</option></select></label>
+    <label class="choice">
+      <span id="category-label">Category</span>
+      <select id="category" aria-labelledby="category-label"><option value="">All</option></select>
+    </label>
+    <label class="choice">
+      <span id="sort-label">Sort by</span>
+      <select id="sort" aria-labelledby="sort-label"><option value="stars" selected>Stars</option><option value="az">Name</option></select>
+    </label>
   </form>
   <p id="star-note" hidden>No star counts in this build. Rebuild with <code>--github-metadata</code> to fetch them.</p>
   <p id="status" role="status">Loading projects…</p>
