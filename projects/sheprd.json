@@ -1,0 +1,10 @@
+{
+  "name": "Sheprd",
+  "category": "Apps",
+  "subcategory": "Developer Tools",
+  "repo_url": "https://github.com/sheprd-labs/sheprd",
+  "website_url": "https://sheprd.org",
+  "description": "A native workspace for terminals and AI coding agents on macOS, Linux, and Windows, with Git worktrees and code review across local, SSH, and cloud machines.",
+  "icon": "https://raw.githubusercontent.com/sheprd-labs/sheprd/main/assets/icons/sheprd-icon-square.png",
+  "screenshot": "https://raw.githubusercontent.com/sheprd-labs/sheprd/main/docs/screenshots/workspaces.png"
+}
