@@ -11,7 +11,9 @@ on:
       - pyproject.toml
       - uv.lock
       - scripts/project_catalog.py
-      - scripts/generate_readme.py
+      - scripts/github_metadata.py
+      - scripts/build_catalog.py
+      - site/**
       - tests/**
       - .github/workflows/validate.yml
 
@@ -25,22 +27,15 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          fetch-depth: 0
-
-      - name: Ensure README is not modified
-        if: github.event_name == 'pull_request'
-        run: |
-          if ! git diff --quiet "origin/${{ github.base_ref }}...HEAD" -- README.md; then
-            echo "::error::README.md is generated. Edit project entries in projects/ instead."
-            exit 1
-          fi
 
       - name: Install uv
         uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
 
-      - name: Validate project data
-        run: uv run scripts/project_catalog.py
-
-      - name: Test README generation
+      - name: Test catalog validation and GitHub metadata
         run: uv run pytest
+
+      - name: Validate project data and build static catalog
+        run: uv run --locked scripts/build_catalog.py
+
+      - name: Check JavaScript syntax
+        run: node --check dist/catalog.js

@@ -1,7 +1,6 @@
 {
   "name": "Rivu",
   "category": "Apps",
-  "subcategory": "Media",
   "repo_url": "https://github.com/rtgiskard/rivu",
   "icon": "https://raw.githubusercontent.com/rtgiskard/rivu/main/crates/rivu-presentation/data/icons/rivu.svg",
   "description": "A lightweight, local-first Linux music player with library management, playlists, a persistent playback queue, dockable panels, GPU-rendered textures, audio visualizations, and audio processing tools including EQ."

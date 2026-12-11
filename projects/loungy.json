@@ -1,7 +1,6 @@
 {
   "name": "Loungy",
   "category": "Apps",
-  "subcategory": "Productivity",
   "repo_url": "https://github.com/MatthiasGrandl/Loungy",
   "icon": "https://raw.githubusercontent.com/MatthiasGrandl/Loungy/main/icons/icon_512x512@2x@2x.png",
   "description": "App launcher in the vein of Spotlight, Alfred, Raycast."
