@@ -1,7 +1,6 @@
 {
   "name": "OpenMango",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/ggagosh/openmango",
   "icon": "https://raw.githubusercontent.com/ggagosh/openmango/main/assets/logo/openmango.png",
   "description": "A native, GPU-accelerated MongoDB workbench for macOS, built with Rust and GPUI."

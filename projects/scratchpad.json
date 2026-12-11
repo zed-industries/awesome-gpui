@@ -1,7 +1,6 @@
 {
   "name": "Scratchpad",
   "category": "Apps",
-  "subcategory": "Productivity",
   "repo_url": "https://github.com/the-inconvenience-store/scratchpad",
   "icon": "https://raw.githubusercontent.com/the-inconvenience-store/scratchpad/main/resources/icons/icon.png",
   "description": "A keyboard-first, multi-document scratchpad for Rust code and text blocks on macOS, built with GPUI, GPUI Component, and SQLite."

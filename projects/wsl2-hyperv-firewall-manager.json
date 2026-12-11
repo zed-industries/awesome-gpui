@@ -1,7 +1,6 @@
 {
   "name": "WSL2-HyperV-Firewall-Manager",
   "category": "Apps",
-  "subcategory": "System Utilities",
   "repo_url": "https://github.com/ssut/WSL2-HyperV-Firewall-Manager",
   "icon": "https://raw.githubusercontent.com/ssut/WSL2-HyperV-Firewall-Manager/main/assets/icon.png",
   "description": "A WSL2 Hyper-V Firewall Management GUI for mirrored WSL2 networking built with Rust and GPUI."
