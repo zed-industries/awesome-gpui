@@ -1,4 +1,4 @@
-"""Validate and load the project catalog in schema category order."""
+"""Validate projects and load the catalog with its schema-defined categories."""
 
 import json
 import re
@@ -15,7 +15,7 @@ def url_key(url):
     return parts._replace(netloc=parts.netloc.lower(), path=parts.path.rstrip("/"))
 
 
-def load_projects(directory=ROOT / "projects"):
+def load_catalog(directory=ROOT / "projects"):
     schema = json.loads((ROOT / "projects.schema.json").read_text(encoding="utf-8"))
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
     paths = sorted(directory.glob("*.json"))
@@ -47,18 +47,11 @@ def load_projects(directory=ROOT / "projects"):
 
     properties = schema["$defs"]["project"]["properties"]
     categories = properties["category"]["enum"]
-    return sorted(
-        projects,
-        key=lambda entry: (
-            categories.index(entry["category"]),
-            entry["name"].casefold(),
-            entry["name"],
-        ),
-    )
+    return {"categories": categories, "projects": projects}
 
 
 if __name__ == "__main__":
     try:
-        print(f"Validated {len(load_projects())} projects.")
+        print(f"Validated {len(load_catalog()['projects'])} projects.")
     except ValueError as error:
         raise SystemExit(str(error))

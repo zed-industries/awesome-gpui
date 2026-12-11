@@ -9,7 +9,7 @@ import shutil
 from dotenv import load_dotenv
 
 from github_metadata import add_metadata
-from project_catalog import ROOT, load_projects
+from project_catalog import ROOT, load_catalog
 
 
 def main():
@@ -17,7 +17,8 @@ def main():
     parser.add_argument("--github-metadata", "--github-stars", action="store_true",
                         help="Fetch GitHub repository stars and activity")
     args = parser.parse_args()
-    projects = load_projects()
+    catalog = load_catalog()
+    projects = catalog["projects"]
     if args.github_metadata:
         load_dotenv(ROOT / ".env")
         token = os.environ.get("GITHUB_TOKEN")
@@ -37,7 +38,7 @@ def main():
     (output / "index.html").write_text(html, encoding="utf-8")
     for filename in ("github.svg", "gitlab.svg", "star.svg", "THIRD-PARTY-NOTICES.md"):
         shutil.copyfile(source / filename, output / filename)
-    (output / "catalog.json").write_text(json.dumps(projects, ensure_ascii=False), encoding="utf-8")
+    (output / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
     print(f"Built dist/ with {len(projects)} projects.")
 
 
