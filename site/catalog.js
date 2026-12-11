@@ -136,13 +136,13 @@ function card(project) {
 async function start() {
   const response = await fetch("./catalog.json", { cache: "no-cache" });
   if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
-  const projects = await response.json();
+  const { categories, projects } = await response.json();
   const hasStars = projects.some(project => Number.isInteger(project.stars));
-  for (const name of new Set(projects.map(project => project.category))) {
+  for (const name of categories) {
     category.add(new Option(name, name));
   }
   const defaults = new Map(fields.map(field => [field, field.value]));
-  if ([...category.options].some(option => option.value === "Apps")) defaults.set(category, "Apps");
+  if (categories.includes("Apps")) defaults.set(category, "Apps");
   const cards = new Map();
   function render() {
     starNote.hidden = sort.value !== "stars" || hasStars;
