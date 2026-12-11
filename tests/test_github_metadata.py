@@ -2,7 +2,7 @@ import threading
 from datetime import datetime, timezone
 from urllib.error import URLError
 
-from scripts import generate_readme as generator
+from scripts import github_metadata
 
 
 def project(name, repo_url=None, **links):
@@ -50,17 +50,15 @@ def test_requests_overlap_with_at_most_eight_workers(monkeypatch):
             with lock:
                 active -= 1
 
-    monkeypatch.setattr(generator, "github_get", fetch)
-    results = generator.collect_metadata(projects, "test-token")
+    monkeypatch.setattr(github_metadata, "github_get", fetch)
+    github_metadata.add_metadata(projects, "test-token")
 
     assert peak == 8
     assert len(calls) == 32
     assert all(token == "test-token" for _, token, _ in calls)
-    assert list(results) == [id(p) for p in projects]
-    assert all(r["stars"] == "1.2k 🔥" for r in results.values())
-    assert all(r["status"] == "🟢" for r in results.values())
-    table = generator.render_table(projects, results)
-    assert table.index("[0]") < table.index("[15]")
+    assert [p["name"] for p in projects] == [str(i) for i in range(16)]
+    assert all(p["stars"] == 1234 for p in projects)
+    assert all(p["activity"] == "active" for p in projects)
 
 
 def test_shared_targets_are_deduplicated_and_non_github_is_skipped(monkeypatch):
@@ -76,23 +74,18 @@ def test_shared_targets_are_deduplicated_and_non_github_is_skipped(monkeypatch):
         calls.append((path, token, params))
         return [] if params else metadata()
 
-    monkeypatch.setattr(generator, "github_get", fetch)
-    results = generator.collect_metadata(projects, None)
+    monkeypatch.setattr(github_metadata, "github_get", fetch)
+    github_metadata.add_metadata(projects, "test-token")
 
     assert calls == [
-        ("/repos/owner/repo", None, None),
-        ("/repos/owner/repo/commits", None, {"path": "src", "per_page": "1"}),
+        ("/repos/owner/repo", "test-token", None),
+        ("/repos/owner/repo/commits", "test-token", {"path": "src", "per_page": "1"}),
     ]
-    assert results[id(projects[0])]["status"] == "🟢"
-    assert results[id(projects[1])]["status"] == "❓"
-    assert results[id(projects[1])] == results[id(projects[2])]
-    assert results[id(projects[3])]["stars"] == "N/A"
-    assert results[id(projects[3])]["status"] == "N/A"
-    table = generator.render_table(projects, results)
-    assert "[Root](https://github.com/owner/repo)" in table
-    assert "https://example.com" not in table
-    assert "[Path](https://github.com/owner/repo/tree/main/src)" in table
-    assert "[Website](https://github.com/website-only/project)" in table
+    assert projects[0]["activity"] == "active"
+    assert projects[1]["activity"] is projects[2]["activity"] is None
+    assert projects[1]["stars"] == projects[2]["stars"] == 1234
+    assert "stars" not in projects[3]
+    assert "activity" not in projects[3]
 
 
 def test_failures_preserve_fallbacks_and_sorted_warnings(monkeypatch, capsys):
@@ -114,16 +107,16 @@ def test_failures_preserve_fallbacks_and_sorted_warnings(monkeypatch, capsys):
             return [{"commit": {"author": {"date": "2000-01-01T00:00:00Z"}}}]
         return metadata(archived=path.endswith("/archive"))
 
-    monkeypatch.setattr(generator, "github_get", fetch)
-    results = generator.collect_metadata(projects, None)
+    monkeypatch.setattr(github_metadata, "github_get", fetch)
+    github_metadata.add_metadata(projects, "test-token")
 
     assert ("/repos/z/missing/commits", {"path": "src", "per_page": "1"}) not in calls
-    assert results[id(projects[0])]["stars"] == "—"
-    assert results[id(projects[0])]["status"] == "❓"
-    assert results[id(projects[1])]["stars"] == "1.2k 🔥"
-    assert results[id(projects[1])]["status"] == "❓"
-    assert results[id(projects[2])]["status"] == "⚪"
-    assert results[id(projects[3])]["status"] == "📦"
+    assert "stars" not in projects[0]
+    assert "activity" not in projects[0]
+    assert projects[1]["stars"] == 1234
+    assert projects[1]["activity"] is None
+    assert projects[2]["activity"] == "dormant"
+    assert projects[3]["activity"] == "archived"
     lines = capsys.readouterr().err.splitlines()
     assert len(lines) == 2
     assert "a/repo/broken: invalid JSON" in lines[0]

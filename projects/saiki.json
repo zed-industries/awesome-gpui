@@ -1,7 +1,6 @@
 {
   "name": "Saiki",
   "category": "Apps",
-  "subcategory": "System Utilities",
   "description": "A click-through keystroke overlay for demos and screen recordings on Wayland and Windows.",
   "repo_url": "https://github.com/pruven/saiki",
   "screenshot": "https://raw.githubusercontent.com/pruven/saiki/main/preview.png"

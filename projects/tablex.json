@@ -1,7 +1,6 @@
 {
   "name": "tablex",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/tablex-org/tablex",
   "icon": "https://tablex-org.github.io/assets/apple-touch-icon.png",
   "description": "A native database client for macOS covering PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis and ClickHouse, with schema-aware SQL completion, results streamed as Apache Arrow into a virtualized grid, an AI assistant and an MCP server."

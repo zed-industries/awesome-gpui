@@ -1,7 +1,6 @@
 {
   "name": "Request Eagle",
   "category": "Apps",
-  "subcategory": "Developer Tools",
   "repo_url": "https://github.com/gregor-tokarev/request-eagle",
   "icon": "https://raw.githubusercontent.com/gregor-tokarev/request-eagle/main/.github/icon-eagle-v2.png",
   "description": "A native API client for HTTP, gRPC and WebSocket that keeps requests as Git-friendly TOML files, with scripts, flows, Vim mode and an agent panel for Claude Code, Codex and OpenCode."
