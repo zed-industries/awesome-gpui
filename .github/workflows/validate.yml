@@ -31,13 +31,11 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
 
-      - name: Validate project data
-        run: uv run scripts/project_catalog.py
-
       - name: Test catalog validation and GitHub metadata
         run: uv run pytest
 
-      - name: Build static catalog without GitHub metadata
-        run: |
-          uv run --locked scripts/build_catalog.py
-          node --check dist/catalog.js
+      - name: Validate project data and build static catalog
+        run: uv run --locked scripts/build_catalog.py
+
+      - name: Check JavaScript syntax
+        run: node --check dist/catalog.js
