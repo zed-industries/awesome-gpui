@@ -79,11 +79,22 @@ select { font-weight: 550; }
 .icon img { width: 100%; height: 100%; object-fit: contain; }
 h2 { font-size: 1.05rem; font-weight: 650; letter-spacing: -.02em; margin: 0; overflow-wrap: anywhere; }
 h2 a { color: inherit; text-decoration: none; }
-h2 a:hover, .project-link:hover, .thumbnail:hover { color: var(--accent); }
+h2 a:hover, .project-link:hover { color: var(--accent); }
 .category { color: var(--muted); font-size: .8rem; }
 .description { margin: 0; font-size: .9rem; line-height: 1.55; overflow-wrap: anywhere; color: color-mix(in srgb, var(--text) 65%, var(--muted)); }
-.thumbnail { display: flex; gap: .45rem; align-items: center; margin-left: auto; font-weight: 550; }
-.screenshot { width: 2.6rem; height: 1.8rem; object-fit: cover; border-radius: .25rem; border: 1px solid var(--line); }
+.thumbnail { position: relative; margin-left: auto; cursor: zoom-in; border: 1px solid var(--line); border-radius: .45rem; overflow: hidden; }
+.thumbnail:is(:hover, :focus-visible) { border-color: var(--accent); box-shadow: 0 0 0 2px var(--chip); }
+.screenshot { display: block; width: 4.5rem; height: 2.75rem; object-fit: cover; }
+.thumbnail::after {
+  content: "";
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: .3rem;
+  background: #101622d9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.5 2H14v4.5M14 2l-4.5 4.5M6.5 14H2V9.5M2 14l4.5-4.5'/%3E%3C/svg%3E") center / 70% no-repeat;
+}
 dialog { color: var(--text); background: var(--panel); border: 1px solid var(--line); padding: .75rem; border-radius: .9rem; max-width: 94vw; }
 dialog::backdrop { background: #0a0e1db3; }
 dialog form { display: flex; align-items: center; justify-content: space-between; margin-bottom: .6rem; }

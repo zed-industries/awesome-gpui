@@ -119,7 +119,7 @@ function card(project) {
     screenshot.referrerPolicy = "no-referrer";
     screenshot.addEventListener("error", () => button.remove(), { once: true });
     screenshot.src = project.screenshot;
-    button.append(screenshot, "Preview");
+    button.append(screenshot);
     button.addEventListener("click", () => {
       preview.querySelector("strong").textContent = project.name;
       const image = preview.querySelector("img");
