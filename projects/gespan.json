@@ -1,0 +1,9 @@
+{
+  "name": "Gespan",
+  "category": "Apps",
+  "repo_url": "https://github.com/0xvasanth/gespan",
+  "website_url": "https://gespan.dev",
+  "icon": "https://raw.githubusercontent.com/0xvasanth/gespan/main/docs/assets/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/0xvasanth/gespan/main/docs/assets/screenshot.png",
+  "description": "A desktop GUI for your coding agents. Run Claude Code, Codex, Cursor, OpenCode and more side by side, using the subscriptions you already have."
+}
