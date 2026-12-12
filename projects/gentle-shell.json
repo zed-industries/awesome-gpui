@@ -1,0 +1,9 @@
+{
+  "name": "Gentle Shell",
+  "category": "Apps",
+  "repo_url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
+  "website_url": "https://gentlemanprogramming.com/gentle-shell-desktop/",
+  "icon": "https://raw.githubusercontent.com/Gentleman-Programming/gentle-shell-gpui/main/packaging/icons/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/Gentleman-Programming/gentle-shell-gpui/main/docs/images/gentle-shell-app-session.jpg",
+  "description": "Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD)."
+}
