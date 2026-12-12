@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/popovpsk/pawse",
   "icon": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/album.webp",
   "description": "A cross-platform music player with bit-perfect/exclusive output and a customizable UI."
 }
