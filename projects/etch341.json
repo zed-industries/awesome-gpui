@@ -1,0 +1,9 @@
+{
+  "name": "etch341",
+  "category": "Apps",
+  "repo_url": "https://github.com/packetThrower/etch341",
+  "website_url": "https://packetthrower.github.io/etch341/",
+  "icon": "https://raw.githubusercontent.com/packetThrower/etch341/main/resources/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/etch341/main/docs/public/etch341.png",
+  "description": "Software for use with a CH341"
+}
