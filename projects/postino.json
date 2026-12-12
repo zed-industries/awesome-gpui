@@ -1,0 +1,9 @@
+{
+  "name": "Postino",
+  "category": "Apps",
+  "repo_url": "https://github.com/tanisperez/postino",
+  "website_url": "https://postino.tanis.codes/",
+  "icon": "https://raw.githubusercontent.com/tanisperez/postino/main/site/img/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/tanisperez/postino/main/site/img/hero-light.webp",
+  "description": "Native, local-first API client in Rust + GPUI. Plain-text requests, no login, no cloud"
+}
