@@ -1,0 +1,9 @@
+{
+  "name": "Togeda",
+  "category": "Apps",
+  "repo_url": "https://github.com/leonidstern/togeda",
+  "website_url": "https://togeda.app/",
+  "icon": "https://raw.githubusercontent.com/leonidstern/togeda/main/crates/app/linux/icons/togeda-512.png",
+  "screenshot": "https://raw.githubusercontent.com/leonidstern/togeda/main/docs/guide/images/arrangement.png",
+  "description": "A digital audio workstation where collaborators can edit and mix the same project in real time."
+}
