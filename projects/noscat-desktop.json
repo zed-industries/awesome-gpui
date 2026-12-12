@@ -1,0 +1,9 @@
+{
+  "name": "Noscat for desktop",
+  "category": "Apps",
+  "repo_url": "https://github.com/Letdown2491/noscat-desktop",
+  "website_url": "https://nos.cat/",
+  "icon": "https://raw.githubusercontent.com/Letdown2491/noscat-desktop/main/assets/noscat.svg",
+  "screenshot": "https://raw.githubusercontent.com/Letdown2491/noscat-desktop/main/docs/chat.png",
+  "description": "Desktop client for noscat, available on Linux (MacOS and Windows clients soon)"
+}
