@@ -1,0 +1,9 @@
+{
+  "name": "GitTurtle",
+  "category": "Apps",
+  "repo_url": "https://github.com/FernandoX7/GitTurtle",
+  "website_url": "https://gitturtle.com",
+  "icon": "https://raw.githubusercontent.com/FernandoX7/GitTurtle/main/assets/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/FernandoX7/GitTurtle/main/docs/screenshots/readme/history.png",
+  "description": "Fast, calm native Rust/GPUI Git client for macOS & Linux (Omarchy, Pop!_OS COSMIC) — 28 languages, 3D GLB/CAD & PDF diffs, signed updates, zero Electron."
+}
