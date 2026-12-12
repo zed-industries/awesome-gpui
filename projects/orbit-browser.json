@@ -4,5 +4,5 @@
   "repo_url": "https://github.com/emilnator/orbit",
   "website_url": "https://browsewithorbit.com/",
   "icon": "https://raw.githubusercontent.com/emilnator/orbit/main/website/public/apple-touch-icon.png",
-  "description": "A macOS browser with a GPUI interface and Chromium-based page rendering."
+  "description": "Orbit Browser: the fast, quiet browser for the Mac. Rust and gpui over Chromium."
 }
