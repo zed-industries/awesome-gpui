@@ -1,0 +1,9 @@
+{
+  "name": "Shade",
+  "category": "Apps",
+  "repo_url": "https://github.com/luckydye/shade",
+  "website_url": "https://shade.luckydye.dev",
+  "icon": "https://raw.githubusercontent.com/luckydye/shade/main/docs/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/luckydye/shade/main/docs/assets/editor.png",
+  "description": "Edit full-resolution 16-bit RAW photos on macOS and Windows. Instantly access your library across devices with peer-to-peer sync."
+}
