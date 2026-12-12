@@ -1,0 +1,9 @@
+{
+  "name": "Working",
+  "category": "Apps",
+  "repo_url": "https://github.com/felipefdl/working",
+  "website_url": "https://felipefdl.github.io/working/",
+  "icon": "https://raw.githubusercontent.com/felipefdl/working/main/logo/icon-dark.png",
+  "screenshot": "https://raw.githubusercontent.com/felipefdl/working/main/docs/screenshots/calendar.png",
+  "description": "Native Google Chat client for macOS, Linux, and Windows, in Rust and GPUI"
+}
