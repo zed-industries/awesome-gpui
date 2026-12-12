@@ -1,6 +1,6 @@
 const form = document.querySelector("#filters");
 const fields = [...form.querySelectorAll("input, select")];
-const [search, category, sort] = fields;
+const [search, category, sort, includeArchived] = fields;
 const preview = document.querySelector("#preview");
 preview.addEventListener("click", event => {
   if (event.target === preview) preview.close();
@@ -141,13 +141,14 @@ async function start() {
   for (const name of categories) {
     category.add(new Option(name, name));
   }
-  const defaults = new Map(fields.map(field => [field, field.value]));
+  const defaults = new Map(fields.map(field => [field, field.type === "checkbox" ? "" : field.value]));
   if (categories.includes("Apps")) defaults.set(category, "Apps");
   const cards = new Map();
   function render() {
     starNote.hidden = sort.value !== "stars" || hasStars;
     const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const matches = projects.filter(project => {
+      if (!includeArchived.checked && project.activity === "archived") return false;
       if (category.value && project.category !== category.value) return false;
       const text = `${project.name} ${project.description}`.toLowerCase();
       return words.every(word => text.includes(word));
@@ -171,7 +172,9 @@ async function start() {
   function restore() {
     const params = new URLSearchParams(location.search);
     for (const field of fields) {
-      field.value = params.get(field.id) ?? defaults.get(field);
+      const value = params.get(field.id) ?? defaults.get(field);
+      if (field.type === "checkbox") field.checked = value === field.value;
+      else field.value = value;
       if (field instanceof HTMLSelectElement && field.selectedIndex < 0) field.value = defaults.get(field);
     }
     render();
@@ -183,8 +186,9 @@ async function start() {
     url.searchParams.delete("type");
     url.searchParams.delete("tag");
     for (const field of fields) {
-      if (field.value === defaults.get(field)) url.searchParams.delete(field.id);
-      else url.searchParams.set(field.id, field.value);
+      const value = field.type === "checkbox" && !field.checked ? "" : field.value;
+      if (value === defaults.get(field)) url.searchParams.delete(field.id);
+      else url.searchParams.set(field.id, value);
     }
     history.replaceState(null, "", url);
   }

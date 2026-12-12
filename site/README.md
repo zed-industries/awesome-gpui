@@ -17,7 +17,8 @@ Counts and activity are fetched at build time, not in the browser. Projects with
 sort after projects with a count (including zero); ties sort alphabetically.
 
 Use **Category** to browse apps, libraries, tooling, or resources.
-Search, category, and sorting are shareable through the URL.
+Projects marked as archived are hidden unless you check **Show archived**.
+Projects without activity data remain visible. All filters and sorting are shareable through the URL.
 
 ## Publishing
 

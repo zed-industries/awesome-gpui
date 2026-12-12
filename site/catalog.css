@@ -57,8 +57,10 @@ button, select { cursor: pointer; }
 .search { flex: 1; }
 .choice { position: relative; }
 .choice::before { content: ""; position: absolute; inset-block: 22%; inset-inline-start: 0; border-inline-start: 1px solid var(--line); }
-#filters :is(input, select) { color: var(--text); height: 100%; outline: none; }
-input { flex: 1; }
+#filters :is(.search input, select) { color: var(--text); height: 100%; outline: none; }
+.search input { flex: 1; }
+.archive-filter, .archive-filter input { cursor: pointer; }
+.archive-filter input { margin: 0; accent-color: var(--accent); }
 #status, #star-note { color: var(--muted); font-size: .825rem; margin: 1.25rem 0 .75rem; }
 #results { display: grid; gap: .75rem; padding-bottom: 3rem; }
 .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
@@ -129,6 +131,11 @@ dialog img { display: block; width: min(86vw, 70rem); max-width: 100%; max-heigh
   .search { flex-basis: 100%; border-bottom: 1px solid var(--line); font-size: 1rem; }
   .search + .choice::before { display: none; }
   .choice { flex: 1; justify-content: space-between; }
+  .archive-filter { flex: none; }
+}
+@media (max-width: 38rem) {
+  .archive-filter { flex-basis: 100%; justify-content: center; border-top: 1px solid var(--line); }
+  .archive-filter::before { display: none; }
 }
 @media (max-width: 30rem) {
   .contribute { font-size: .78rem; padding: .4rem .5rem; }
