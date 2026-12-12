@@ -1,6 +1,7 @@
 {
   "name": "Patchwork",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/PolarisPyra/Patchwork",
   "website_url": "https://patchworkeditor.com/",
   "icon": "https://raw.githubusercontent.com/PolarisPyra/Patchwork/main/assets/logo.png",

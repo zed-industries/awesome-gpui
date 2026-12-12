@@ -1,6 +1,7 @@
 {
   "name": "ElegantClipboard",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/Y-ASLant/ElegantClipboard",
   "icon": "https://raw.githubusercontent.com/Y-ASLant/ElegantClipboard/gpui/assets/elegant-clipboard.png",
   "description": "An elegant and fast clipboard. 低占用、高性能、现代化、优雅、高度自定义，本地化离线剪贴板。"

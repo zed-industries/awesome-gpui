@@ -1,6 +1,7 @@
 {
   "name": "Beacon",
   "category": "Apps",
+  "tags": ["Infrastructure"],
   "icon": "https://raw.githubusercontent.com/yoogoc/beacon/main/assets/app-icon/icon-256.png",
   "screenshot": "https://raw.githubusercontent.com/yoogoc/beacon/main/docs/images/workspace-light.jpg",
   "description": "A native Kubernetes desktop client for comparing resources across clusters, inspecting Pod logs, and exploring Argo Workflows.",

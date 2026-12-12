@@ -1,6 +1,7 @@
 {
   "name": "WSP",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/wsp-labs/wsp",
   "icon": "https://raw.githubusercontent.com/wsp-labs/wsp/main/apps/www/public/logo.png",
   "description": "A GPUI-native environment for orchestrating Claude Code, Codex, OpenCode, and Cursor across machines and cloud workspaces. It syncs agent memory, skills, MCP servers, plugins, and tools across environments, with the same orchestration core available through its CLI and MCP."

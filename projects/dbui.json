@@ -1,6 +1,7 @@
 {
   "name": "dbui",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/JosueRhea/dbui",
   "icon": "https://raw.githubusercontent.com/JosueRhea/dbui/main/packaging/icon-master.png",
   "description": "A TablePlus-shaped database editor for PostgreSQL, MySQL, and SQLite — browse the schema tree, page through rows, and run queries."

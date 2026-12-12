@@ -1,6 +1,7 @@
 {
   "name": "Locus",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/sao-coding/locus",
   "icon": "https://raw.githubusercontent.com/sao-coding/locus/main/crates/app/assets/app-icon.svg",
   "screenshot": "https://raw.githubusercontent.com/sao-coding/locus/main/.github/assets/screenshots/diagram-dark.png",

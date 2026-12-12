@@ -1,6 +1,7 @@
 {
   "name": "Pulsar-Native",
   "category": "Apps",
+  "tags": ["Gaming", "Developer Tools"],
   "repo_url": "https://github.com/Far-Beyond-Pulsar/Pulsar-Native",
   "icon": "https://raw.githubusercontent.com/Far-Beyond-Pulsar/Pulsar-Native/main/assets/images/logo_sqrkl.png",
   "screenshot": "https://raw.githubusercontent.com/Far-Beyond-Pulsar/Pulsar-Native/main/assets/oobe/pg1.png",

@@ -1,6 +1,7 @@
 {
   "name": "Sailry",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/sailry/sailry-harness",
   "icon": "https://raw.githubusercontent.com/sailry/sailry-harness/main/assets/branding/sailry.png",
   "description": "A GPUI-native AI agent harness with plugins, skills and MCP, connecting desktop, mobile, and headless hosts."

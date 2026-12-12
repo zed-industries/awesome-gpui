@@ -1,6 +1,7 @@
 {
   "name": "tty7",
   "category": "Apps",
+  "tags": ["Terminals", "Remote Access"],
   "repo_url": "https://github.com/l0ng-ai/tty7",
   "icon": "https://raw.githubusercontent.com/l0ng-ai/tty7/main/assets/app-icon.svg",
   "screenshot": "https://raw.githubusercontent.com/l0ng-ai/tty7/main/docs/images/agents-overview.webp",

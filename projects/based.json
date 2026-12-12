@@ -1,6 +1,7 @@
 {
   "name": "based",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/pavi2410/based",
   "icon": "https://raw.githubusercontent.com/pavi2410/based/main/apps/desktop/assets/icon.png",
   "description": "A native database client built for teams and AI agents — connections and queries live in your repo, git-friendly and version-controlled."

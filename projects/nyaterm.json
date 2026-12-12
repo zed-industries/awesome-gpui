@@ -1,6 +1,7 @@
 {
   "name": "NyaTerm",
   "category": "Apps",
+  "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://github.com/nyakang/nyaterm",
   "icon": "https://raw.githubusercontent.com/nyakang/nyaterm/main/docs-site/static/img/nyaterm.svg",
   "description": "A cross-platform native remote terminal workspace built with Rust and GPUI, combining SSH, local shells, SFTP, RDP/VNC, port forwarding, AI assistance, and encrypted sync.",

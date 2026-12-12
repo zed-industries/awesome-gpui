@@ -1,6 +1,7 @@
 {
   "name": "Irori",
   "category": "Apps",
+  "tags": ["Gaming"],
   "repo_url": "https://github.com/irori-app/irori",
   "icon": "https://raw.githubusercontent.com/irori-app/irori/main/assets/brand/irori-mark.svg",
   "screenshot": "https://raw.githubusercontent.com/irori-app/irori/main/docs/screenshots/game-page.webp",

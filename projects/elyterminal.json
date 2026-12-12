@@ -1,6 +1,7 @@
 {
   "name": "ELYTerminal",
   "category": "Apps",
+  "tags": ["Terminals"],
   "repo_url": "https://github.com/ELY-Open-Source/ELYTerminal",
   "icon": "https://raw.githubusercontent.com/ELY-Open-Source/ELYTerminal/main/assets/icons/elyterminal.svg",
   "description": "A terminal for macOS, Windows and Linux built on Ely GPUI Components, with sessions on the left, split panes, Git and Files panels that follow your shell, and kitty graphics support."

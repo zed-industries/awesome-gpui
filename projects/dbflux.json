@@ -1,6 +1,7 @@
 {
   "name": "DBFlux",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/0xErwin1/dbflux",
   "icon": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/icon.png",
   "screenshot": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/docs/images/editor/query-result-dark.webp",

@@ -1,6 +1,7 @@
 {
   "name": "GitDesk",
   "category": "Apps",
+  "tags": ["Version Control"],
   "repo_url": "https://github.com/Jarvis095/GitDesk",
   "icon": "https://raw.githubusercontent.com/Jarvis095/GitDesk/main/packaging/gitdesk.png",
   "description": "A GitHub Desktop-style Git client with split and unified diffs, staging by file, hunk or line, conflict resolution and pull requests, for Windows, macOS and Linux.",

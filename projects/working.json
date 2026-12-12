@@ -1,6 +1,7 @@
 {
   "name": "Working",
   "category": "Apps",
+  "tags": ["Communication", "Productivity"],
   "repo_url": "https://github.com/felipefdl/working",
   "website_url": "https://felipefdl.github.io/working/",
   "icon": "https://raw.githubusercontent.com/felipefdl/working/main/logo/icon-dark.png",

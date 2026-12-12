@@ -1,6 +1,7 @@
 {
   "name": "Monocurl",
   "category": "Apps",
+  "tags": ["Design", "Media"],
   "repo_url": "https://github.com/monocurl/monocurl",
   "icon": "https://raw.githubusercontent.com/monocurl/monocurl/main/assets/AppIcon.appiconset/monocurl-1024.png",
   "screenshot": "https://raw.githubusercontent.com/monocurl/monocurl/main/.github/assets/monocurl-editor.webp",

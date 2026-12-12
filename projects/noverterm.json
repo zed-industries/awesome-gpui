@@ -1,6 +1,7 @@
 {
   "name": "Noverterm",
   "category": "Apps",
+  "tags": ["Remote Access", "Terminals", "AI"],
   "repo_url": "https://github.com/noverwork/noverterm",
   "icon": "https://raw.githubusercontent.com/noverwork/noverterm/main/packages/desktop/icons/128x128@2x.png",
   "description": "A native SSH client with SFTP, port forwarding and jump hosts, ngrok-style public tunnels through a self-hosted relay, and a built-in MCP server for AI agents with per-step approval."

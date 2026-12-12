@@ -1,6 +1,7 @@
 {
   "name": "Seek",
   "category": "Apps",
+  "tags": ["Files"],
   "repo_url": "https://github.com/sanirudh17/Seek",
   "icon": "https://raw.githubusercontent.com/sanirudh17/Seek/main/app/assets/seek.ico",
   "description": "Fast local file search for Windows. Native GPUI interface, local indexing, content search and document previews."

@@ -61,6 +61,13 @@ button, select { cursor: pointer; }
 .search input { flex: 1; }
 .archive-filter, .archive-filter input { cursor: pointer; }
 .archive-filter input { margin: 0; accent-color: var(--accent); }
+#tag-filter { margin-top: .85rem; }
+#tag-toggle { display: none; }
+#tags { display: flex; flex-wrap: wrap; gap: .45rem; }
+#tags button { display: flex; align-items: center; gap: .45rem; padding: .32rem .7rem; border: 1px solid var(--line); border-radius: 2rem; background: var(--panel); font-size: .8rem; }
+#tags button:hover { border-color: var(--accent); }
+#tags button[aria-pressed="true"] { background: var(--chip); border-color: var(--accent); color: var(--accent); }
+#tags button span { font-variant-numeric: tabular-nums; opacity: .75; }
 #status, #star-note { color: var(--muted); font-size: .825rem; margin: 1.25rem 0 .75rem; }
 #results { display: grid; gap: .75rem; padding-bottom: 3rem; }
 .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
@@ -127,6 +134,15 @@ dialog form { display: flex; align-items: center; justify-content: space-between
 dialog button { font-size: 1.5rem; width: 2rem; }
 dialog img { display: block; width: min(86vw, 70rem); max-width: 100%; max-height: 77dvh; object-fit: contain; margin: auto; }
 @media (max-width: 48rem) {
+  #tag-filter:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .5rem; }
+  #tag-toggle { display: flex; align-items: center; gap: .6rem; padding-inline: .75rem; font-size: .875rem; }
+  #tag-toggle::after { content: ""; width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+  #tag-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
+  #tag-toggle[aria-expanded="true"] + #tags { flex-basis: 100%; }
+  #tag-toggle[aria-expanded="false"] + #tags button[aria-pressed="false"] { display: none; }
+  #tag-toggle, #tags button { min-height: 2.75rem; }
+  #tags button[aria-pressed="true"]::after { content: "×"; font-size: 1rem; }
+  #tag-filter:not([hidden]) + #star-note[hidden] + #status { margin-top: .5rem; }
   #filters { flex-wrap: wrap; }
   .search { flex-basis: 100%; border-bottom: 1px solid var(--line); font-size: 1rem; }
   .search + .choice::before { display: none; }

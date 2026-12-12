@@ -1,6 +1,7 @@
 {
   "name": "Delta",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "website_url": "https://delta.dev/",
   "icon": "https://delta.dev/favicon.svg",
   "screenshot": "https://images.zed.dev/blog/introducing-delta/main-img.webp",

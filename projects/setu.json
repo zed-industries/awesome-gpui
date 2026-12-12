@@ -1,6 +1,7 @@
 {
   "name": "setu",
   "category": "Apps",
+  "tags": ["APIs"],
   "repo_url": "https://github.com/bajrangCoder/setu",
   "icon": "https://raw.githubusercontent.com/bajrangCoder/setu/main/logo.svg",
   "description": "A minimal, native API testing application built with GPUI."

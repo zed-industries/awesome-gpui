@@ -1,6 +1,7 @@
 {
   "name": "GiliGili",
   "category": "Apps",
+  "tags": ["Media"],
   "repo_url": "https://github.com/mengdehong/GiliGili",
   "website_url": "https://giligili.wenmou.top/",
   "icon": "https://raw.githubusercontent.com/mengdehong/GiliGili/main/logo.svg",

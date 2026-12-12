@@ -1,6 +1,7 @@
 {
   "name": "Panoply",
   "category": "Apps",
+  "tags": ["Files", "Media"],
   "repo_url": "https://github.com/anzal1/panoply",
   "icon": "https://raw.githubusercontent.com/anzal1/panoply/main/apps/desktop/packaging/linux/icons/hicolor/256x256/apps/panoply.png",
   "description": "Free, open-source file tools for macOS, Windows and Linux: PDF, image, video and audio, OCR, ID photos, file search and a disk map, all on your device, with community plugins that run as sandboxed WebAssembly."

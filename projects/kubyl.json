@@ -1,6 +1,7 @@
 {
   "name": "Kubyl",
   "category": "Apps",
+  "tags": ["Infrastructure"],
   "repo_url": "https://github.com/BirknerAlex/kubyl",
   "website_url": "https://kubyl.dev",
   "icon": "https://raw.githubusercontent.com/BirknerAlex/kubyl/main/assets/logo/png/app-icon-512.png",

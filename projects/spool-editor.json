@@ -1,6 +1,7 @@
 {
   "name": "Spool",
   "category": "Apps",
+  "tags": ["Design"],
   "repo_url": "https://github.com/atpugvaraa/Spool",
   "website_url": "https://spool-seven.vercel.app/",
   "icon": "https://raw.githubusercontent.com/atpugvaraa/Spool/main/app/resources/icon-1024.png",

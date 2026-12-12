@@ -1,6 +1,7 @@
 {
   "name": "Easy-RVC",
   "category": "Apps",
+  "tags": ["Audio", "AI"],
   "repo_url": "https://github.com/lumia1998/easy-rvc",
   "icon": "https://raw.githubusercontent.com/lumia1998/easy-rvc/main/assets/icon.png",
   "screenshot": "https://raw.githubusercontent.com/lumia1998/easy-rvc/main/docs/screenshots/home-light.png",

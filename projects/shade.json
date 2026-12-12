@@ -1,6 +1,7 @@
 {
   "name": "Shade",
   "category": "Apps",
+  "tags": ["Media"],
   "repo_url": "https://github.com/luckydye/shade",
   "website_url": "https://shade.luckydye.dev",
   "icon": "https://raw.githubusercontent.com/luckydye/shade/main/docs/assets/icon.png",

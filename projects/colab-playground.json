@@ -1,6 +1,7 @@
 {
   "name": "Colab Playground",
   "category": "Apps",
+  "tags": ["Infrastructure"],
   "repo_url": "https://github.com/scarletkc/colab-playground",
   "icon": "https://raw.githubusercontent.com/scarletkc/colab-playground/main/assets/icon/png/icon-512.png",
   "screenshot": "https://raw.githubusercontent.com/scarletkc/colab-playground/main/docs/images/overview.png",

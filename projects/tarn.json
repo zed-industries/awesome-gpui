@@ -1,6 +1,7 @@
 {
   "name": "Tarn",
   "category": "Apps",
+  "tags": ["Browsers"],
   "repo_url": "https://github.com/Quavon-dev/tarn-browser",
   "icon": "https://raw.githubusercontent.com/Quavon-dev/tarn-browser/main/docs/media/icon.png",
   "description": "An open-source web browser for macOS, Windows and Linux with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking. GPUI draws its macOS and Windows interface.",

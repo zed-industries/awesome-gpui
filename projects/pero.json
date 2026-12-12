@@ -1,6 +1,7 @@
 {
   "name": "Pero",
   "category": "Apps",
+  "tags": ["Reading", "AI"],
   "repo_url": "https://github.com/phodal/pero",
   "website_url": "https://openpero.com/",
   "icon": "https://raw.githubusercontent.com/phodal/pero/master/resources/brand/app-icon.svg",

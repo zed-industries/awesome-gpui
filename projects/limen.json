@@ -1,6 +1,7 @@
 {
   "name": "Limen",
   "category": "Apps",
+  "tags": ["Writing", "Productivity"],
   "repo_url": "https://github.com/vessel-audio/limen",
   "icon": "https://raw.githubusercontent.com/vessel-audio/limen/main/data/io.github.Emin017.Limen.svg",
   "description": "A push-to-talk dictation tool for macOS and Linux that inserts text into the focused app."

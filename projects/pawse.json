@@ -1,6 +1,7 @@
 {
   "name": "Pawse",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/popovpsk/pawse",
   "icon": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/icon.png",
   "screenshot": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/album.webp",

@@ -1,6 +1,7 @@
 {
   "name": "Iris",
   "category": "Apps",
+  "tags": ["Writing", "AI"],
   "repo_url": "https://github.com/imaxisXD/iris",
   "website_url": "https://iris.imabhishek.fyi/",
   "icon": "https://raw.githubusercontent.com/imaxisXD/iris/main/assets/icon.png",

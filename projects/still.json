@@ -1,6 +1,7 @@
 {
   "name": "Still",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/alex-hjkl/still",
   "icon": "https://raw.githubusercontent.com/alex-hjkl/still/main/assets/app-icon/still.png",
   "description": "A keyboard-first Navidrome music player built with Rust and GPUI."

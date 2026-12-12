@@ -1,6 +1,7 @@
 {
   "name": "Zedra",
   "category": "Apps",
+  "tags": ["Remote Access", "AI", "Developer Tools"],
   "repo_url": "https://github.com/deltaqdev/zedra",
   "website_url": "https://zedra.dev/",
   "icon": "https://raw.githubusercontent.com/deltaqdev/zedra/main/ios/Zedra/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",

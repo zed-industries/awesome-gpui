@@ -1,6 +1,7 @@
 {
   "name": "woven",
   "category": "Apps",
+  "tags": ["Browsers", "AI"],
   "repo_url": "https://github.com/tielemans-dev/woven",
   "website_url": "https://wovenbrowser.com",
   "icon": "https://raw.githubusercontent.com/tielemans-dev/woven/main/app/platform/windows/package/Assets/Square150x150Logo.png",

@@ -1,6 +1,7 @@
 {
   "name": "Arke",
   "category": "Apps",
+  "tags": ["Files"],
   "repo_url": "https://github.com/Koimsurai/Arke",
   "icon": "https://raw.githubusercontent.com/Koimsurai/Arke/main/crates/app/assets/brand/arke.svg",
   "screenshot": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero-dark.webp",

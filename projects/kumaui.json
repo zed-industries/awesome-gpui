@@ -1,6 +1,7 @@
 {
   "name": "kumaUI",
   "category": "Apps",
+  "tags": ["Utilities", "Files", "Terminals"],
   "repo_url": "https://github.com/Letdown2491/kumaUI",
   "website_url": "https://getkumaos.com/desktop.html",
   "screenshot": "https://raw.githubusercontent.com/Letdown2491/kumaUI/main/docs/kumaUI.webp",

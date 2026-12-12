@@ -1,6 +1,7 @@
 {
   "name": "Hyprlayer",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/BrightBlock/hyprlayer-app",
   "website_url": "https://www.hyprlayer.dev/",
   "icon": "https://raw.githubusercontent.com/BrightBlock/hyprlayer-app/main/src-tauri/icons/icon.png",

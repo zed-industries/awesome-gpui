@@ -1,6 +1,7 @@
 {
   "name": "Photrez",
   "category": "Apps",
+  "tags": ["Design", "Media"],
   "repo_url": "https://github.com/photrez/photrez",
   "website_url": "https://photrez.github.io/",
   "icon": "https://raw.githubusercontent.com/photrez/photrez/main/crates/photrez/assets/icons/icon.png",

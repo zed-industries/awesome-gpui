@@ -1,6 +1,7 @@
 {
   "name": "Ferris IDEA",
   "category": "Apps",
+  "tags": ["Code Editors", "Developer Tools", "AI"],
   "repo_url": "https://github.com/DamienDrash/ferris-idea",
   "icon": "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/packaging/icons/linux/hicolor/scalable/apps/ferris-idea.svg",
   "description": "An open-source IDE in Rust with a built-in SQL client, where more than 300 of its operations are MCP tools for the AI agent you bring.",

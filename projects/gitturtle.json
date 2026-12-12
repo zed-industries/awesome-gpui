@@ -1,6 +1,7 @@
 {
   "name": "GitTurtle",
   "category": "Apps",
+  "tags": ["Version Control"],
   "repo_url": "https://github.com/FernandoX7/GitTurtle",
   "website_url": "https://gitturtle.com",
   "icon": "https://raw.githubusercontent.com/FernandoX7/GitTurtle/main/assets/app-icon.png",

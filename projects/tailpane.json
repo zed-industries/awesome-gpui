@@ -1,6 +1,7 @@
 {
   "name": "Tailpane",
   "category": "Apps",
+  "tags": ["Infrastructure", "Developer Tools"],
   "repo_url": "https://github.com/aprofetb/tailpane",
   "icon": "https://raw.githubusercontent.com/aprofetb/tailpane/main/crates/tailpane/assets/tailpane.png",
   "screenshot": "https://raw.githubusercontent.com/aprofetb/tailpane/main/docs/screenshot.png",

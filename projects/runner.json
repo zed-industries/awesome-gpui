@@ -1,6 +1,7 @@
 {
   "name": "Runner",
   "category": "Apps",
+  "tags": ["AI", "Terminals", "Developer Tools"],
   "repo_url": "https://github.com/yicheng47/runner",
   "icon": "https://raw.githubusercontent.com/yicheng47/runner/main/assets/icon.png",
   "screenshot": "https://raw.githubusercontent.com/yicheng47/runner/main/assets/mission_feed.png",

@@ -1,6 +1,7 @@
 {
   "name": "Sonora",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/sonorahq/sonora",
   "icon": "https://raw.githubusercontent.com/sonorahq/sonora/main/assets/linux/icons/hicolor/256x256/apps/sonora.png",
   "description": "A native music streaming client, built with Rust and GPUI.",

@@ -1,6 +1,7 @@
 {
   "name": "Paneflow",
   "category": "Apps",
+  "tags": ["Terminals", "AI", "Developer Tools"],
   "repo_url": "https://github.com/arthjean/paneflow",
   "website_url": "https://paneflow.dev",
   "icon": "https://raw.githubusercontent.com/arthjean/paneflow/main/assets/icons/master/paneflow-icon-1024.png",

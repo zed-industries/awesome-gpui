@@ -1,6 +1,7 @@
 {
   "name": "Seesvee",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/dctanner/seesvee",
   "icon": "https://raw.githubusercontent.com/dctanner/seesvee/main/assets/icon.png",
   "description": "A minimalist, fast CSV viewer and editor for macOS, with sorting, filtering, drag-to-reorder rows and columns, and precise diagnostics for malformed files."

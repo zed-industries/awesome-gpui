@@ -1,6 +1,7 @@
 {
   "name": "LokalBot",
   "category": "Apps",
+  "tags": ["Productivity", "AI"],
   "repo_url": "https://github.com/stevyhacker/LokalBot/tree/master/LinuxWindows",
   "icon": "https://raw.githubusercontent.com/stevyhacker/LokalBot/master/LinuxWindows/packaging/icons/lokalbot-256.png",
   "screenshot": "https://raw.githubusercontent.com/stevyhacker/LokalBot/master/LinuxWindows/docs/screenshots/linux-meetings-dark.png",

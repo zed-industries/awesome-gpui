@@ -1,6 +1,7 @@
 {
   "name": "PortFinder",
   "category": "Apps",
+  "tags": ["Infrastructure", "Utilities"],
   "repo_url": "https://github.com/packetThrower/PortFinder",
   "website_url": "https://packetthrower.github.io/PortFinder/",
   "icon": "https://raw.githubusercontent.com/packetThrower/PortFinder/main/resources/icons/icon.png",

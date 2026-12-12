@@ -1,6 +1,12 @@
 const form = document.querySelector("#filters");
 const fields = [...form.querySelectorAll("input, select")];
 const [search, category, sort, includeArchived] = fields;
+const tagFilter = document.querySelector("#tag-filter");
+const tagToggle = document.querySelector("#tag-toggle");
+const tags = document.querySelector("#tags");
+tagToggle.addEventListener("click", () => {
+  tagToggle.ariaExpanded = String(tagToggle.ariaExpanded !== "true");
+});
 const preview = document.querySelector("#preview");
 preview.addEventListener("click", event => {
   if (event.target === preview) preview.close();
@@ -84,7 +90,7 @@ function card(project) {
   heading.append(link);
   const title = element("div");
   const categoryLabel = element("div", "category");
-  categoryLabel.append(project.category);
+  categoryLabel.textContent = [project.category, ...project.tags ?? []].join(" · ");
   const footer = element("div", "metadata");
   const activity = activityStatus(project.archived, Date.parse(project.last_activity_at));
   if (activity) {
@@ -153,16 +159,49 @@ async function start() {
   }
   const defaults = new Map(fields.map(field => [field, field.type === "checkbox" ? "" : field.value]));
   if (categories.includes("Apps")) defaults.set(category, "Apps");
+  const tagNames = [...new Set(projects.flatMap(project => project.tags ?? []))].sort(collator.compare);
+  let selectedTag = "";
+  const tagButtons = new Map();
+  for (const name of tagNames) {
+    const button = element("button", "", name);
+    button.type = "button";
+    button.append(element("span"));
+    button.addEventListener("click", () => {
+      selectedTag = selectedTag === name ? "" : name;
+      tagToggle.ariaExpanded = "false";
+      render();
+      if (!selectedTag && tagToggle.offsetWidth) tagToggle.focus();
+      saveFilters();
+    });
+    tags.append(button);
+    tagButtons.set(name, button);
+  }
   const cards = new Map();
   function render() {
     starNote.hidden = sort.value !== "stars" || hasStars;
     const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    const matches = projects.filter(project => {
+    const candidates = projects.filter(project => {
       if (!includeArchived.checked && project.archived) return false;
       if (category.value && project.category !== category.value) return false;
       const text = `${project.name} ${project.description}`.toLowerCase();
       return words.every(word => text.includes(word));
     });
+    tagFilter.hidden = !tagNames.length || (category.value !== "" && category.value !== "Apps");
+    if (tagFilter.hidden) {
+      selectedTag = "";
+      tagToggle.ariaExpanded = "false";
+    }
+    const counts = new Map();
+    for (const project of candidates) {
+      for (const name of project.tags ?? []) counts.set(name, (counts.get(name) ?? 0) + 1);
+    }
+    for (const [name, button] of tagButtons) {
+      button.setAttribute("aria-pressed", name === selectedTag);
+      button.querySelector("span").textContent = counts.get(name) ?? 0;
+    }
+    const matches = selectedTag
+      ? candidates.filter(project => project.tags?.includes(selectedTag))
+      : candidates;
     matches.sort((a, b) => {
       if (sort.value === "stars") {
         const byStars = (b.stars ?? -1) - (a.stars ?? -1);
@@ -181,6 +220,8 @@ async function start() {
 
   function restore() {
     const params = new URLSearchParams(location.search);
+    const tag = params.get("tag");
+    selectedTag = tagButtons.has(tag) ? tag : "";
     for (const field of fields) {
       const value = params.get(field.id) ?? defaults.get(field);
       if (field.type === "checkbox") field.checked = value === field.value;
@@ -194,7 +235,8 @@ async function start() {
     const url = new URL(location.href);
     url.searchParams.delete("view");
     url.searchParams.delete("type");
-    url.searchParams.delete("tag");
+    if (selectedTag) url.searchParams.set("tag", selectedTag);
+    else url.searchParams.delete("tag");
     for (const field of fields) {
       const value = field.type === "checkbox" && !field.checked ? "" : field.value;
       if (value === defaults.get(field)) url.searchParams.delete(field.id);

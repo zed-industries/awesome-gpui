@@ -1,6 +1,7 @@
 {
   "name": "CresoEdit",
   "category": "Apps",
+  "tags": ["Code Editors", "AI", "Developer Tools"],
   "repo_url": "https://github.com/cresohq/cresoedit",
   "icon": "https://raw.githubusercontent.com/cresohq/cresoedit/main/crates/creso-remote/web/icon-192.png",
   "description": "A native macOS code editor built with Rust and GPUI, with split editing, Git, an integrated terminal, and chat for coding agents.",

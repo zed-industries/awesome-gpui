@@ -1,6 +1,7 @@
 {
   "name": "Vartex",
   "category": "Apps",
+  "tags": ["Gaming"],
   "website_url": "https://vartex.app/",
   "icon": "https://vartex.app/apple-touch-icon.png",
   "description": "Free telemetry overlays for the EA SPORTS F1 games on Windows, drawn over the game: throttle, brake and steering traces, tyre wear, live lap delta and a proximity radar."

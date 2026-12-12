@@ -1,6 +1,7 @@
 {
   "name": "VisiGrid",
   "category": "Apps",
+  "tags": ["Data", "Productivity"],
   "repo_url": "https://github.com/VisiGrid/VisiGrid",
   "website_url": "https://visigrid.app/",
   "icon": "https://raw.githubusercontent.com/VisiGrid/VisiGrid/main/gpui-app/assets/AppIcon.iconset/icon_512x512.png",

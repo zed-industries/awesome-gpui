@@ -1,6 +1,7 @@
 {
   "name": "aulos",
   "category": "Apps",
+  "tags": ["Audio"],
   "icon": "https://raw.githubusercontent.com/M0Rf30/aulos/main/resources/icons/hicolor/scalable/apps/io.github.m0rf30.aulos.svg",
   "description": "Music player for local libraries, MPD, Subsonic/OpenSubsonic, podcasts and internet radio, with a 10-band equalizer, a MilkDrop visualizer and a Picard-style tag editor.",
   "repo_url": "https://github.com/M0Rf30/aulos"

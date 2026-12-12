@@ -1,6 +1,7 @@
 {
   "name": "Navop",
   "category": "Apps",
+  "tags": ["Data", "Remote Access", "AI"],
   "repo_url": "https://github.com/feigeCode/navop",
   "icon": "https://raw.githubusercontent.com/feigeCode/navop/dev/resources/navop-icon.png",
   "screenshot": "https://raw.githubusercontent.com/feigeCode/navop/main/database.png",

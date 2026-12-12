@@ -1,6 +1,7 @@
 {
   "name": "Codex GUI",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://tangled.org/superkenvery.tngl.sh/codex-gui",
   "icon": "https://tangled.org/superkenvery.tngl.sh/codex-gui/raw/main/packaging/codex-gui.png",
   "screenshot": "https://tangled.org/superkenvery.tngl.sh/codex-gui/raw/main/docs/screenshots/split-screen.png",

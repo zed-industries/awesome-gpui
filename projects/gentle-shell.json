@@ -1,6 +1,7 @@
 {
   "name": "Gentle Shell",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
   "website_url": "https://gentlemanprogramming.com/gentle-shell-desktop/",
   "icon": "https://raw.githubusercontent.com/Gentleman-Programming/gentle-shell-gpui/main/packaging/icons/icon-512.png",

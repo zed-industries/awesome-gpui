@@ -1,6 +1,7 @@
 {
   "name": "GitHalo",
   "category": "Apps",
+  "tags": ["Version Control"],
   "repo_url": "https://github.com/chobitsX/githalo",
   "icon": "https://raw.githubusercontent.com/chobitsX/githalo/main/docs/design/githalo-logo.png",
   "screenshot": "https://raw.githubusercontent.com/chobitsX/githalo/main/docs/screenshots/en-dashboard.png",

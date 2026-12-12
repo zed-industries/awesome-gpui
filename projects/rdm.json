@@ -1,6 +1,7 @@
 {
   "name": "rDM",
   "category": "Apps",
+  "tags": ["Files"],
   "repo_url": "https://github.com/moiCR/rDM",
   "website_url": "https://rdm.moicr.dev/",
   "icon": "https://raw.githubusercontent.com/moiCR/rDM/dev/icon.png",

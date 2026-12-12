@@ -1,6 +1,7 @@
 {
   "name": "Brainstorm",
   "category": "Apps",
+  "tags": ["Writing", "Productivity"],
   "repo_url": "https://github.com/agustinrobledo/brainstorm",
   "website_url": "https://brainstorm.agustinrobledo.com",
   "icon": "https://raw.githubusercontent.com/agustinrobledo/brainstorm/main/crates/brain-app/assets/icon/AppIcon.png",

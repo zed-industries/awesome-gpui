@@ -1,6 +1,7 @@
 {
   "name": "vleer",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/vleerapp/vleer",
   "icon": "https://raw.githubusercontent.com/vleerapp/vleer/main/assets/images/icon-512.png",
   "description": "Music, but without the subscription."

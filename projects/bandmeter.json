@@ -1,6 +1,7 @@
 {
   "name": "bandmeter",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/emamoah/bandmeter",
   "description": "Per-program network usage monitor for Linux.",
   "screenshot": "https://raw.githubusercontent.com/emamoah/bandmeter/main/doc/images/bandmeter-gui.png"

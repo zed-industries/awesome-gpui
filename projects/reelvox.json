@@ -1,6 +1,7 @@
 {
   "name": "Reelvox",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/MunMunMiao/reelvox",
   "icon": "https://raw.githubusercontent.com/MunMunMiao/reelvox/main/resources/icons/icon.png",
   "description": "An audio library manager and player with batch tools for editing tags and converting audio files."
