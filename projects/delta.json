@@ -3,5 +3,6 @@
   "category": "Apps",
   "website_url": "https://delta.dev/",
   "icon": "https://delta.dev/favicon.svg",
+  "screenshot": "https://images.zed.dev/blog/introducing-delta/main-img.webp",
   "description": "A multiplayer environment for coding with agents, built by the creators of Zed."
 }
