@@ -1,0 +1,9 @@
+{
+  "name": "Terry",
+  "category": "Apps",
+  "repo_url": "https://github.com/bindoffice/terry",
+  "website_url": "https://bindoffice.github.io/terry/",
+  "icon": "https://raw.githubusercontent.com/bindoffice/terry/main/resources/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/bindoffice/terry/main/assets/images/1.jpg",
+  "description": "Open source gpui-based cross-platform terminal with vertical tabs for AI coding agents. Built for multitasking, organization, and programmability. Support MCP."
+}
