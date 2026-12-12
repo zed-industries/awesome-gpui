@@ -4,5 +4,6 @@
   "tags": ["Terminals", "AI"],
   "repo_url": "https://github.com/nowledge-co/con-terminal",
   "website_url": "https://con.nowledge.co",
+  "icon": "https://raw.githubusercontent.com/nowledge-co/con-terminal/main/crates/con-remote/web/icon-192.png",
   "description": "A terminal emulator for macOS, Windows, and Linux with split panes, persistent agent sessions, and mobile terminal access."
 }
