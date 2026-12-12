@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from io import BytesIO
 from urllib.error import URLError
 
-from scripts import github_metadata
+from scripts import fetch_github_metadata as github_metadata
 
 
 def project(repo):

@@ -20,8 +20,7 @@ You can also include an `icon` (a square logo) and a `screenshot` showing your p
 From the root of this repo, run these commands with [uv](https://docs.astral.sh/uv/):
 
 ```sh
-uv run scripts/project_catalog.py
-uv run scripts/build_catalog.py
+uv run scripts/build_site.py
 uv run python -m http.server --bind 127.0.0.1 --directory dist 8000
 ```
 

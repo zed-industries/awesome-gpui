@@ -3,7 +3,7 @@
 From the repository root:
 
 ```sh
-uv run scripts/build_catalog.py
+uv run scripts/build_site.py
 uv run python -m http.server --bind 127.0.0.1 --directory dist 8000
 ```
 
@@ -12,7 +12,7 @@ Open http://localhost:8000. Build again after changing project data or site file
 deployment is required.
 
 To try **Stars** with live counts, supply `GITHUB_TOKEN` through your
-environment or local `.env`, then run `uv run scripts/build_catalog.py --github-metadata`.
+environment or local `.env`, then run `uv run scripts/build_site.py --github-metadata`.
 Metadata builds read the previous [published catalog](https://zed-industries.github.io/awesome-gpui/catalog.json)
 without credentials, then refresh all GitHub metadata. If a lookup fails, the previous
 metadata for that exact repository URL (including any directory) remains in `dist/catalog.json`.
