@@ -1,0 +1,7 @@
+{
+  "name": "peko",
+  "category": "Libraries",
+  "repo_url": "https://github.com/ryohey/peko",
+  "website_url": "https://ryohey.github.io/peko/",
+  "description": "Images for GPUI apps by URL, path, or your own type, with shared loads and memory and disk caches. Inspired by Kingfisher, SDWebImage, and Nuke."
+}
