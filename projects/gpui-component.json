@@ -1,7 +1,7 @@
 {
   "name": "gpui-component",
   "category": "Libraries",
-  "repo_url": "https://github.com/longbridge/gpui-component",
+  "repo_url": "https://github.com/longbridge/gpui-kit",
   "description": "UI components for building fantastic desktop applications using gpui.",
   "screenshot": "https://github.com/user-attachments/assets/e1ecb9c3-2dd3-431e-bd97-5a819c30e551"
 }
