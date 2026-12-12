@@ -1,0 +1,9 @@
+{
+  "name": "nox",
+  "category": "Apps",
+  "repo_url": "https://github.com/pwittchen/nox",
+  "website_url": "https://noxterminal.app/",
+  "icon": "https://raw.githubusercontent.com/pwittchen/nox/master/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/pwittchen/nox/master/promo/screenshots/hero.png",
+  "description": "a minimalistic, fast, native terminal for macOS, built in Rust with GPUI"
+}
