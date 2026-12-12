@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/RafaelGoulartB/Heronite",
   "icon": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/packaging/linux/app.heronite.Heronite.png",
+  "screenshot": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/collection.webp",
   "description": "A native game launcher for Linux and Windows: Steam, Epic Games, GOG, Amazon Games, emulated and native games in one library, with play time stats and a controller-first console mode."
 }
