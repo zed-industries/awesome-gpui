@@ -1,0 +1,9 @@
+{
+  "name": "Moonframe",
+  "category": "Tooling",
+  "repo_url": "https://github.com/moonframehq/moonframe",
+  "website_url": "https://moonframe.dev/",
+  "icon": "https://raw.githubusercontent.com/moonframehq/moonframe/main/assets/icon.png",
+  "screenshot": "https://moonframe.dev/img/window.webp",
+  "description": "The native desktop app factory: malleable apps in Rust and Luau that you or an agent reshape while they run."
+}
