@@ -1,0 +1,8 @@
+{
+  "name": "Sail",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Infrastructure"],
+  "repo_url": "https://github.com/elsescape/sail",
+  "screenshot": "https://raw.githubusercontent.com/elsescape/sail/main/docs/images/pods.png",
+  "description": "A keyboard-first, multi-tab desktop viewer for Kubernetes clusters in the spirit of k9s, with logs, shells, YAML editing, port forwarding and live usage of pods and nodes."
+}
