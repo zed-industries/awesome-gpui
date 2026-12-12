@@ -1,0 +1,7 @@
+{
+  "name": "cx-query",
+  "category": "Libraries",
+  "repo_url": "https://github.com/ryohey/cx-query",
+  "website_url": "https://ryohey.github.io/cx-query/",
+  "description": "Typed data queries for GPUI views, with shared fetches, caching, and refresh. Modeled on TanStack Query."
+}
