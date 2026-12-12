@@ -1,0 +1,9 @@
+{
+  "name": "GiliGili",
+  "category": "Apps",
+  "repo_url": "https://github.com/mengdehong/GiliGili",
+  "website_url": "https://giligili.wenmou.top/",
+  "icon": "https://raw.githubusercontent.com/mengdehong/GiliGili/main/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/mengdehong/GiliGili/main/docs/screenshot/home.webp",
+  "description": "GiliGili: A third-party Bilibili desktop client built with GPUI"
+}
