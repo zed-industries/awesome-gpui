@@ -1,0 +1,8 @@
+{
+  "name": "Hyprlayer",
+  "category": "Apps",
+  "repo_url": "https://github.com/BrightBlock/hyprlayer-app",
+  "website_url": "https://www.hyprlayer.dev/",
+  "icon": "https://raw.githubusercontent.com/BrightBlock/hyprlayer-app/main/src-tauri/icons/icon.png",
+  "description": "Hyprlayer Desktop"
+}
