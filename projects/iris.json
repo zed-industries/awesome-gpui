@@ -1,0 +1,9 @@
+{
+  "name": "Iris",
+  "category": "Apps",
+  "repo_url": "https://github.com/imaxisXD/iris",
+  "website_url": "https://iris.imabhishek.fyi/",
+  "icon": "https://raw.githubusercontent.com/imaxisXD/iris/main/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/imaxisXD/iris/main/docs/images/fix.png",
+  "description": "Iris grammar app — free, 100% offline local-AI grammar checker & tone rewriter for Mac (MLX) and Windows (GGUF). No cloud, no account."
+}
