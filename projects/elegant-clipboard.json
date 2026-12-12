@@ -1,0 +1,7 @@
+{
+  "name": "ElegantClipboard",
+  "category": "Apps",
+  "repo_url": "https://github.com/Y-ASLant/ElegantClipboard",
+  "icon": "https://raw.githubusercontent.com/Y-ASLant/ElegantClipboard/gpui/assets/elegant-clipboard.png",
+  "description": "A cross-platform clipboard manager with local history, search, and previews."
+}
