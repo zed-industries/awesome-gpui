@@ -1,0 +1,8 @@
+{
+  "name": "OpenCrabs",
+  "category": "Apps",
+  "repo_url": "https://github.com/opencrabs/opencrabs",
+  "website_url": "https://opencrabs.com/",
+  "icon": "https://raw.githubusercontent.com/opencrabs/opencrabs/main/src/assets/icon.png",
+  "description": "The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to your favorite channels. Zero Telemetry."
+}
