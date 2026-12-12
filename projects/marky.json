@@ -1,0 +1,9 @@
+{
+  "name": "Marky",
+  "category": "Apps",
+  "repo_url": "https://github.com/oneamlabs/morky",
+  "website_url": "https://morky.app/",
+  "icon": "https://raw.githubusercontent.com/oneamlabs/morky/main/app-icon.svg",
+  "screenshot": "https://morky.app/morky-app.png",
+  "description": "A Rust GPUI based Markdown Editor and Reader"
+}
