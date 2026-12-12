@@ -1,0 +1,9 @@
+{
+  "name": "lowcat",
+  "category": "Apps",
+  "tags": ["Audio", "Files", "Media"],
+  "repo_url": "https://github.com/debuxxed/lowcat",
+  "icon": "https://github.com/user-attachments/assets/e4f90ae3-80d0-4eff-93b5-9a67003cc373",
+  "screenshot": "https://github.com/user-attachments/assets/8ccef7b0-0ae7-4edd-9925-d09d055c981a",
+  "description": "A local, cross-platform sound library for video editors, with multi-tag filtering, a built-in YouTube downloader, and a file converter."
+}
