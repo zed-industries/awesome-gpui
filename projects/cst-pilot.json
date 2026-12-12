@@ -1,6 +1,7 @@
 {
   "name": "CST Pilot",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/SCAU-Computer-Serving-Team/cst-pilot",
   "website_url": "https://cst-pilot.cstoa.top/",
   "icon": "https://raw.githubusercontent.com/SCAU-Computer-Serving-Team/cst-pilot/main/assets/app-icon.png",

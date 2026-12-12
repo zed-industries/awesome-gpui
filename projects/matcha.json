@@ -1,6 +1,7 @@
 {
   "name": "Matcha",
   "category": "Apps",
+  "tags": ["Developer Tools"],
   "repo_url": "https://github.com/kakilangit/matcha",
   "icon": "https://raw.githubusercontent.com/kakilangit/matcha/main/assets/icons/matcha-256.png",
   "description": "A native regex workbench for macOS and Linux, with live match highlighting, numbered and named capture groups, replace preview, pattern library, and two regex engines."

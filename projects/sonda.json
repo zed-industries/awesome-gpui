@@ -1,6 +1,7 @@
 {
   "name": "sonda",
   "category": "Apps",
+  "tags": ["Developer Tools"],
   "icon": "https://raw.githubusercontent.com/M0Rf30/sonda/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.sonda.svg",
   "screenshot": "https://raw.githubusercontent.com/M0Rf30/sonda/main/design/shots/release-pseudocode.png",
   "description": "Workbench for native x86-64 and AArch64 ELF binaries: disassembly, decompiled pseudocode linked line by line, control-flow graph, emulator, patcher and a ptrace debugger.",

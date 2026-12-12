@@ -1,6 +1,7 @@
 {
   "name": "etch341",
   "category": "Apps",
+  "tags": ["Developer Tools"],
   "repo_url": "https://github.com/packetThrower/etch341",
   "website_url": "https://packetthrower.github.io/etch341/",
   "icon": "https://raw.githubusercontent.com/packetThrower/etch341/main/resources/icons/icon.png",

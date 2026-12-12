@@ -1,6 +1,7 @@
 {
   "name": "zqlz",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/samurmaykrr/zqlz",
   "icon": "https://raw.githubusercontent.com/samurmaykrr/zqlz/main/crates/zqlz-app/resources/app-icon.png",
   "screenshot": "https://raw.githubusercontent.com/samurmaykrr/zqlz/main/ss.png",

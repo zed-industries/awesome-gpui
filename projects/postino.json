@@ -1,6 +1,7 @@
 {
   "name": "Postino",
   "category": "Apps",
+  "tags": ["APIs"],
   "repo_url": "https://github.com/tanisperez/postino",
   "website_url": "https://postino.tanis.codes/",
   "icon": "https://raw.githubusercontent.com/tanisperez/postino/main/site/img/icon-512.png",

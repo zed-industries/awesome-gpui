@@ -1,6 +1,7 @@
 {
   "name": "GitComet",
   "category": "Apps",
+  "tags": ["Version Control"],
   "repo_url": "https://github.com/Auto-Explore/GitComet",
   "icon": "https://raw.githubusercontent.com/Auto-Explore/GitComet/main/assets/gitcomet_logo.svg",
   "screenshot": "https://raw.githubusercontent.com/Auto-Explore/GitComet/dev/assets/gitcomet-demo-thumbnail.png",

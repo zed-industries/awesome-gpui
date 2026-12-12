@@ -1,6 +1,7 @@
 {
   "name": "DuckLocal",
   "category": "Apps",
+  "tags": ["Data"],
   "icon": "https://raw.githubusercontent.com/JetSquirrel/DuckLocal/main/assets/logo.png",
   "screenshot": "https://raw.githubusercontent.com/JetSquirrel/DuckLocal/main/assets/screenshot-dashboard.png",
   "description": "A native desktop workspace for querying CSV, Parquet, JSON, Excel and DuckDB files with SQL, with charts, plain-text dashboards, and a headless JSON CLI for AI agents.",

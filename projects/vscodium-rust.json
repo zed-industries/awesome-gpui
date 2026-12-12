@@ -1,6 +1,7 @@
 {
   "name": "vscodium-rust",
   "category": "Apps",
+  "tags": ["Code Editors", "Developer Tools"],
   "repo_url": "https://github.com/H4D3ZS/vscodium-rust",
   "icon": "https://raw.githubusercontent.com/H4D3ZS/vscodium-rust/main/src-native/app_icon.png",
   "description": "A local-first IDE for development and security research, with local AI and mobile tooling."

@@ -1,6 +1,7 @@
 {
   "name": "rexia",
   "category": "Apps",
+  "tags": ["Terminals", "Remote Access"],
   "repo_url": "https://github.com/hackrdotsh/rexia",
   "website_url": "https://rexia.app/",
   "icon": "https://raw.githubusercontent.com/hackrdotsh/rexia/main/resources/dev.hackr.rexia.svg",

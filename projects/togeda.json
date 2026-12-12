@@ -1,6 +1,7 @@
 {
   "name": "Togeda",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/leonidstern/togeda",
   "website_url": "https://togeda.app/",
   "icon": "https://raw.githubusercontent.com/leonidstern/togeda/main/crates/app/linux/icons/togeda-512.png",

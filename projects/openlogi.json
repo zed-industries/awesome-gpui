@@ -1,6 +1,7 @@
 {
   "name": "OpenLogi",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/AprilNEA/OpenLogi",
   "icon": "https://assets.openlogi.org/brand/openlogi-icon.png",
   "screenshot": "https://assets.openlogi.org/screenshots/macos/light/devices-grid.png",

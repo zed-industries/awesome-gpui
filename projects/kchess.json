@@ -1,6 +1,7 @@
 {
   "name": "KChess",
   "category": "Apps",
+  "tags": ["Gaming"],
   "repo_url": "https://github.com/ketansingrole/KChess-V2",
   "website_url": "https://ketansingrole.github.io/KChess-V2/",
   "icon": "https://raw.githubusercontent.com/ketansingrole/KChess-V2/main/apps/gpui/assets/icon.png",

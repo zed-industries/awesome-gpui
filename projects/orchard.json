@@ -1,6 +1,7 @@
 {
   "name": "Orchard",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/Letdown2491/orchard",
   "website_url": "https://apps.orchard.rocks/apps",
   "icon": "https://raw.githubusercontent.com/Letdown2491/orchard/main/assets/orchard-512.png",

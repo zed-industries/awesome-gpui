@@ -1,6 +1,7 @@
 {
   "name": "omarchist",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/tahayvr/omarchist",
   "icon": "https://raw.githubusercontent.com/tahayvr/omarchist/main/assets/logo/omarchist.png",
   "screenshot": "https://raw.githubusercontent.com/tahayvr/omarchist/main/screenshots/themes-dark.webp",

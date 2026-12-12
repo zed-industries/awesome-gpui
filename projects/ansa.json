@@ -1,6 +1,7 @@
 {
   "name": "Ansa",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/ansalabs/ansa",
   "screenshot": "https://raw.githubusercontent.com/ansalabs/ansa/main/docs/alpha/screenshots/search/search-mixed.png",
   "description": "ansa - an open-source, local-first Raycast alternative"

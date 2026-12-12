@@ -1,6 +1,7 @@
 {
   "name": "Heronite",
   "category": "Apps",
+  "tags": ["Gaming"],
   "repo_url": "https://github.com/RafaelGoulartB/Heronite",
   "icon": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/packaging/linux/app.heronite.Heronite.png",
   "screenshot": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/collection.webp",

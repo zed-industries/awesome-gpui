@@ -1,6 +1,7 @@
 {
   "name": "Futureboard Studio",
   "category": "Apps",
+  "tags": ["Audio"],
   "repo_url": "https://github.com/futureboard/futureboard-studio",
   "icon": "https://raw.githubusercontent.com/futureboard/futureboard-studio/main/packages/assets/app.png",
   "screenshot": "https://raw.githubusercontent.com/futureboard/futureboard-studio/main/packages/assets/new_screenshots/workspace.webp",

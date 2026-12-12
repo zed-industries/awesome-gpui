@@ -1,6 +1,7 @@
 {
   "name": "Arcade Music Editor",
   "category": "Apps",
+  "tags": ["Gaming"],
   "repo_url": "https://github.com/faithleysath/arcade-music-editor",
   "icon": "https://raw.githubusercontent.com/faithleysath/arcade-music-editor/main/docs/assets/logo.svg",
   "description": "A native GPU-accelerated rhythm game chart editor for 8-key circular and 6-key hexagonal radial arcade layouts, featuring a Premiere-style waveform timeline, lock-free Symphonia/cpal audio engine, built-in Tap and automatic BPM analyzer, and atomic .arcproj archives."

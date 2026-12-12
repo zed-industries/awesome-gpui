@@ -1,6 +1,7 @@
 {
   "name": "Threadlane",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/wheregmis/threadlane",
   "website_url": "https://wheregmis.github.io/threadlane/",
   "icon": "https://raw.githubusercontent.com/wheregmis/threadlane/main/crates/threadlane-desktop/resources/logo.png",

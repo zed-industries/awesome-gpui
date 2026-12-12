@@ -1,6 +1,7 @@
 {
   "name": "OpenCrabs",
   "category": "Apps",
+  "tags": ["AI"],
   "repo_url": "https://github.com/opencrabs/opencrabs",
   "website_url": "https://opencrabs.com/",
   "icon": "https://raw.githubusercontent.com/opencrabs/opencrabs/main/src/assets/icon.png",

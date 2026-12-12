@@ -1,6 +1,7 @@
 {
   "name": "Victus Hub",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/rjriajul/victushub",
   "icon": "https://raw.githubusercontent.com/rjriajul/victushub/main/docs/icon.png",
   "description": "A small, telemetry-free replacement for OMEN Gaming Hub on HP Victus laptops: performance modes, a drag-to-edit fan curve, and live temps, fan RPM and vitals, for Windows."

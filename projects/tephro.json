@@ -1,6 +1,7 @@
 {
   "name": "Tephro",
   "category": "Apps",
+  "tags": ["Communication"],
   "repo_url": "https://gitlab.com/encenillo/tephro",
   "website_url": "https://tephro.chat/",
   "icon": "https://gitlab.com/encenillo/tephro/-/raw/main/desktop/assets/logo.png",

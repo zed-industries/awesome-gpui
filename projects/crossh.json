@@ -1,6 +1,7 @@
 {
   "name": "crossh",
   "category": "Apps",
+  "tags": ["Terminals"],
   "repo_url": "https://github.com/xcrong/crossh",
   "website_url": "https://crossh.pages.dev/",
   "icon": "https://raw.githubusercontent.com/xcrong/crossh/main/assets/appicon/icon-master.svg",

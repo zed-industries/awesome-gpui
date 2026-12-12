@@ -1,6 +1,7 @@
 {
   "name": "reminder",
   "category": "Apps",
+  "tags": ["Productivity", "Writing"],
   "repo_url": "https://github.com/LeadcodeDev/remindr",
   "icon": "https://raw.githubusercontent.com/LeadcodeDev/remindr/main/crates/gpui/assets/icons/remindr1024x1024@2x.png",
   "description": "An open-source and self-hostable alternative to Notion."

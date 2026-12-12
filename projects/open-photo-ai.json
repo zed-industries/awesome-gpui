@@ -1,6 +1,7 @@
 {
   "name": "Open Photo AI",
   "category": "Apps",
+  "tags": ["Media", "AI"],
   "repo_url": "https://github.com/vegidio/open-photo-ai",
   "icon": "https://raw.githubusercontent.com/vegidio/open-photo-ai/main/docs/assets/icon.avif",
   "screenshot": "https://raw.githubusercontent.com/vegidio/open-photo-ai/main/docs/assets/gui-screenshot.avif",

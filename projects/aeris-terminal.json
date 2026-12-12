@@ -1,6 +1,7 @@
 {
   "name": "Aeris Terminal",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/AerisTerminal/aeris-terminal",
   "website_url": "https://aeristerminal.com/",
   "icon": "https://raw.githubusercontent.com/AerisTerminal/aeris-terminal/main/apps/desktop/assets/aeris_assets/icons/desktop/linux/hicolor/512x512/apps/aeris.png",

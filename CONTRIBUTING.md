@@ -4,6 +4,8 @@ Each project has its own JSON file in [`projects/`](projects/). If you're updati
 
 Fill in your project's `name` and write a short `description` of what it does. For `category`, pick `Apps`, `Libraries`, `Tooling`, or `Resources`.
 
+For `Apps`, include one to three distinct `tags` from the [schema](projects.schema.json). Put the main purpose first, for example `"tags": ["Code Editors", "Developer Tools"]`. Add `Terminals` if the app is a terminal, not just because it has a terminal panel. Omit `tags` for all other categories.
+
 ## Where can people find it?
 
 Include at least one of these links, or both if you have them:

@@ -1,6 +1,7 @@
 {
   "name": "jake",
   "category": "Apps",
+  "tags": ["Data", "Developer Tools"],
   "repo_url": "https://github.com/fdncred/jake",
   "icon": "https://raw.githubusercontent.com/fdncred/jake/main/assets/icon/jake-256.png",
   "screenshot": "https://raw.githubusercontent.com/fdncred/jake/main/docs/images/window.png",

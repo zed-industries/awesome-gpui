@@ -1,6 +1,7 @@
 {
   "name": "zedis",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/vicanso/zedis",
   "icon": "https://raw.githubusercontent.com/vicanso/zedis/main/assets/icon.png",
   "description": "A blazing-fast, native Redis GUI built with Rust and GPUI.",

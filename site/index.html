@@ -38,6 +38,10 @@
       Include archived
     </label>
   </form>
+  <div id="tag-filter" hidden>
+    <button id="tag-toggle" type="button" aria-expanded="false" aria-controls="tags">Tags</button>
+    <div id="tags" role="group" aria-label="Filter by app tag"></div>
+  </div>
   <p id="star-note" hidden>No star counts in this build. Rebuild with <code>--github-metadata</code> to fetch them.</p>
   <p id="status" role="status">Loading projects…</p>
   <section id="results" class="grid" aria-label="Projects"></section>

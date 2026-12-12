@@ -1,6 +1,7 @@
 {
   "name": "Tcode",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/Tryanks/tcode",
   "icon": "https://raw.githubusercontent.com/Tryanks/tcode/main/assets/icons/app/tcode.png",
   "screenshot": "https://raw.githubusercontent.com/Tryanks/tcode/main/docs/images/chat-light.png",

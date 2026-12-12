@@ -18,13 +18,39 @@ def write_project(directory, slug, *, name=None, category="Libraries", **extra):
 
 
 def test_catalog_lists_schema_categories_independently_of_project_order(tmp_path):
-    write_project(tmp_path, "a", name="Zulu", category="Apps", repo_url="https://github.com/owner/a")
-    write_project(tmp_path, "b", name="alpha", category="Apps", website_url="https://example.com/b")
+    write_project(tmp_path, "a", name="Zulu", category="Apps", tags=["Data"], repo_url="https://github.com/owner/a")
+    write_project(tmp_path, "b", name="alpha", category="Apps", tags=["Gaming"], website_url="https://example.com/b")
     write_project(tmp_path, "c", name="beta", category="Resources", website_url="https://example.com/c")
     write_project(tmp_path, "d", name="Able", website_url="https://example.com/d", repo_url="https://github.com/owner/d")
     catalog = load_catalog(tmp_path)
     assert catalog["categories"] == ["Apps", "Libraries", "Tooling", "Resources"]
     assert [entry["name"] for entry in catalog["projects"]] == ["Zulu", "alpha", "beta", "Able"]
+
+
+def test_catalog_requires_app_tags(tmp_path):
+    write_project(tmp_path, "app", category="Apps", website_url="https://example.com")
+    with pytest.raises(ValueError, match="'tags' is a required property"):
+        load_catalog(tmp_path)
+
+
+def test_catalog_preserves_app_tags(tmp_path):
+    tags = ["AI", "Developer Tools", "Terminals"]
+    write_project(tmp_path, "app", category="Apps", tags=tags, website_url="https://example.com")
+    assert load_catalog(tmp_path)["projects"][0]["tags"] == tags
+
+
+@pytest.mark.parametrize(("category", "tags"), [
+    ("Apps", []),
+    ("Apps", ["Unknown"]),
+    ("Apps", ["Reading & Writing"]),
+    ("Apps", ["Data", "Data"]),
+    ("Apps", ["Data", "Gaming", "APIs", "Infrastructure"]),
+    ("Libraries", ["Data"]),
+])
+def test_catalog_rejects_invalid_tags(tmp_path, category, tags):
+    write_project(tmp_path, "invalid", category=category, tags=tags, website_url="https://example.com")
+    with pytest.raises(ValueError, match=r"invalid\.json:"):
+        load_catalog(tmp_path)
 
 
 def test_catalog_reports_invalid_entry_filename(tmp_path):
@@ -34,7 +60,7 @@ def test_catalog_reports_invalid_entry_filename(tmp_path):
 
 
 def test_catalog_rejects_obsolete_subcategory(tmp_path):
-    write_project(tmp_path, "invalid", category="Apps", subcategory="Media", website_url="https://example.com")
+    write_project(tmp_path, "invalid", category="Apps", tags=["Data"], subcategory="Media", website_url="https://example.com")
     with pytest.raises(ValueError, match=r"invalid\.json: .*subcategory"):
         load_catalog(tmp_path)
 

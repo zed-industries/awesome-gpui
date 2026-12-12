@@ -1,6 +1,7 @@
 {
   "name": "coop",
   "category": "Apps",
+  "tags": ["Communication"],
   "repo_url": "https://github.com/lumehq/coop",
   "icon": "https://raw.githubusercontent.com/lumehq/coop/master/crates/coop/resources/128x128.png",
   "description": "A simple, fast, and reliable nostr client for secure messaging across all platforms."

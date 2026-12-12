@@ -1,6 +1,7 @@
 {
   "name": "Plaivo",
   "category": "Apps",
+  "tags": ["Media"],
   "repo_url": "https://github.com/ispikers/plaivo",
   "website_url": "https://plaivo.app",
   "icon": "https://raw.githubusercontent.com/ispikers/plaivo/main/resources/app.ico",

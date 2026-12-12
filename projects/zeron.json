@@ -1,6 +1,7 @@
 {
   "name": "Zeron",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/zeronsh/zeron",
   "icon": "https://raw.githubusercontent.com/zeronsh/zeron/main/dist/macos/icon-1024.png",
   "screenshot": "https://raw.githubusercontent.com/zeronsh/zeron/main/docs/media/readme/app-screenshot.jpg",

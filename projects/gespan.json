@@ -1,6 +1,7 @@
 {
   "name": "Gespan",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/0xvasanth/gespan",
   "website_url": "https://gespan.dev",
   "icon": "https://raw.githubusercontent.com/0xvasanth/gespan/main/docs/assets/logo.svg",

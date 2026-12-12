@@ -1,6 +1,7 @@
 {
   "name": "MAO",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "website_url": "https://trymao.dev/",
   "icon": "https://trymao.dev/icon-512.png",
   "description": "A native, GPU-rendered canvas for running Claude Code, Codex, Gemini CLI, Grok, OpenCode and shell agents as connected terminal nodes that hand tasks to each other, with git worktree layers for parallel work."

@@ -1,6 +1,7 @@
 {
   "name": "Steward",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/iFence/steward",
   "icon": "https://raw.githubusercontent.com/iFence/steward/master/assets/steward.png",
   "description": "A small, polished launcher and plugin platform for Windows, built with Rust, GPUI, and gpui-component."

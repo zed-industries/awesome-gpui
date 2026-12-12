@@ -9,6 +9,9 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["name", "category", "description"],
+      "if": { "properties": { "category": { "const": "Apps" } } },
+      "then": { "required": ["tags"] },
+      "else": { "properties": { "tags": false } },
       "anyOf": [
         { "required": ["repo_url"] },
         { "required": ["website_url"] }
@@ -21,6 +24,20 @@
         "category": {
           "type": "string",
           "enum": ["Apps", "Libraries", "Tooling", "Resources"]
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "AI", "APIs", "Audio", "Browsers", "Code Editors", "Communication",
+              "Data", "Design", "Developer Tools", "Files", "Gaming", "Infrastructure",
+              "Media", "Productivity", "Reading", "Remote Access", "Terminals",
+              "Utilities", "Version Control", "Writing"
+            ]
+          }
         },
         "description": {
           "type": "string",

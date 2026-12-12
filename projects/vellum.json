@@ -1,6 +1,7 @@
 {
   "name": "Vellum",
   "category": "Apps",
+  "tags": ["Writing"],
   "repo_url": "https://github.com/wzzc-dev/vellum",
   "description": "A WYSIWYG desktop Markdown editor built with Rust and GPUI.",
   "screenshot": "https://raw.githubusercontent.com/wzzc-dev/vellum/master/docs/vellum-screenshot.png"

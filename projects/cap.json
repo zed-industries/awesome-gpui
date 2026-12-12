@@ -1,6 +1,7 @@
 {
   "name": "Cap",
   "category": "Apps",
+  "tags": ["Media"],
   "repo_url": "https://github.com/CapSoftware/Cap",
   "icon": "https://raw.githubusercontent.com/CapSoftware/Cap/main/apps/desktop-gpui/assets/dock-icon.png",
   "screenshot": "https://raw.githubusercontent.com/CapSoftware/Cap/main/apps/web/public/blog/gpui/editor-061.webp",

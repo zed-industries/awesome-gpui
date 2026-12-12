@@ -1,6 +1,7 @@
 {
   "name": "nohrs",
   "category": "Apps",
+  "tags": ["Files", "Utilities"],
   "repo_url": "https://github.com/noh-rs/nohrs",
   "icon": "https://raw.githubusercontent.com/noh-rs/nohrs/develop/assets/doc/icon.png",
   "screenshot": "https://raw.githubusercontent.com/noh-rs/nohrs/develop/web/public/shots/matches.png",

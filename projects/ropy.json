@@ -1,6 +1,7 @@
 {
   "name": "ropy",
   "category": "Apps",
+  "tags": ["Utilities"],
   "repo_url": "https://github.com/StudentWeis/ropy",
   "icon": "https://raw.githubusercontent.com/StudentWeis/ropy/main/assets/logo.png",
   "description": "A cross-platform native clipboard manager in pure Rust."

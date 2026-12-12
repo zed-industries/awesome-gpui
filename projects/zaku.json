@@ -1,6 +1,7 @@
 {
   "name": "Zaku",
   "category": "Apps",
+  "tags": ["APIs"],
   "repo_url": "https://github.com/buildzaku/zaku",
   "icon": "https://raw.githubusercontent.com/buildzaku/zaku/main/crates/zaku/resources/app-icon-no-padding.png",
   "screenshot": "https://raw.githubusercontent.com/buildzaku/zaku/main/assets/readme/zaku_screenshot_dark.png",

@@ -1,6 +1,7 @@
 {
   "name": "Omdb",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/Cenuon/omdb",
   "icon": "https://raw.githubusercontent.com/Cenuon/omdb/main/assets/logo.png",
   "description": "Native desktop database client built with Rust + GPUI. Supports 100+ data sources, SQL editor, Redis browser, ER diagrams, schema/data sync, and built-in MCP server."

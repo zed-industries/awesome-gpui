@@ -1,6 +1,7 @@
 {
   "name": "Markdown Viewer",
   "category": "Apps",
+  "tags": ["Reading"],
   "repo_url": "https://github.com/bryaneaton13/markdown-viewer",
   "icon": "https://raw.githubusercontent.com/bryaneaton13/markdown-viewer/main/assets/logo.png",
   "description": "A fast, native, read-only Markdown reader for macOS, built with Rust and GPUI Kit, with workspaces, tabs, split view, find, and a Finder Quick Look extension.",

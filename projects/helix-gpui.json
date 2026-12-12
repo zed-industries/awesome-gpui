@@ -1,6 +1,7 @@
 {
   "name": "helix-gpui",
   "category": "Apps",
+  "tags": ["Code Editors", "Developer Tools"],
   "repo_url": "https://github.com/polachok/helix-gpui",
   "description": "Helix gpui frontend.",
   "screenshot": "https://github.com/polachok/helix-gpui/assets/94035/0d5dbed5-77d9-4da0-88e0-6a0632cb6070"

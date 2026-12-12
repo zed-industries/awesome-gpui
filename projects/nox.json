@@ -1,6 +1,7 @@
 {
   "name": "nox",
   "category": "Apps",
+  "tags": ["Terminals"],
   "repo_url": "https://github.com/pwittchen/nox",
   "website_url": "https://noxterminal.app/",
   "icon": "https://raw.githubusercontent.com/pwittchen/nox/master/logo.png",

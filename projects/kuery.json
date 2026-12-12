@@ -1,6 +1,7 @@
 {
   "name": "Kuery",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/Binaretech/kuery",
   "website_url": "https://binaretech.github.io/kuery/",
   "icon": "https://raw.githubusercontent.com/Binaretech/kuery/main/crates/app/assets/branding/kuery.png",

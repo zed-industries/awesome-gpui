@@ -1,6 +1,7 @@
 {
   "name": "Revisor",
   "category": "Apps",
+  "tags": ["Version Control", "AI", "Developer Tools"],
   "repo_url": "https://github.com/Selnapenek/revisor",
   "icon": "https://raw.githubusercontent.com/Selnapenek/revisor/main/brand/icon-1024.png",
   "screenshot": "https://raw.githubusercontent.com/Selnapenek/revisor/main/docs/images/line-comment.png",

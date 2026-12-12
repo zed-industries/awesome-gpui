@@ -1,6 +1,7 @@
 {
   "name": "Waku",
   "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/egoist/waku",
   "icon": "https://raw.githubusercontent.com/egoist/waku/main/website/public/app-icon.png",
   "screenshot": "https://raw.githubusercontent.com/egoist/waku/main/website/public/app-screenshot-dark.png",

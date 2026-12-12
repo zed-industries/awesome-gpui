@@ -1,6 +1,7 @@
 {
   "name": "BarSQL",
   "category": "Apps",
+  "tags": ["Data"],
   "repo_url": "https://github.com/Bare7a/BarSQL",
   "icon": "https://raw.githubusercontent.com/Bare7a/BarSQL/master/docs/icon.svg",
   "description": "Local-first desktop SQL client for PostgreSQL, MySQL/MariaDB, SQL Server, ClickHouse, Turso and SQLite."
