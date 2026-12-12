@@ -32,7 +32,7 @@ const linkIcons = {
 function projectLink(url, label) {
   const anchor = element("a", "project-link");
   anchor.href = url;
-  anchor.title = label;
+  anchor.title = url;
   anchor.setAttribute("aria-label", label);
   if (label === "GitHub" || label === "GitLab") {
     const icon = element("span", `brand-icon ${label.toLowerCase()}`);
