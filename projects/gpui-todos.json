@@ -1,7 +1,0 @@
-{
-  "name": "gpui-todos",
-  "category": "Apps",
-  "repo_url": "https://github.com/duanebester/gpui-todos",
-  "description": "A todo app written in gpui.",
-  "screenshot": "https://raw.githubusercontent.com/duanebester/gpui-todos/main/screengrab.png"
-}
