@@ -1,0 +1,9 @@
+{
+  "name": "Aeris Terminal",
+  "category": "Apps",
+  "repo_url": "https://github.com/AerisTerminal/aeris-terminal",
+  "website_url": "https://aeristerminal.com/",
+  "icon": "https://raw.githubusercontent.com/AerisTerminal/aeris-terminal/main/apps/desktop/assets/aeris_assets/icons/desktop/linux/hicolor/512x512/apps/aeris.png",
+  "screenshot": "https://aeristerminal.com/showcase/hero_showcase.webp",
+  "description": "High performance native desktop trading platform"
+}
