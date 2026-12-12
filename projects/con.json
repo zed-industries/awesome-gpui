@@ -1,0 +1,7 @@
+{
+  "name": "con",
+  "category": "Apps",
+  "repo_url": "https://github.com/nowledge-co/con-terminal",
+  "website_url": "https://con.nowledge.co",
+  "description": "A terminal emulator for macOS, Windows, and Linux with split panes, persistent agent sessions, and mobile terminal access."
+}
