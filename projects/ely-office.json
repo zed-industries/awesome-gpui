@@ -4,5 +4,6 @@
   "repo_url": "https://github.com/ELY-Open-Source/ElyOffice",
   "website_url": "https://office.elygpui.com",
   "icon": "https://office.elygpui.com/favicon.svg",
+  "screenshot": "https://raw.githubusercontent.com/ELY-Open-Source/ElyOffice/main/site/public/clips/doc.jpg",
   "description": "An offline-first office suite for macOS, Windows and Linux: documents, spreadsheets, slides, PDF, mail, Git and Markdown in one install, with no account and files kept in your own folders."
 }
