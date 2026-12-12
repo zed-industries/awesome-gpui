@@ -1,0 +1,9 @@
+{
+  "name": "CST Pilot",
+  "category": "Apps",
+  "repo_url": "https://github.com/SCAU-Computer-Serving-Team/cst-pilot",
+  "website_url": "https://cst-pilot.cstoa.top/",
+  "icon": "https://raw.githubusercontent.com/SCAU-Computer-Serving-Team/cst-pilot/main/assets/app-icon.png",
+  "screenshot": "https://cst-pilot.cstoa.top/assets/ui-desktop-chat-dark.webp",
+  "description": "Portable Windows diagnostics Agent kit — Rust 2024 workspace with GPUI desktop, embedded TUI, React 19 Web UI, and Ed25519 WAL updater."
+}
