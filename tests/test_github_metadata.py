@@ -1,123 +1,109 @@
-import threading
+import json
 from datetime import datetime, timezone
+from io import BytesIO
 from urllib.error import URLError
 
 from scripts import github_metadata
 
 
-def project(name, repo_url=None, **links):
+def project(repo):
+    return {"repo_url": f"https://github.com/{repo}"}
+
+
+def metadata(stars=1234, archived=False):
     return {
-        "name": name,
-        **({"repo_url": repo_url} if repo_url else {}),
-        **links,
-        "category": "Libraries",
-        "description": name,
+        "stargazerCount": stars,
+        "pushedAt": datetime.now(timezone.utc).isoformat(),
+        "isArchived": archived,
     }
 
 
-def metadata(archived=False):
-    return {
-        "stargazers_count": 1234,
-        "pushed_at": datetime.now(timezone.utc).isoformat(),
-        "archived": archived,
-    }
+def test_sequential_batches_restart_aliases(monkeypatch, capsys):
+    projects = [project(f"owner/repo{i}") for i in range(101)]
+    sizes = []
 
+    def fetch(batch, token):
+        assert token == "test-token"
+        sizes.append(len(batch))
+        data = {f"r{i}": metadata(int(repo.removeprefix("owner/repo")))
+                for i, (repo, _) in enumerate(batch)}
+        data["rateLimit"] = {"cost": 1, "remaining": 1000 - len(sizes)}
+        return {"data": data}
 
-def test_requests_overlap_with_at_most_eight_workers(monkeypatch):
-    projects = [
-        project(str(i), f"https://github.com/owner/repo{i}/tree/main/src")
-        for i in range(16)
-    ]
-    barrier = threading.Barrier(8, timeout=10)
-    lock = threading.Lock()
-    active = 0
-    peak = 0
-    calls = []
-
-    def fetch(path, token, params=None):
-        nonlocal active, peak
-        with lock:
-            active += 1
-            peak = max(peak, active)
-            calls.append((path, token, params))
-        try:
-            # All eight workers must reach each batch, in both request phases.
-            barrier.wait()
-            if params:
-                return [{"commit": {"committer": {"date": metadata()["pushed_at"]}}}]
-            return metadata()
-        finally:
-            with lock:
-                active -= 1
-
-    monkeypatch.setattr(github_metadata, "github_get", fetch)
+    monkeypatch.setattr(github_metadata, "fetch_batch", fetch)
     github_metadata.add_metadata(projects, "test-token")
-
-    assert peak == 8
-    assert len(calls) == 32
-    assert all(token == "test-token" for _, token, _ in calls)
-    assert [p["name"] for p in projects] == [str(i) for i in range(16)]
-    assert all(p["stars"] == 1234 for p in projects)
+    assert sizes == [100, 1]
+    assert [p["stars"] for p in projects] == list(range(101))
     assert all(p["activity"] == "active" for p in projects)
+    assert "998 remaining" in capsys.readouterr().out
 
 
-def test_shared_targets_are_deduplicated_and_non_github_is_skipped(monkeypatch):
-    projects = [
-        project("Root", "https://github.com/owner/repo", website_url="https://example.com"),
-        project("Path", "https://github.com/owner/repo/tree/main/src"),
-        project("Same path", "https://github.com/owner/repo/tree/main/src"),
-        project("Website", website_url="https://github.com/website-only/project"),
-    ]
-    calls = []
+def test_shared_targets_use_variables_and_one_request(monkeypatch):
+    root = project("owner/repo")
+    path = project("owner/repo/tree/main/a%22b")
+    duplicate = path.copy()
+    website = {"website_url": "https://github.com/website-only/project"}
+    requests = []
 
-    def fetch(path, token, params=None):
-        calls.append((path, token, params))
-        return [] if params else metadata()
+    def send(request, timeout):
+        assert request.full_url == "https://api.github.com/graphql"
+        assert request.get_header("Authorization") == "Bearer test-token"
+        requests.append(json.loads(request.data))
+        target = {"p0": {"nodes": []}}
+        repo = dict(metadata(), defaultBranchRef={"target": target})
+        return BytesIO(json.dumps({"data": {"r0": repo}}).encode())
 
-    monkeypatch.setattr(github_metadata, "github_get", fetch)
-    github_metadata.add_metadata(projects, "test-token")
-
-    assert calls == [
-        ("/repos/owner/repo", "test-token", None),
-        ("/repos/owner/repo/commits", "test-token", {"path": "src", "per_page": "1"}),
-    ]
-    assert projects[0]["activity"] == "active"
-    assert projects[1]["activity"] is projects[2]["activity"] is None
-    assert projects[1]["stars"] == projects[2]["stars"] == 1234
-    assert "stars" not in projects[3]
-    assert "activity" not in projects[3]
+    monkeypatch.setattr(github_metadata, "urlopen", send)
+    github_metadata.add_metadata([root, path, duplicate, website], "test-token")
+    body, = requests
+    assert body["variables"] == {"owner0": "owner", "name0": "repo", "path0_0": 'a"b'}
+    assert 'a"b' not in body["query"]
+    assert body["query"].count("history(") == 1
+    assert root["activity"] == "active"
+    assert path["activity"] is duplicate["activity"] is None
+    assert path["stars"] == duplicate["stars"] == 1234
+    assert "stars" not in website and "activity" not in website
 
 
-def test_failures_preserve_fallbacks_and_sorted_warnings(monkeypatch, capsys):
-    projects = [
-        project("Missing", "https://github.com/z/missing/tree/main/src"),
-        project("Path error", "https://github.com/a/repo/tree/main/broken"),
-        project("Old path", "https://github.com/a/repo/tree/main/old"),
-        project("Archived", "https://github.com/a/archive"),
-    ]
-    calls = []
+def test_partial_errors_keep_sibling_repositories_and_directories(monkeypatch, capsys):
+    missing = project("z/missing/tree/main/src")
+    broken = project("a/repo/tree/main/broken")
+    old = project("a/repo/tree/main/old")
+    archived = project("a/archive")
+    target = {"p0": None, "p1": {"nodes": [{"committedDate": "2000-01-01T00:00:00Z"}]}}
+    response = {
+        "data": {
+            "r0": None,
+            "r1": dict(metadata(), defaultBranchRef={"target": target}),
+            "r2": metadata(archived=True),
+        },
+        "errors": [
+            {"path": ["r0"], "message": "not found"},
+            {"path": ["r1", "defaultBranchRef", "target", "p0"], "message": "unavailable"},
+        ],
+    }
+    monkeypatch.setattr(github_metadata, "fetch_batch", lambda *_: response)
+    github_metadata.add_metadata([missing, broken, old, archived], "token")
+    assert "stars" not in missing and "activity" not in missing
+    assert broken["stars"] == 1234 and broken["activity"] is None
+    assert old["activity"] == "dormant"
+    assert archived["activity"] == "archived"
+    warnings = capsys.readouterr().err.splitlines()
+    assert len(warnings) == 2
+    assert "a/repo/broken: unavailable" in warnings[0]
+    assert "z/missing: not found" in warnings[1]
 
-    def fetch(path, token, params=None):
-        calls.append((path, params))
-        if path == "/repos/z/missing":
-            raise URLError("unavailable")
-        if params and params["path"] == "broken":
-            raise ValueError("invalid JSON")
-        if params:
-            return [{"commit": {"author": {"date": "2000-01-01T00:00:00Z"}}}]
-        return metadata(archived=path.endswith("/archive"))
 
-    monkeypatch.setattr(github_metadata, "github_get", fetch)
-    github_metadata.add_metadata(projects, "test-token")
+def test_failed_batch_continues_but_exhausted_quota_stops(monkeypatch, capsys):
+    projects = [project(f"a/repo{i}") for i in range(3)]
 
-    assert ("/repos/z/missing/commits", {"path": "src", "per_page": "1"}) not in calls
-    assert "stars" not in projects[0]
-    assert "activity" not in projects[0]
-    assert projects[1]["stars"] == 1234
-    assert projects[1]["activity"] is None
-    assert projects[2]["activity"] == "dormant"
-    assert projects[3]["activity"] == "archived"
-    lines = capsys.readouterr().err.splitlines()
-    assert len(lines) == 2
-    assert "a/repo/broken: invalid JSON" in lines[0]
-    assert "z/missing:" in lines[1]
+    def fetch(batch, token):
+        if batch[0][0] == "a/repo0":
+            raise URLError("offline")
+        return {"data": {"r0": metadata(), "rateLimit": {"cost": 1, "remaining": 0}}}
+
+    monkeypatch.setattr(github_metadata, "BATCH_SIZE", 1)
+    monkeypatch.setattr(github_metadata, "fetch_batch", fetch)
+    github_metadata.add_metadata(projects, "token")
+    assert ["stars" in p for p in projects] == [False, True, False]
+    assert "offline" in capsys.readouterr().err
