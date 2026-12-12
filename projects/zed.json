@@ -4,5 +4,6 @@
   "repo_url": "https://github.com/zed-industries/zed",
   "website_url": "https://zed.dev/",
   "icon": "https://raw.githubusercontent.com/zed-industries/zed/main/crates/zed/resources/app-icon.png",
+  "screenshot": "https://images.zed.dev/docs/project-panel/panel.png",
   "description": "A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
 }
