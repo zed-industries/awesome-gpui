@@ -13,8 +13,15 @@ deployment is required.
 
 To try **Stars** with live counts, supply `GITHUB_TOKEN` through your
 environment or local `.env`, then run `uv run scripts/build_catalog.py --github-metadata`.
-Counts and activity are fetched at build time, not in the browser. Projects without a count
-sort after projects with a count (including zero); ties sort alphabetically.
+Metadata builds read the previous [published catalog](https://zed-industries.github.io/awesome-gpui/catalog.json)
+without credentials, then refresh all GitHub metadata. If a lookup fails, the previous
+metadata for that exact repository URL (including any directory) remains in `dist/catalog.json`.
+If Pages is unavailable, the build proceeds without fallback data. `metadata_fetched_at`
+records the last complete lookup, not the project's last activity.
+
+The browser uses `last_activity_at` to show active (0–30 days), quiet (31–90 days),
+or dormant (over 90 days). Projects without a count sort after projects with
+a count (including zero); ties sort alphabetically.
 
 Use **Category** to browse apps, libraries, tooling, or resources.
 Projects marked as archived are hidden unless you check **Include archived**.

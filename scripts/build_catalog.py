@@ -8,7 +8,7 @@ import shutil
 
 from dotenv import load_dotenv
 
-from github_metadata import add_metadata
+from github_metadata import add_metadata, restore_metadata
 from project_catalog import ROOT, load_catalog
 
 
@@ -24,6 +24,7 @@ def main():
         token = os.environ.get("GITHUB_TOKEN")
         if not token:
             parser.error("--github-metadata requires GITHUB_TOKEN to avoid GitHub's anonymous rate limit")
+        restore_metadata(projects)
         add_metadata(projects, token)
     source = ROOT / "site"
     output = ROOT / "dist"
