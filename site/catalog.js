@@ -17,6 +17,15 @@ const activityLabels = {
   archived: "This repository is archived.",
 };
 
+function activityStatus(archived, timestamp) {
+  if (archived) return "archived";
+  if (!Number.isFinite(timestamp)) return null;
+  const days = Math.floor((Date.now() - timestamp) / 86_400_000);
+  if (days <= 30) return "active";
+  if (days <= 90) return "quiet";
+  return "dormant";
+}
+
 function element(type, className, text) {
   const node = document.createElement(type);
   if (className) node.className = className;
@@ -77,9 +86,10 @@ function card(project) {
   const categoryLabel = element("div", "category");
   categoryLabel.append(project.category);
   const footer = element("div", "metadata");
-  if (Object.hasOwn(activityLabels, project.activity)) {
-    const label = activityLabels[project.activity];
-    const dot = element("span", `activity-dot ${project.activity}`);
+  const activity = activityStatus(project.archived, Date.parse(project.last_activity_at));
+  if (activity) {
+    const label = activityLabels[activity];
+    const dot = element("span", `activity-dot ${activity}`);
     dot.dataset.tooltip = label;
     dot.setAttribute("role", "img");
     dot.tabIndex = 0;
@@ -148,7 +158,7 @@ async function start() {
     starNote.hidden = sort.value !== "stars" || hasStars;
     const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const matches = projects.filter(project => {
-      if (!includeArchived.checked && project.activity === "archived") return false;
+      if (!includeArchived.checked && project.archived) return false;
       if (category.value && project.category !== category.value) return false;
       const text = `${project.name} ${project.description}`.toLowerCase();
       return words.every(word => text.includes(word));

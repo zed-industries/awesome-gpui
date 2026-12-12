@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlparse
 from urllib.request import Request, urlopen
 
 BATCH_SIZE = 100
+PUBLISHED_CATALOG = "https://zed-industries.github.io/awesome-gpui/catalog.json"
 Batch = list[tuple[str, list[str]]]
 
 
@@ -51,28 +52,6 @@ def fetch_batch(batch: Batch, token: str) -> dict[str, Any]:
         return json.load(response)
 
 
-def parse_date(value: str | None) -> datetime | None:
-    if not value:
-        return None
-    try:
-        return datetime.fromisoformat(value.replace("Z", "+00:00"))
-    except ValueError:
-        return None
-
-
-def activity_status(date: datetime | None, archived: bool = False) -> str | None:
-    if archived:
-        return "archived"
-    if date is None:
-        return None
-    days = (datetime.now(timezone.utc) - date).days
-    if days <= 30:
-        return "active"
-    if days <= 90:
-        return "quiet"
-    return "dormant"
-
-
 def github_target(url: str) -> tuple[str, str | None] | None:
     parsed = urlparse(url)
     if parsed.hostname not in {"github.com", "www.github.com"}:
@@ -87,21 +66,59 @@ def github_target(url: str) -> tuple[str, str | None] | None:
     return f"{owner}/{repository_name}", path
 
 
+def restore_metadata(projects: list[dict[str, Any]]) -> None:
+    """Seed only GitHub fields from Pages. Successful lookups replace them."""
+    try:
+        with urlopen(PUBLISHED_CATALOG, timeout=10) as response:
+            catalog = json.load(response)
+        if not isinstance(catalog, dict) or not isinstance(catalog.get("projects"), list):
+            raise ValueError("invalid catalog")
+    except (OSError, ValueError) as error:
+        print(f"warning: previous catalog unavailable: {error}", file=sys.stderr)
+        return
+
+    previous = {
+        entry["repo_url"]: entry for entry in catalog["projects"]
+        if isinstance(entry, dict) and isinstance(entry.get("repo_url"), str)
+    }
+    for project in projects:
+        url = project.get("repo_url", "")
+        if url not in previous or not github_target(url):
+            continue
+        entry = previous[url]
+        if type(entry.get("stars")) is int and entry["stars"] >= 0:
+            project["stars"] = entry["stars"]
+        if isinstance(entry.get("archived"), bool):
+            project["archived"] = entry["archived"]
+        elif entry.get("activity") == "archived":  # Pre-timestamp catalog
+            project["archived"] = True
+        for field in ("last_activity_at", "metadata_fetched_at"):
+            if isinstance(entry.get(field), str):
+                project[field] = entry[field]
+
+
 def apply_repository(metadata, paths, projects_by_path):
     # A directory with no commits must not inherit activity from the whole repo.
-    dates = {None: metadata.get("pushedAt")}
+    dates = {}
+    if metadata.get("pushedAt") is not None:
+        dates[None] = metadata["pushedAt"]
     branch = metadata.get("defaultBranchRef") or {}
     target = branch.get("target") or {}
     for j, path in enumerate(paths):
-        history = target.get(f"p{j}") or {}
-        nodes = history.get("nodes") or []
-        dates[path] = nodes[0]["committedDate"] if nodes else None
+        history = target.get(f"p{j}")
+        if history and history.get("nodes") is not None:
+            nodes = history["nodes"]
+            dates[path] = nodes[0]["committedDate"] if nodes else None
 
+    fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for path, entries in projects_by_path.items():
-        activity = activity_status(parse_date(dates[path]), metadata["isArchived"])
         for project in entries:
             project["stars"] = metadata["stargazerCount"]
-            project["activity"] = activity
+            project["archived"] = metadata["isArchived"]
+            # A failed path lookup retains its previous date and fetch time.
+            if path in dates:
+                project["last_activity_at"] = dates[path]
+                project["metadata_fetched_at"] = fetched_at
 
 
 def error_target(batch: Batch, path: list, fallback: str) -> str:
