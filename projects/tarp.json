@@ -1,0 +1,7 @@
+{
+  "name": "tarp",
+  "category": "Apps",
+  "repo_url": "https://tangled.org/oppi.li/tarp",
+  "icon": "https://tangled.org/oppi.li/tarp/raw/main/extra/macos/tarp.svg",
+  "description": "an infinite-canvas terminal multiplexer using gpui"
+}
