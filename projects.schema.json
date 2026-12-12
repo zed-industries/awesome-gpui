@@ -32,10 +32,10 @@
           "uniqueItems": true,
           "items": {
             "enum": [
-              "AI", "APIs", "Audio", "Browsers", "Code Editors", "Communication",
+              "AI", "APIs", "Audio", "Browsers", "Communication",
               "Data", "Design", "Developer Tools", "Files", "Gaming", "Infrastructure",
               "Media", "Productivity", "Reading", "Remote Access", "Terminals",
-              "Utilities", "Version Control", "Writing"
+              "Text Editors", "Utilities", "Version Control", "Writing"
             ]
           }
         },

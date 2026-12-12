@@ -1,7 +1,7 @@
 {
   "name": "Dostoevsky",
   "category": "Apps",
-  "tags": ["Writing"],
+  "tags": ["Writing", "Text Editors"],
   "repo_url": "https://github.com/meroving/dostoevsky",
   "website_url": "https://dostoevsky.app/",
   "icon": "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/icon.png",

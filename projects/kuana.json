@@ -1,7 +1,7 @@
 {
   "name": "Kuana",
   "category": "Apps",
-  "tags": ["Code Editors", "Developer Tools"],
+  "tags": ["Text Editors", "Developer Tools"],
   "repo_url": "https://github.com/berkayakin/kuana-editor",
   "icon": "https://raw.githubusercontent.com/berkayakin/kuana-editor/main/assets/app-icon/macos/icon_512.png",
   "screenshot": "https://raw.githubusercontent.com/berkayakin/kuana-editor/main/docs/screenshots/default.png",
