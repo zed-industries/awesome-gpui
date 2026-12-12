@@ -1,0 +1,9 @@
+{
+  "name": "Twck",
+  "category": "Apps",
+  "tags": ["Utilities"],
+  "repo_url": "https://github.com/twdoor/twck",
+  "website_url": "https://twdoor.github.io/twck/",
+  "icon": "https://raw.githubusercontent.com/twdoor/twck/main/twck_colored.svg",
+  "description": "A Linux app manager that creates desktop launchers and terminal commands for AppImages, standalone executables, and web apps."
+}
