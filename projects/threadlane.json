@@ -1,0 +1,9 @@
+{
+  "name": "Threadlane",
+  "category": "Apps",
+  "repo_url": "https://github.com/wheregmis/threadlane",
+  "website_url": "https://wheregmis.github.io/threadlane/",
+  "icon": "https://raw.githubusercontent.com/wheregmis/threadlane/main/crates/threadlane-desktop/resources/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/wheregmis/threadlane/main/docs/images/chat.png",
+  "description": "Threadlane runs command-line coding agents (Claude Code and Codex) on your own machines: a hub queues your messages per project, a runner works them through the agent, and replies come back through a feed"
+}
