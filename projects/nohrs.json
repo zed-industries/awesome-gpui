@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/noh-rs/nohrs",
   "icon": "https://raw.githubusercontent.com/noh-rs/nohrs/develop/assets/doc/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/noh-rs/nohrs/develop/web/public/shots/matches.png",
   "description": "A fast, flexible, and extensible file explorer for macOS, built with Rust and gpui as a modern alternative to Finder."
 }
