@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/bytesbay/pi-gpui",
   "icon": "https://raw.githubusercontent.com/bytesbay/pi-gpui/main/site/img/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/bytesbay/pi-gpui/main/site/img/demo-poster.webp",
   "description": "A native desktop app for the pi coding agent (macOS for now): projects and sessions in a sidebar, session tree, a changes panel, inline extension questions, and plugins in any language."
 }
