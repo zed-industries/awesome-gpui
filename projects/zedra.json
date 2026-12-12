@@ -1,0 +1,9 @@
+{
+  "name": "Zedra",
+  "category": "Apps",
+  "repo_url": "https://github.com/deltaqdev/zedra",
+  "website_url": "https://zedra.dev/",
+  "icon": "https://raw.githubusercontent.com/deltaqdev/zedra/main/ios/Zedra/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/deltaqdev/zedra/main/assets/screenshots/s3.png",
+  "description": "Remote control for AI coding agents. Rust + GPUI + QUIC/UDP. Available on iOS/Android"
+}
