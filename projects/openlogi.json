@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/AprilNEA/OpenLogi",
   "icon": "https://assets.openlogi.org/brand/openlogi-icon.png",
+  "screenshot": "https://assets.openlogi.org/screenshots/macos/light/devices-grid.png",
   "description": "A native, local-first alternative to Logitech Options+ — remap buttons, DPI, and SmartShift over HID++ with no account or telemetry."
 }
