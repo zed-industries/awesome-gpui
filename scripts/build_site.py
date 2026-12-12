@@ -8,8 +8,8 @@ import shutil
 
 from dotenv import load_dotenv
 
-from github_metadata import add_metadata, restore_metadata
-from project_catalog import ROOT, load_catalog
+from fetch_github_metadata import add_metadata, restore_metadata
+from validate_projects import ROOT, load_catalog
 
 
 def main():

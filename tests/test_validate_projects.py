@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from scripts.project_catalog import load_catalog
+from scripts.validate_projects import load_catalog
 
 
 def write_project(directory, slug, *, name=None, category="Libraries", **extra):

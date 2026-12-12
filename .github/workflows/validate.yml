@@ -10,9 +10,9 @@ on:
       - projects.schema.json
       - pyproject.toml
       - uv.lock
-      - scripts/project_catalog.py
-      - scripts/github_metadata.py
-      - scripts/build_catalog.py
+      - scripts/validate_projects.py
+      - scripts/fetch_github_metadata.py
+      - scripts/build_site.py
       - site/**
       - tests/**
       - .github/workflows/validate.yml
@@ -35,7 +35,7 @@ jobs:
         run: uv run pytest
 
       - name: Validate project data and build static catalog
-        run: uv run --locked scripts/build_catalog.py
+        run: uv run --locked scripts/build_site.py
 
       - name: Check JavaScript syntax
         run: node --check dist/catalog.js

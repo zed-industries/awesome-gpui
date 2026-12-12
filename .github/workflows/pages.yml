@@ -24,7 +24,7 @@ jobs:
       - name: Build catalog with GitHub stars and activity
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: uv run --locked scripts/build_catalog.py --github-metadata
+        run: uv run --locked scripts/build_site.py --github-metadata
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist

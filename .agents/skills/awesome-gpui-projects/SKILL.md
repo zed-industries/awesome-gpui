@@ -14,7 +14,7 @@ For each project:
 - `icon` and `screenshot` are optional and must be HTTPS URLs. Prefer a stable repository-hosted square logo for `icon` and a still image showing the project in use for `screenshot`.
 - Keep descriptions concise and preserve existing style.
 
-Follow the [contribution guide](../../../CONTRIBUTING.md). Run `uv run scripts/project_catalog.py` and `uv run scripts/build_catalog.py`. Check the project card in the local preview with Category set to All. If GitHub redirects a project URL, use the canonical URL. Never commit `.env`, `dist/`, or generated Python bytecode.
+Follow the [contribution guide](../../../CONTRIBUTING.md). Run `uv run scripts/build_site.py` to validate projects and build the site. Check the project card in the local preview with Category set to All. If GitHub redirects a project URL, use the canonical URL. Never commit `.env`, `dist/`, or generated Python bytecode.
 
 ## Opening a PR
 
