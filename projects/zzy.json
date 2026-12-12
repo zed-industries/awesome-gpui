@@ -1,0 +1,8 @@
+{
+  "name": "zzy",
+  "category": "Apps",
+  "repo_url": "https://github.com/kivutar/zzy",
+  "icon": "https://raw.githubusercontent.com/kivutar/zzy/main/assets/icons/hicolor/scalable/apps/zzy.svg",
+  "screenshot": "https://raw.githubusercontent.com/kivutar/zzy/main/docs/screenshot.png",
+  "description": "A GPUI based terminal emulator"
+}
