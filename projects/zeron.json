@@ -1,7 +1,8 @@
 {
   "name": "Zeron",
   "category": "Apps",
-  "repo_url": "https://github.com/zeronsh/comet",
-  "icon": "https://raw.githubusercontent.com/zeronsh/comet/main/dist/macos/icon-1024.png",
+  "repo_url": "https://github.com/zeronsh/zeron",
+  "icon": "https://raw.githubusercontent.com/zeronsh/zeron/main/dist/macos/icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/zeronsh/zeron/main/docs/media/readme/app-screenshot.jpg",
   "description": "A native app that controls coding agents, for example Claude Code, Codex, and Cursor. It keeps all sessions on your device. If you connect more devices, you can start an agent on one device and control it from a different device."
 }
