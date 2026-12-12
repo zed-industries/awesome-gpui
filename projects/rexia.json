@@ -1,0 +1,9 @@
+{
+  "name": "rexia",
+  "category": "Apps",
+  "repo_url": "https://github.com/hackrdotsh/rexia",
+  "website_url": "https://rexia.app/",
+  "icon": "https://raw.githubusercontent.com/hackrdotsh/rexia/main/resources/dev.hackr.rexia.svg",
+  "screenshot": "https://rexia.app/images/workspace-1440.webp",
+  "description": "GPUI Rex client for Linux"
+}
