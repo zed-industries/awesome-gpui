@@ -1,0 +1,8 @@
+{
+  "name": "nmrs-gui",
+  "category": "Apps",
+  "repo_url": "https://github.com/freedesktop-rs/nmrs-gui",
+  "icon": "https://raw.githubusercontent.com/freedesktop-rs/nmrs-gui/master/assets/nmrs.svg",
+  "screenshot": "https://raw.githubusercontent.com/freedesktop-rs/nmrs-gui/master/assets/readme/light-wifi.png",
+  "description": "A Wayland-friendly NetworkManager client for Linux."
+}
