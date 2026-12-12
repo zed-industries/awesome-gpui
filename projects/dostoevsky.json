@@ -1,0 +1,9 @@
+{
+  "name": "Dostoevsky",
+  "category": "Apps",
+  "repo_url": "https://github.com/meroving/dostoevsky",
+  "website_url": "https://dostoevsky.app/",
+  "icon": "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/meroving/dostoevsky/main/docs/screens/hero.png",
+  "description": "A distraction-free writing app for Mac and Windows. Write on a quiet page with Zen and Private modes. When you edit, it keeps every version, cut and comment where it belongs. Projects for books, export to Word, ePub and PDF, optional AI that never rewrites your text. One plain Markdown file. Native Rust + GPUI, free and open source."
+}
