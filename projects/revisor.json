@@ -1,0 +1,8 @@
+{
+  "name": "Revisor",
+  "category": "Apps",
+  "repo_url": "https://github.com/Selnapenek/revisor",
+  "icon": "https://raw.githubusercontent.com/Selnapenek/revisor/main/brand/icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/Selnapenek/revisor/main/docs/images/line-comment.png",
+  "description": "AI code review that lands on the diff. Native GitHub PR review app that runs your Claude Code or Codex."
+}
