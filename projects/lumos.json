@@ -1,0 +1,6 @@
+{
+  "name": "Lumos",
+  "category": "Apps",
+  "repo_url": "https://github.com/Zendevve/Lumos",
+  "description": "Windows-first Rust + GPUI app for circadian display scheduling and DDC/CI hardware brightness — with a daemon/UI process split so GPUI only runs on demand."
+}
