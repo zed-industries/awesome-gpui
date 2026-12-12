@@ -1,0 +1,10 @@
+{
+  "name": "FXCalc",
+  "category": "Apps",
+  "tags": ["Utilities", "Productivity"],
+  "repo_url": "https://github.com/El3ubid/fxcalc",
+  "website_url": "https://el3ubid.github.io/fxcalc/",
+  "icon": "https://raw.githubusercontent.com/El3ubid/fxcalc/main/crates/app/assets/fxcalc.png",
+  "screenshot": "https://raw.githubusercontent.com/El3ubid/fxcalc/main/assets/screenshot.png",
+  "description": "Offline calculator and currency converter with 165 bundled currencies, for Windows and Linux."
+}
