@@ -1,0 +1,8 @@
+{
+  "name": "UI SDK for gpui",
+  "category": "Libraries",
+  "repo_url": "https://github.com/zachsents/ui-sdk-gpui",
+  "website_url": "https://zachsents.github.io/ui-sdk-gpui/",
+  "screenshot": "https://raw.githubusercontent.com/zachsents/ui-sdk-gpui/main/docs/images/hero.png",
+  "description": "Headless UI components for gpui, ported from Vercel's UI SDK"
+}
