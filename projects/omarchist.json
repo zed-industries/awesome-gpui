@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/tahayvr/omarchist",
   "icon": "https://raw.githubusercontent.com/tahayvr/omarchist/main/assets/logo/omarchist.png",
+  "screenshot": "https://raw.githubusercontent.com/tahayvr/omarchist/main/screenshots/themes-dark.webp",
   "description": "A full Rust rewrite of the Omarchy control center."
 }
