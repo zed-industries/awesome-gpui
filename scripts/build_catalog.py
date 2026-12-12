@@ -37,7 +37,7 @@ def main():
         html = html.replace(f'"./{filename}"', f'"./{filename}?v={version}"')
         (output / filename).write_bytes(contents)
     (output / "index.html").write_text(html, encoding="utf-8")
-    for filename in ("github.svg", "gitlab.svg", "star.svg", "THIRD-PARTY-NOTICES.md"):
+    for filename in ("github.svg", "gitlab.svg", "star.svg", "og.png", "THIRD-PARTY-NOTICES.md"):
         shutil.copyfile(source / filename, output / filename)
     (output / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
     print(f"Built dist/ with {len(projects)} projects.")
