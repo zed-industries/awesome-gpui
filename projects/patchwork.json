@@ -1,0 +1,9 @@
+{
+  "name": "Patchwork",
+  "category": "Apps",
+  "repo_url": "https://github.com/PolarisPyra/Patchwork",
+  "website_url": "https://patchworkeditor.com/",
+  "icon": "https://raw.githubusercontent.com/PolarisPyra/Patchwork/main/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/PolarisPyra/Patchwork/main/docs/screenshots/grid-1.png",
+  "description": "A desktop app that lets coding agents work in parallel on separate Git worktrees."
+}
