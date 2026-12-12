@@ -1,0 +1,8 @@
+{
+  "name": "Michi",
+  "category": "Apps",
+  "repo_url": "https://github.com/Letdown2491/michi",
+  "icon": "https://raw.githubusercontent.com/Letdown2491/michi/main/packaging/io.github.Letdown2491.michi.png",
+  "screenshot": "https://raw.githubusercontent.com/Letdown2491/michi/main/packaging/screenshots/main.png",
+  "description": "A lightweight web browser written in Rust and GPUI using the Webkit engine with built in support for Firefox extensions."
+}
