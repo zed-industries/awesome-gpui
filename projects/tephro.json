@@ -1,0 +1,9 @@
+{
+  "name": "Tephro",
+  "category": "Apps",
+  "repo_url": "https://gitlab.com/encenillo/tephro",
+  "website_url": "https://tephro.chat/",
+  "icon": "https://gitlab.com/encenillo/tephro/-/raw/main/desktop/assets/logo.png",
+  "screenshot": "https://tephro.chat/img/client-server.png",
+  "description": "Self-hosted group chat with voice, video, and screen sharing. Discord replacement where your data and privacy are respected."
+}
