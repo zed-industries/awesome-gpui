@@ -1,0 +1,8 @@
+{
+  "name": "Poratake",
+  "category": "Apps",
+  "tags": ["Media"],
+  "repo_url": "https://github.com/Porabuild/Poratake",
+  "icon": "https://raw.githubusercontent.com/Porabuild/Poratake/main/build/icon.png",
+  "description": "A native screenshot and screen recording studio for macOS, Windows, and Linux, with annotation, OCR, transcription, and editing."
+}
