@@ -1,7 +1,7 @@
 {
   "name": "Zed",
   "category": "Apps",
-  "tags": ["Code Editors", "Developer Tools"],
+  "tags": ["Text Editors", "Developer Tools"],
   "repo_url": "https://github.com/zed-industries/zed",
   "website_url": "https://zed.dev/",
   "icon": "https://raw.githubusercontent.com/zed-industries/zed/main/crates/zed/resources/app-icon.png",

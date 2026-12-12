@@ -1,7 +1,7 @@
 {
   "name": "Moeka",
   "category": "Apps",
-  "tags": ["Writing"],
+  "tags": ["Text Editors", "Writing"],
   "website_url": "https://moeka.app/",
   "icon": "https://github.com/MoekaProject/community/blob/main/icon.png?raw=true",
   "description": "A high-performance, all-in-one WYSIWYG Markdown editing engine with workspaces, live diff and integrated Agent terminal."

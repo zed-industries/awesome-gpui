@@ -1,7 +1,7 @@
 {
   "name": "Athas",
   "category": "Apps",
-  "tags": ["Code Editors", "Developer Tools"],
+  "tags": ["Text Editors", "Developer Tools"],
   "icon": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/logo.png",
   "screenshot": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/screenshot.png",
   "description": "A lightweight, cross-platform code editor with Git integration, AI agents, LSP support, an integrated terminal and vim keybindings.",

@@ -1,7 +1,7 @@
 {
   "name": "Marky",
   "category": "Apps",
-  "tags": ["Writing", "Reading"],
+  "tags": ["Text Editors", "Writing", "Reading"],
   "repo_url": "https://github.com/oneamlabs/morky",
   "website_url": "https://morky.app/",
   "icon": "https://raw.githubusercontent.com/oneamlabs/morky/main/app-icon.svg",
