@@ -1,0 +1,9 @@
+{
+  "name": "Orchard",
+  "category": "Apps",
+  "repo_url": "https://github.com/Letdown2491/orchard",
+  "website_url": "https://apps.orchard.rocks/apps",
+  "icon": "https://raw.githubusercontent.com/Letdown2491/orchard/main/assets/orchard-512.png",
+  "screenshot": "https://raw.githubusercontent.com/Letdown2491/orchard/main/docs/orchard-main.png",
+  "description": "A permissionless store for Flatpaks"
+}
