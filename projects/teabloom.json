@@ -1,0 +1,8 @@
+{
+  "name": "Teabloom",
+  "category": "Apps",
+  "repo_url": "https://github.com/FinleyGe/teabloom",
+  "icon": "https://raw.githubusercontent.com/FinleyGe/teabloom/main/assets/icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/FinleyGe/teabloom/main/assets/screenshot-main.png",
+  "description": "Native TreeGrid & structured data workspace built with Rust and GPUI — powered by PostgreSQL, QuickJS formulas, and MCP."
+}
