@@ -1,0 +1,7 @@
+{
+  "name": "dd_siteforge",
+  "category": "Apps",
+  "repo_url": "https://github.com/ldnddev/dd_siteforge",
+  "website_url": "https://ldnddev.github.io/dd_siteforge/",
+  "description": "A terminal-UI CMS for authoring framework-native static pages. Single Rust binary; edit pages in a TUI, export typed HTML."
+}
