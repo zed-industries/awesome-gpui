@@ -3,5 +3,6 @@
   "category": "Apps",
   "repo_url": "https://github.com/reviu-dev/reviu",
   "icon": "https://raw.githubusercontent.com/reviu-dev/reviu/main/.github/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/reviu-dev/reviu/main/website/src/assets/app_screenshots/hero_dark.png",
   "description": "A native Rust and GPUI desktop app for reviewing agent-written code, with local Git workflows, inline diff feedback, and pull request review."
 }
