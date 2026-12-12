@@ -1,0 +1,9 @@
+{
+  "name": "Kuery",
+  "category": "Apps",
+  "repo_url": "https://github.com/Binaretech/kuery",
+  "website_url": "https://binaretech.github.io/kuery/",
+  "icon": "https://raw.githubusercontent.com/Binaretech/kuery/main/crates/app/assets/branding/kuery.png",
+  "screenshot": "https://raw.githubusercontent.com/Binaretech/kuery/main/docs/screenshots/database-browser.jpg",
+  "description": "A native desktop workspace for databases, SQL and local data: PostgreSQL, MySQL, SQL Server, SQLite, Redis, and SQL over CSV, JSON and Parquet. Built in Rust."
+}
