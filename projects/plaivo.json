@@ -1,0 +1,9 @@
+{
+  "name": "Plaivo",
+  "category": "Apps",
+  "repo_url": "https://github.com/ispikers/plaivo",
+  "website_url": "https://plaivo.app",
+  "icon": "https://raw.githubusercontent.com/ispikers/plaivo/main/resources/app.ico",
+  "screenshot": "https://raw.githubusercontent.com/ispikers/plaivo/main/workers/site/public/shots/desktop-home.webp",
+  "description": "A native Plex and Jellyfin client for Windows, macOS, Android and Android TV, built in Rust with GPUI and mpv."
+}
