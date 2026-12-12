@@ -1,0 +1,8 @@
+{
+  "name": "Orbit Browser",
+  "category": "Apps",
+  "repo_url": "https://github.com/emilnator/orbit",
+  "website_url": "https://browsewithorbit.com/",
+  "icon": "https://raw.githubusercontent.com/emilnator/orbit/main/website/public/apple-touch-icon.png",
+  "description": "A macOS browser with a GPUI interface and Chromium-based page rendering."
+}
