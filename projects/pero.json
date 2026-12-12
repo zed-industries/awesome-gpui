@@ -1,0 +1,9 @@
+{
+  "name": "Pero",
+  "category": "Apps",
+  "repo_url": "https://github.com/phodal/pero",
+  "website_url": "https://openpero.com/",
+  "icon": "https://raw.githubusercontent.com/phodal/pero/master/resources/brand/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/phodal/pero/master/docs/fitness/images/windows-agent-chat/workspace-light.png",
+  "description": "Open-source AI4S workspace connecting people, agents, and compute through project-based collaboration, proactive workflows, and distributed tasks."
+}
