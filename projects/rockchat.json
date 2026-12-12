@@ -1,0 +1,8 @@
+{
+  "name": "rockchat",
+  "category": "Apps",
+  "repo_url": "https://github.com/bbkingisking/rockchat",
+  "icon": "https://raw.githubusercontent.com/bbkingisking/rockchat/refs/heads/main/crates/rockchat/assets/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/bbkingisking/rockchat/refs/heads/main/crates/rockchat/assets/screenshot.png",
+  "description": "A rock-solid RocketChat client. Lightweight, clean UI, and vim mode navigation."
+}
