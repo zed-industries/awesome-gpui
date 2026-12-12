@@ -1,0 +1,8 @@
+{
+  "name": "jake",
+  "category": "Apps",
+  "repo_url": "https://github.com/fdncred/jake",
+  "icon": "https://raw.githubusercontent.com/fdncred/jake/main/assets/icon/jake-256.png",
+  "screenshot": "https://raw.githubusercontent.com/fdncred/jake/main/docs/images/window.png",
+  "description": "A graphical Nushell REPL: a data workbench with no terminal underneath."
+}
