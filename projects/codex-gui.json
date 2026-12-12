@@ -1,0 +1,8 @@
+{
+  "name": "Codex GUI",
+  "category": "Apps",
+  "repo_url": "https://tangled.org/superkenvery.tngl.sh/codex-gui",
+  "icon": "https://tangled.org/superkenvery.tngl.sh/codex-gui/raw/main/packaging/codex-gui.png",
+  "screenshot": "https://tangled.org/superkenvery.tngl.sh/codex-gui/raw/main/docs/screenshots/split-screen.png",
+  "description": "Codex App without electron"
+}
