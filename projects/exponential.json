@@ -1,0 +1,9 @@
+{
+  "name": "Exponential",
+  "category": "Apps",
+  "repo_url": "https://github.com/Niach/exponential",
+  "website_url": "https://exponential.at/",
+  "icon": "https://raw.githubusercontent.com/Niach/exponential/master/apps/site/public/icon-512.png",
+  "screenshot": "https://exponential.at/shots/app/desktop.webp",
+  "description": "Development platform where agents do the work and your team steers it, plus Exponential Desktop (a custom Linux desktop where agents get a screen) and genUI (a native UI framework for five platforms)"
+}
