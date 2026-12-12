@@ -1,0 +1,9 @@
+{
+  "name": "Zenkai",
+  "category": "Apps",
+  "tags": ["Productivity", "Data"],
+  "repo_url": "https://github.com/EmilioGiordano/Zenkai",
+  "website_url": "https://getzenkai.com/",
+  "screenshot": "https://raw.githubusercontent.com/EmilioGiordano/Zenkai/main/docs/images/themes.png",
+  "description": "A fast, native spreadsheet for files too large or too messy for the usual tools. Opens, recalculates and saves .xlsx, .csv and .tsv files without breaking what it cannot edit."
+}
