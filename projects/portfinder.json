@@ -1,0 +1,9 @@
+{
+  "name": "PortFinder",
+  "category": "Apps",
+  "repo_url": "https://github.com/packetThrower/PortFinder",
+  "website_url": "https://packetthrower.github.io/PortFinder/",
+  "icon": "https://raw.githubusercontent.com/packetThrower/PortFinder/main/resources/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/PortFinder/main/docs-next/public/screenshots/macos.png",
+  "description": "A small app to locate a switchport using LLDP and CDP from your computer. In case you don't have a fancy device that does it for you."
+}
