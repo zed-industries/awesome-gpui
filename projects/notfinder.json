@@ -1,0 +1,10 @@
+{
+  "name": "NotFinder",
+  "category": "Apps",
+  "tags": ["Files", "Utilities"],
+  "repo_url": "https://github.com/PendelinP/NotFinder",
+  "website_url": "https://notfinder.app/",
+  "icon": "https://raw.githubusercontent.com/PendelinP/NotFinder/main/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/PendelinP/NotFinder/main/assets/screenshot.png",
+  "description": "A fast file manager for macOS with tabs, split panes, a folder tree, fuzzy search, a disk usage map, Android phones over USB and SFTP."
+}
