@@ -85,7 +85,6 @@ button, select { cursor: pointer; }
 .brand-icon.gitlab { --mark: url("./gitlab.svg"); }
 .stars { display: flex; align-items: center; gap: .25rem; }
 .star-icon { width: .85rem; height: .85rem; background: currentColor; mask: url("./star.svg") center / contain no-repeat; }
-.project-category { display: flex; align-items: center; gap: .45rem; }
 .activity-dot { position: relative; display: grid; place-items: center; width: 1rem; height: 1rem; flex: none; }
 .activity-dot::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; box-sizing: border-box; }
 .activity-dot.active::before { background: #398b45; }

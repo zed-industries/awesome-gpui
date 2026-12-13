@@ -16,8 +16,7 @@ environment or local `.env`, then run `uv run scripts/build_site.py --github-met
 Metadata builds read the previous [published catalog](https://zed-industries.github.io/awesome-gpui/catalog.json)
 without credentials, then refresh all GitHub metadata. If a lookup fails, the previous
 metadata for that exact repository URL (including any directory) remains in `dist/catalog.json`.
-If Pages is unavailable, the build proceeds without fallback data. `metadata_fetched_at`
-records the last complete lookup, not the project's last activity.
+If Pages is unavailable, the build proceeds without fallback data.
 
 The browser shows the age of the latest commit on the default branch (`last_commit_at`).
 For directory links, only commits affecting that directory count. The dot is green

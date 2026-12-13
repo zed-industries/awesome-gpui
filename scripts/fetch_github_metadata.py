@@ -2,7 +2,6 @@
 
 import json
 import sys
-from datetime import datetime, timezone
 from typing import Any
 from urllib.error import HTTPError
 from urllib.parse import unquote, urlparse
@@ -89,11 +88,8 @@ def restore_metadata(projects: list[dict[str, Any]]) -> None:
             project["stars"] = entry["stars"]
         if isinstance(entry.get("archived"), bool):
             project["archived"] = entry["archived"]
-        elif entry.get("activity") == "archived":  # Pre-timestamp catalog
-            project["archived"] = True
-        for field in ("last_commit_at", "metadata_fetched_at"):
-            if isinstance(entry.get(field), str):
-                project[field] = entry[field]
+        if isinstance(entry.get("last_commit_at"), str):
+            project["last_commit_at"] = entry["last_commit_at"]
 
 
 def apply_repository(metadata, paths, projects_by_path):
@@ -109,15 +105,13 @@ def apply_repository(metadata, paths, projects_by_path):
             nodes = history["nodes"]
             dates[path] = nodes[0]["committedDate"] if nodes else None
 
-    fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for path, entries in projects_by_path.items():
         for project in entries:
             project["stars"] = metadata["stargazerCount"]
             project["archived"] = metadata["isArchived"]
-            # A failed path lookup retains its previous date and fetch time.
+            # A failed path lookup retains its previous commit date.
             if path in dates:
                 project["last_commit_at"] = dates[path]
-                project["metadata_fetched_at"] = fetched_at
 
 
 def error_target(batch: Batch, path: list, fallback: str) -> str:
