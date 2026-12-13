@@ -4,5 +4,6 @@
   "tags": ["Media"],
   "repo_url": "https://github.com/jarven97/snapit",
   "icon": "https://raw.githubusercontent.com/jarven97/snapit/main/assets/snapit-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/jarven97/snapit/main/assets/screenshots/en/annotations.png",
   "description": "A native GPUI screenshot tool for macOS and Windows with scrolling capture, OCR, annotations, pinning, and GIF/APNG/MP4 recording."
 }
