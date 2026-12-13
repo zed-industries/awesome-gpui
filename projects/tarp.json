@@ -1,8 +1,8 @@
 {
   "name": "tarp",
+  "description": "an infinite-canvas terminal multiplexer using gpui",
   "category": "Apps",
   "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://tangled.org/oppi.li/tarp",
-  "icon": "https://tangled.org/oppi.li/tarp/raw/main/extra/macos/tarp.svg",
-  "description": "an infinite-canvas terminal multiplexer using gpui"
+  "icon": "https://tangled.org/oppi.li/tarp/raw/main/extra/macos/tarp.svg"
 }

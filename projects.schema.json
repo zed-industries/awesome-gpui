@@ -8,7 +8,7 @@
     "project": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "category", "description"],
+      "required": ["name", "description", "category"],
       "if": { "properties": { "category": { "const": "Apps" } } },
       "then": { "required": ["tags"] },
       "else": { "properties": { "tags": false } },
@@ -18,6 +18,10 @@
       ],
       "properties": {
         "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
           "type": "string",
           "minLength": 1
         },
@@ -40,9 +44,17 @@
             ]
           }
         },
-        "description": {
+        "repo_url": {
           "type": "string",
-          "minLength": 1
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Source repository or project directory within it. GitHub repositories are used to fetch stars and activity."
+        },
+        "website_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Project homepage or resource page, displayed when no repository URL is provided."
         },
         "icon": {
           "type": "string",
@@ -55,18 +67,6 @@
           "format": "uri",
           "pattern": "^https://",
           "description": "Optional screenshot displayed in the web catalog."
-        },
-        "repo_url": {
-          "type": "string",
-          "format": "uri",
-          "pattern": "^https://",
-          "description": "Source repository or project directory within it. GitHub repositories are used to fetch stars and activity."
-        },
-        "website_url": {
-          "type": "string",
-          "format": "uri",
-          "pattern": "^https://",
-          "description": "Project homepage or resource page, displayed when no repository URL is provided."
         }
       }
     }

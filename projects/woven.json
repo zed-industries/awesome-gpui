@@ -1,10 +1,10 @@
 {
   "name": "woven",
+  "description": "An open-source browser: ungoogled-chromium underneath, a GPUI interface on top, built to be the browser AI agents work in.",
   "category": "Apps",
   "tags": ["AI", "Browsers"],
   "repo_url": "https://github.com/tielemans-dev/woven",
   "website_url": "https://wovenbrowser.com",
   "icon": "https://raw.githubusercontent.com/tielemans-dev/woven/main/app/platform/windows/package/Assets/Square150x150Logo.png",
-  "screenshot": "https://raw.githubusercontent.com/tielemans-dev/woven/main/docs/images/woven.webp",
-  "description": "An open-source browser: ungoogled-chromium underneath, a GPUI interface on top, built to be the browser AI agents work in."
+  "screenshot": "https://raw.githubusercontent.com/tielemans-dev/woven/main/docs/images/woven.webp"
 }

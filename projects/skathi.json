@@ -1,8 +1,8 @@
 {
   "name": "Skathi",
+  "description": "A desktop framework that renders Vue 3 and Svelte 5 components directly with GPUI on Windows, macOS, and Linux.",
   "category": "Libraries",
   "repo_url": "https://github.com/argon-chat/skathi",
   "icon": "https://raw.githubusercontent.com/argon-chat/skathi/master/logos/logo_single.svg",
-  "screenshot": "https://raw.githubusercontent.com/argon-chat/skathi/master/docs/public/media/elements/form-controls-poster.webp",
-  "description": "A desktop framework that renders Vue 3 and Svelte 5 components directly with GPUI on Windows, macOS, and Linux."
+  "screenshot": "https://raw.githubusercontent.com/argon-chat/skathi/master/docs/public/media/elements/form-controls-poster.webp"
 }

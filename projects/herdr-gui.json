@@ -1,7 +1,7 @@
 {
   "name": "Herdr GUI",
+  "description": "A GUI surface for [herdr.dev](https://herdr.dev) + more. Built with [Crepuscularity](https://crepuscularity.tsc.hk) + GPUI.",
   "category": "Apps",
   "tags": ["AI", "Developer Tools", "Terminals"],
-  "repo_url": "https://github.com/undivisible/herdr-gui",
-  "description": "A GUI surface for [herdr.dev](https://herdr.dev) + more. Built with [Crepuscularity](https://crepuscularity.tsc.hk) + GPUI."
+  "repo_url": "https://github.com/undivisible/herdr-gui"
 }

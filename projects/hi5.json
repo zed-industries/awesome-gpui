@@ -1,9 +1,9 @@
 {
   "name": "hi5",
+  "description": "A macOS menu-bar app for approving pull requests with zero friction, built with Rust and GPUI.",
   "category": "Apps",
   "tags": ["Version Control"],
   "repo_url": "https://github.com/jondot/hi5",
-  "description": "A macOS menu-bar app for approving pull requests with zero friction, built with Rust and GPUI.",
   "icon": "https://raw.githubusercontent.com/jondot/hi5/main/assets/hi5-1024.png",
   "screenshot": "https://raw.githubusercontent.com/jondot/hi5/main/docs/screenshots/inbox.png"
 }

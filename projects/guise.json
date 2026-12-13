@@ -1,7 +1,7 @@
 {
   "name": "guise",
+  "description": "A Mantine-inspired component library with theming, sizing tokens, and a large set of ready-made components.",
   "category": "Libraries",
   "repo_url": "https://github.com/wess/guise",
-  "icon": "https://wess.io/guise/assets/favicon.svg",
-  "description": "A Mantine-inspired component library with theming, sizing tokens, and a large set of ready-made components."
+  "icon": "https://wess.io/guise/assets/favicon.svg"
 }

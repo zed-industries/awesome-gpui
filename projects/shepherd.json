@@ -1,9 +1,9 @@
 {
   "name": "Shepherd",
+  "description": "A GPU-rendered herdr client for running many Claude Code and Codex agents side by side, with a libghostty-vt terminal and custom glyph rendering.",
   "category": "Apps",
   "tags": ["AI", "Developer Tools", "Terminals"],
   "repo_url": "https://github.com/getshepherd/shepherd",
   "icon": "https://raw.githubusercontent.com/getshepherd/shepherd/main/docs/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/getshepherd/shepherd/main/docs/screenshot.png",
-  "description": "A GPU-rendered herdr client for running many Claude Code and Codex agents side by side, with a libghostty-vt terminal and custom glyph rendering."
+  "screenshot": "https://raw.githubusercontent.com/getshepherd/shepherd/main/docs/screenshot.png"
 }

@@ -1,9 +1,9 @@
 {
   "name": "Ferrite",
+  "description": "A fast, local-first, telemetry-free download manager and accelerator for macOS and Linux supporting segmented HTTP/FTP, BitTorrent, and HLS/DASH streams, with a scriptable CLI and SQLite state.",
   "category": "Apps",
   "tags": ["Files"],
-  "description": "A fast, local-first, telemetry-free download manager and accelerator for macOS and Linux supporting segmented HTTP/FTP, BitTorrent, and HLS/DASH streams, with a scriptable CLI and SQLite state.",
+  "repo_url": "https://github.com/itsarian/ferrite",
   "icon": "https://raw.githubusercontent.com/itsarian/ferrite/main/resources/Ferrite-1024.png",
-  "screenshot": "https://raw.githubusercontent.com/itsarian/ferrite/main/resources/screenshot-progress.png",
-  "repo_url": "https://github.com/itsarian/ferrite"
+  "screenshot": "https://raw.githubusercontent.com/itsarian/ferrite/main/resources/screenshot-progress.png"
 }

@@ -1,7 +1,7 @@
 {
   "name": "gpui-d3rs",
+  "description": "a low level plotting library 100% in rust with the familiar [d3js](https://d3js.org/) components.",
   "category": "Libraries",
   "repo_url": "https://github.com/pierreaubert/gpui-toolkit/tree/main/crates/gpui-d3rs",
-  "screenshot": "https://raw.githubusercontent.com/pierreaubert/gpui-toolkit/main/crates/gpui-d3rs/docs/images/spin-contour3d-v2.png",
-  "description": "a low level plotting library 100% in rust with the familiar [d3js](https://d3js.org/) components."
+  "screenshot": "https://raw.githubusercontent.com/pierreaubert/gpui-toolkit/main/crates/gpui-d3rs/docs/images/spin-contour3d-v2.png"
 }

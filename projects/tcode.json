@@ -1,9 +1,9 @@
 {
   "name": "Tcode",
+  "description": "A graphical interface for command-line coding agents that lets you review diffs and approve commands as you chat.",
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/Tryanks/tcode",
   "icon": "https://raw.githubusercontent.com/Tryanks/tcode/main/assets/icons/app/tcode.png",
-  "screenshot": "https://raw.githubusercontent.com/Tryanks/tcode/main/docs/images/chat-light.png",
-  "description": "A graphical interface for command-line coding agents that lets you review diffs and approve commands as you chat."
+  "screenshot": "https://raw.githubusercontent.com/Tryanks/tcode/main/docs/images/chat-light.png"
 }

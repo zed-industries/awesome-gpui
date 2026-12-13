@@ -1,9 +1,9 @@
 {
   "name": "Handpic",
+  "description": "A fast, cross-platform culling app for RAW photos: pages through embedded previews, flags the sharpest frame of each burst, and writes stars, picks and color labels to sidecars without touching the RAW.",
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/minodisk/handpic",
   "icon": "https://raw.githubusercontent.com/minodisk/handpic/main/crates/app/icons/128x128@2x.png",
-  "screenshot": "https://raw.githubusercontent.com/minodisk/handpic/main/docs/plans/_archived/20261127-strip-marks-outline/after.png",
-  "description": "A fast, cross-platform culling app for RAW photos: pages through embedded previews, flags the sharpest frame of each burst, and writes stars, picks and color labels to sidecars without touching the RAW."
+  "screenshot": "https://raw.githubusercontent.com/minodisk/handpic/main/docs/plans/_archived/20261127-strip-marks-outline/after.png"
 }
