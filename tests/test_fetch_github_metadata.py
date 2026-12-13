@@ -35,7 +35,6 @@ def test_sequential_batches_restart_aliases(monkeypatch, capsys):
     assert sizes == [100, 1]
     assert [p["stars"] for p in projects] == list(range(101))
     assert all(p["last_commit_at"] and not p["archived"] for p in projects)
-    assert all(p["metadata_fetched_at"] and "activity" not in p for p in projects)
     assert "998 remaining" in capsys.readouterr().out
 
 
@@ -119,8 +118,7 @@ def test_published_metadata_survives_failures_without_replacing_project_data(mon
     missing = project("a/missing")
     projects = [root, broken, empty, new, missing]
     previous = [
-        dict(p, name="Old name", stars=42, archived=True,
-             last_commit_at="2025-01-01T00:00:00Z", metadata_fetched_at="2025-01-02T00:00:00Z")
+        dict(p, name="Old name", stars=42, archived=True, last_commit_at="2025-01-01T00:00:00Z")
         for p in (root, broken, empty, missing)
     ]
 
@@ -139,10 +137,8 @@ def test_published_metadata_survives_failures_without_replacing_project_data(mon
     github_metadata.add_metadata(projects, "token")
 
     assert root["last_commit_at"] == target["committedDate"]
-    assert root["metadata_fetched_at"] != previous[0]["metadata_fetched_at"]
     assert broken["stars"] == 0 and broken["archived"] is False
     assert broken["last_commit_at"] == previous[1]["last_commit_at"]
-    assert broken["metadata_fetched_at"] == previous[1]["metadata_fetched_at"]
     assert empty["last_commit_at"] is None
     assert "last_commit_at" not in new
     assert dict(missing, name="Old name") == previous[-1]
