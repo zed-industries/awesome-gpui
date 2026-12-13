@@ -3,5 +3,7 @@
   "category": "Apps",
   "tags": ["Remote Access", "Terminals", "Files"],
   "repo_url": "https://github.com/your-moon/tern",
+  "icon": "https://raw.githubusercontent.com/your-moon/tern/main/packaging/linux/tern.png",
+  "screenshot": "https://raw.githubusercontent.com/your-moon/tern/main/docs/screenshots/connections.jpg",
   "description": "Native SSH client for macOS with an encrypted vault, password-manager logins and sync to your own Git repo."
 }
