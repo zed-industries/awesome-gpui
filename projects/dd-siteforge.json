@@ -4,5 +4,7 @@
   "tags": ["Writing", "Developer Tools"],
   "repo_url": "https://github.com/ldnddev/dd_siteforge",
   "website_url": "https://ldnddev.github.io/dd_siteforge/",
+  "icon": "https://raw.githubusercontent.com/ldnddev/dd_siteforge/master/assets/icons/png/512/dd_siteforge.png",
+  "screenshot": "https://raw.githubusercontent.com/ldnddev/dd_siteforge/master/docs/images/04-edit-form.png",
   "description": "A terminal-UI CMS for authoring framework-native static pages. Single Rust binary; edit pages in a TUI, export typed HTML."
 }
