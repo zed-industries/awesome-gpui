@@ -1,0 +1,9 @@
+{
+  "name": "Nitpick",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/popovpsk/nitpick",
+  "icon": "https://raw.githubusercontent.com/popovpsk/nitpick/main/crates/ui_resources/assets/app-icon/256x256.png",
+  "screenshot": "https://raw.githubusercontent.com/popovpsk/nitpick/main/.docs/screenshots/review.webp",
+  "description": "Code review client for large merge requests — with persistent progress across pushes, noise filtering, inline comments, and optional AI grouping."
+}
