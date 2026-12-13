@@ -13,7 +13,7 @@ def project(repo):
 def metadata(stars=1234, archived=False):
     return {
         "stargazerCount": stars,
-        "pushedAt": datetime.now(timezone.utc).isoformat(),
+        "defaultBranchRef": {"target": {"committedDate": datetime.now(timezone.utc).isoformat()}},
         "isArchived": archived,
     }
 
@@ -34,7 +34,7 @@ def test_sequential_batches_restart_aliases(monkeypatch, capsys):
     github_metadata.add_metadata(projects, "test-token")
     assert sizes == [100, 1]
     assert [p["stars"] for p in projects] == list(range(101))
-    assert all(p["last_activity_at"] and not p["archived"] for p in projects)
+    assert all(p["last_commit_at"] and not p["archived"] for p in projects)
     assert all(p["metadata_fetched_at"] and "activity" not in p for p in projects)
     assert "998 remaining" in capsys.readouterr().out
 
@@ -50,7 +50,7 @@ def test_shared_targets_use_variables_and_one_request(monkeypatch):
         assert request.full_url == "https://api.github.com/graphql"
         assert request.get_header("Authorization") == "Bearer test-token"
         requests.append(json.loads(request.data))
-        target = {"p0": {"nodes": []}}
+        target = {"committedDate": "2026-01-01T00:00:00Z", "p0": {"nodes": []}}
         repo = dict(metadata(), defaultBranchRef={"target": target})
         return BytesIO(json.dumps({"data": {"r0": repo}}).encode())
 
@@ -60,10 +60,11 @@ def test_shared_targets_use_variables_and_one_request(monkeypatch):
     assert body["variables"] == {"owner0": "owner", "name0": "repo", "path0_0": 'a"b'}
     assert 'a"b' not in body["query"]
     assert body["query"].count("history(") == 1
-    assert root["last_activity_at"]
-    assert path["last_activity_at"] is duplicate["last_activity_at"] is None
+    assert "pushedAt" not in body["query"]
+    assert root["last_commit_at"] == "2026-01-01T00:00:00Z"
+    assert path["last_commit_at"] is duplicate["last_commit_at"] is None
     assert path["stars"] == duplicate["stars"] == 1234
-    assert "stars" not in website and "last_activity_at" not in website
+    assert "stars" not in website and "last_commit_at" not in website
 
 
 def test_partial_errors_keep_sibling_repositories_and_directories(monkeypatch, capsys):
@@ -85,9 +86,9 @@ def test_partial_errors_keep_sibling_repositories_and_directories(monkeypatch, c
     }
     monkeypatch.setattr(github_metadata, "fetch_batch", lambda *_: response)
     github_metadata.add_metadata([missing, broken, old, archived], "token")
-    assert "stars" not in missing and "last_activity_at" not in missing
-    assert broken["stars"] == 1234 and "last_activity_at" not in broken
-    assert old["last_activity_at"] == "2000-01-01T00:00:00Z"
+    assert "stars" not in missing and "last_commit_at" not in missing
+    assert broken["stars"] == 1234 and "last_commit_at" not in broken
+    assert old["last_commit_at"] == "2000-01-01T00:00:00Z"
     assert archived["archived"] is True
     warnings = capsys.readouterr().err.splitlines()
     assert len(warnings) == 2
@@ -119,7 +120,7 @@ def test_published_metadata_survives_failures_without_replacing_project_data(mon
     projects = [root, broken, empty, new, missing]
     previous = [
         dict(p, name="Old name", stars=42, archived=True,
-             last_activity_at="2025-01-01T00:00:00Z", metadata_fetched_at="2025-01-02T00:00:00Z")
+             last_commit_at="2025-01-01T00:00:00Z", metadata_fetched_at="2025-01-02T00:00:00Z")
         for p in (root, broken, empty, missing)
     ]
 
@@ -131,19 +132,19 @@ def test_published_metadata_survives_failures_without_replacing_project_data(mon
     github_metadata.restore_metadata(projects)
     assert new == project("a/repo/tree/main/new")
     assert all("name" not in p for p in projects)
-    target = {"p0": None, "p1": {"nodes": []}, "p2": None}
+    target = {"committedDate": "2026-01-01T00:00:00Z", "p0": None, "p1": {"nodes": []}, "p2": None}
     repo = dict(metadata(stars=0), defaultBranchRef={"target": target})
     response = {"data": {"r0": repo, "r1": None}}
     monkeypatch.setattr(github_metadata, "fetch_batch", lambda *_: response)
     github_metadata.add_metadata(projects, "token")
 
-    assert root["last_activity_at"] == repo["pushedAt"]
+    assert root["last_commit_at"] == target["committedDate"]
     assert root["metadata_fetched_at"] != previous[0]["metadata_fetched_at"]
     assert broken["stars"] == 0 and broken["archived"] is False
-    assert broken["last_activity_at"] == previous[1]["last_activity_at"]
+    assert broken["last_commit_at"] == previous[1]["last_commit_at"]
     assert broken["metadata_fetched_at"] == previous[1]["metadata_fetched_at"]
-    assert empty["last_activity_at"] is None
-    assert "last_activity_at" not in new
+    assert empty["last_commit_at"] is None
+    assert "last_commit_at" not in new
     assert dict(missing, name="Old name") == previous[-1]
 
 

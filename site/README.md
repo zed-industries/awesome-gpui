@@ -19,8 +19,12 @@ metadata for that exact repository URL (including any directory) remains in `dis
 If Pages is unavailable, the build proceeds without fallback data. `metadata_fetched_at`
 records the last complete lookup, not the project's last activity.
 
-The browser uses `last_activity_at` to show active (0–30 days), quiet (31–90 days),
-or dormant (over 90 days). Projects without a count sort after projects with
+The browser shows the age of the latest commit on the default branch (`last_commit_at`).
+For directory links, only commits affecting that directory count. The dot is green
+through 30 days, amber through six months, gray after that, and hollow for archived
+repositories. Hover over or focus the dot to see the relative commit age.
+
+Projects without a star count sort after projects with
 a count (including zero); ties sort alphabetically.
 
 Use **Category** to browse apps, libraries, tooling, or resources.

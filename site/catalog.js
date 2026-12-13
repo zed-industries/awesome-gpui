@@ -16,20 +16,28 @@ const results = document.querySelector("#results");
 const starNote = document.querySelector("#star-note");
 const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 const numberFormat = new Intl.NumberFormat("en");
-const activityLabels = {
-  active: "Updated in the last 30 days.",
-  quiet: "Last updated 31–90 days ago.",
-  dormant: "Last updated more than 90 days ago.",
-  archived: "This repository is archived.",
-};
+const relativeTime = new Intl.RelativeTimeFormat("en");
 
-function activityStatus(archived, timestamp) {
-  if (archived) return "archived";
-  if (!Number.isFinite(timestamp)) return null;
-  const days = Math.floor((Date.now() - timestamp) / 86_400_000);
-  if (days <= 30) return "active";
-  if (days <= 90) return "quiet";
-  return "dormant";
+function activityStatus(project, today = new Date()) {
+  if (project.archived) return { status: "archived", label: "Repository archived" };
+  const date = new Date(Date.parse(project.last_commit_at));
+  if (!Number.isFinite(date.getTime())) return null;
+
+  const day = d => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86_400_000;
+  const days = day(today) - day(date);
+  const months = (today.getFullYear() - date.getFullYear()) * 12 + today.getMonth() - date.getMonth();
+  const withinSixMonths = months < 6 || (months === 6 && date.getDate() >= today.getDate());
+  const status = days <= 30 ? "active" : withinSixMonths ? "quiet" : "dormant";
+  return { status, label: `Last commit ${commitAge(days)}` };
+}
+
+function commitAge(days) {
+  if (days <= 0) return "today";
+  if (days === 1) return "yesterday";
+  if (days < 7) return relativeTime.format(-days, "day");
+  if (days < 30) return relativeTime.format(-Math.floor(days / 7), "week");
+  if (days < 365) return relativeTime.format(-Math.floor(days / 30), "month");
+  return relativeTime.format(-Math.floor(days / 365), "year");
 }
 
 function element(type, className, text) {
@@ -92,14 +100,13 @@ function card(project) {
   const categoryLabel = element("div", "category");
   categoryLabel.textContent = [project.category, ...project.tags ?? []].join(" · ");
   const footer = element("div", "metadata");
-  const activity = activityStatus(project.archived, Date.parse(project.last_activity_at));
+  const activity = activityStatus(project);
   if (activity) {
-    const label = activityLabels[activity];
-    const dot = element("span", `activity-dot ${activity}`);
-    dot.dataset.tooltip = label;
+    const dot = element("span", `activity-dot ${activity.status}`);
+    dot.dataset.tooltip = activity.label;
     dot.setAttribute("role", "img");
     dot.tabIndex = 0;
-    dot.setAttribute("aria-label", label);
+    dot.setAttribute("aria-label", activity.label);
     footer.append(dot);
   }
   title.append(heading, categoryLabel);

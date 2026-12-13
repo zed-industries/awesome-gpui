@@ -25,15 +25,14 @@ def metadata_query(batch: Batch) -> dict[str, Any]:
             histories.append(
                 f"p{j}: history(first: 1, path: $path{i}_{j}) {{ nodes {{ committedDate }} }}"
             )
-        branch = ""
-        if histories:
-            branch = "defaultBranchRef { target { ... on Commit { " + " ".join(histories) + " } } }"
         fields.append(f"""
             r{i}: repository(owner: $owner{i}, name: $name{i}) {{
                 stargazerCount
-                pushedAt
                 isArchived
-                {branch}
+                defaultBranchRef {{ target {{ ... on Commit {{
+                    committedDate
+                    {" ".join(histories)}
+                }} }} }}
             }}""")
     arguments = ", ".join(f"${key}: String!" for key in variables)
     query = f"query({arguments}) {{ rateLimit {{ cost remaining }} {''.join(fields)} }}"
@@ -92,7 +91,7 @@ def restore_metadata(projects: list[dict[str, Any]]) -> None:
             project["archived"] = entry["archived"]
         elif entry.get("activity") == "archived":  # Pre-timestamp catalog
             project["archived"] = True
-        for field in ("last_activity_at", "metadata_fetched_at"):
+        for field in ("last_commit_at", "metadata_fetched_at"):
             if isinstance(entry.get(field), str):
                 project[field] = entry[field]
 
@@ -100,10 +99,10 @@ def restore_metadata(projects: list[dict[str, Any]]) -> None:
 def apply_repository(metadata, paths, projects_by_path):
     # A directory with no commits must not inherit activity from the whole repo.
     dates = {}
-    if metadata.get("pushedAt") is not None:
-        dates[None] = metadata["pushedAt"]
     branch = metadata.get("defaultBranchRef") or {}
     target = branch.get("target") or {}
+    if "committedDate" in target:
+        dates[None] = target["committedDate"]
     for j, path in enumerate(paths):
         history = target.get(f"p{j}")
         if history and history.get("nodes") is not None:
@@ -117,7 +116,7 @@ def apply_repository(metadata, paths, projects_by_path):
             project["archived"] = metadata["isArchived"]
             # A failed path lookup retains its previous date and fetch time.
             if path in dates:
-                project["last_activity_at"] = dates[path]
+                project["last_commit_at"] = dates[path]
                 project["metadata_fetched_at"] = fetched_at
 
 
