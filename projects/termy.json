@@ -4,5 +4,6 @@
   "tags": ["Terminals"],
   "repo_url": "https://github.com/lassejlv/termy",
   "icon": "https://raw.githubusercontent.com/lassejlv/termy/main/assets/termy_icon.png",
+  "screenshot": "https://github.com/user-attachments/assets/c6ff6902-2057-4bf4-ac4d-26c9dcb04486",
   "description": "A Lightweight & GPU-rendered terminal emulator, written in Rust."
 }

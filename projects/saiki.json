@@ -4,5 +4,6 @@
   "tags": ["Utilities"],
   "description": "A click-through keystroke overlay for demos and screen recordings on Wayland and Windows.",
   "repo_url": "https://github.com/pruven/saiki",
+  "icon": "https://raw.githubusercontent.com/pruven/saiki/main/pkgbuild/saiki.svg",
   "screenshot": "https://raw.githubusercontent.com/pruven/saiki/main/preview.png"
 }

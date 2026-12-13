@@ -1,6 +1,7 @@
 {
   "name": "ratex-gpui",
   "category": "Libraries",
-  "repo_url": "https://github.com/packetThrower/zorite/tree/main/crates/ratex-gpui",
+  "repo_url": "https://github.com/packetThrower/ratex-gpui",
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/main/docs/public/screenshots/zorite-math-dark.png",
   "description": "A LaTeX math renderer and a structural, MathQuill-style formula editor for GPUI, built on the RaTeX engine."
 }
