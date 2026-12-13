@@ -1,7 +1,7 @@
 {
   "name": "con",
   "category": "Apps",
-  "tags": ["Terminals", "AI"],
+  "tags": ["AI", "Terminals"],
   "repo_url": "https://github.com/nowledge-co/con-terminal",
   "website_url": "https://con.nowledge.co",
   "icon": "https://raw.githubusercontent.com/nowledge-co/con-terminal/main/crates/con-remote/web/icon-192.png",

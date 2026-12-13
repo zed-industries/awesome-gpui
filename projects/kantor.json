@@ -1,7 +1,7 @@
 {
   "name": "Kantor",
   "category": "Apps",
-  "tags": ["Productivity", "Writing", "Data"],
+  "tags": ["Data", "Productivity", "Writing"],
   "repo_url": "https://github.com/dzulfikar08/kantor",
   "icon": "https://raw.githubusercontent.com/dzulfikar08/kantor/main/assets/icons/kantor.svg",
   "screenshot": "https://raw.githubusercontent.com/dzulfikar08/kantor/main/docs/images/sheets-formula-dark.webp",

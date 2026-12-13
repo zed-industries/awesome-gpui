@@ -27,6 +27,7 @@
         },
         "tags": {
           "type": "array",
+          "description": "List tags in alphabetical order using the exact casing shown.",
           "minItems": 1,
           "maxItems": 3,
           "uniqueItems": true,

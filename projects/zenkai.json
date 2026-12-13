@@ -1,7 +1,7 @@
 {
   "name": "Zenkai",
   "category": "Apps",
-  "tags": ["Productivity", "Data"],
+  "tags": ["Data", "Productivity"],
   "repo_url": "https://github.com/EmilioGiordano/Zenkai",
   "website_url": "https://getzenkai.com/",
   "icon": "https://raw.githubusercontent.com/EmilioGiordano/Zenkai/main/docs/design/icon/zenkai.svg",

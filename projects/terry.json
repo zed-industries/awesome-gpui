@@ -1,7 +1,7 @@
 {
   "name": "Terry",
   "category": "Apps",
-  "tags": ["Terminals", "AI", "Developer Tools"],
+  "tags": ["AI", "Developer Tools", "Terminals"],
   "repo_url": "https://github.com/bindoffice/terry",
   "website_url": "https://bindoffice.github.io/terry/",
   "icon": "https://raw.githubusercontent.com/bindoffice/terry/main/resources/app-icon.png",

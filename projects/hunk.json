@@ -1,7 +1,7 @@
 {
   "name": "hunk",
   "category": "Apps",
-  "tags": ["Version Control", "AI", "Developer Tools"],
+  "tags": ["AI", "Developer Tools", "Version Control"],
   "repo_url": "https://github.com/smolcars/hunk",
   "icon": "https://raw.githubusercontent.com/smolcars/hunk/master/assets/icons/hunk_new.png",
   "screenshot": "https://github.com/user-attachments/assets/2ae2fd5f-13b1-4270-b11f-d6d6c0dffe35",

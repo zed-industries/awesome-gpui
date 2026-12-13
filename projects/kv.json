@@ -1,7 +1,7 @@
 {
   "name": "kv",
   "category": "Apps",
-  "tags": ["Developer Tools", "AI"],
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/DFanso/key-vault-for-llm",
   "icon": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/logo.svg",
   "screenshot": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/tray-approvals.png",
