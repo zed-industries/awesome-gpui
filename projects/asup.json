@@ -1,0 +1,9 @@
+{
+  "name": "aSup",
+  "description": "A native desktop for AI coding agents: run Claude Code, Codex and ACP agents side by side across your projects, SSH servers and phone.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/gagni/asup-releases",
+  "icon": "https://raw.githubusercontent.com/gagni/asup-releases/main/assets/asup.svg",
+  "screenshot": "https://raw.githubusercontent.com/gagni/asup-releases/main/assets/screenshots/agents.webp"
+}
