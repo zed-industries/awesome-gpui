@@ -1,0 +1,9 @@
+{
+  "name": "Rusth",
+  "category": "Apps",
+  "tags": ["Remote Access", "Terminals"],
+  "repo_url": "https://github.com/jyungit/Rusth",
+  "icon": "https://raw.githubusercontent.com/jyungit/Rusth/main/assets/rusth.svg",
+  "screenshot": "https://raw.githubusercontent.com/jyungit/Rusth/main/docs/images/bash.png",
+  "description": "A high-performance SSH client for Windows with GPU-accelerated terminal rendering, tabbed sessions, and a built-in SFTP file browser."
+}
