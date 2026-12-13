@@ -4,5 +4,6 @@
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/behzade/farcaster",
   "icon": "https://raw.githubusercontent.com/behzade/farcaster/main/assets/icons/app/icon_128x128.png",
+  "screenshot": "https://github.com/user-attachments/assets/a8adf3c9-5512-4485-9455-dfff8c2eb4f9",
   "description": "A native desktop app for working with multiple AI coding agents, with keyboard controls, an embedded terminal, and Neovim."
 }
