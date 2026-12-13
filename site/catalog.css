@@ -113,6 +113,7 @@ h2 { font-size: 1.05rem; font-weight: 500; letter-spacing: -.02em; margin: 0; ov
 h2 a { color: inherit; text-decoration: none; }
 h2 a:hover, .project-link:hover { color: var(--accent); }
 .category { color: var(--muted); font-size: .8rem; }
+.category .tags { margin-inline-start: .4em; border-inline-start: 1px solid var(--line); padding-inline-start: .75em; }
 .description { margin: 0; font-size: .9rem; line-height: 1.55; overflow-wrap: anywhere; color: color-mix(in srgb, var(--text) 65%, var(--muted)); }
 .thumbnail { position: relative; margin-left: auto; cursor: zoom-in; border: 1px solid var(--line); border-radius: .45rem; overflow: hidden; }
 .thumbnail:is(:hover, :focus-visible) { border-color: var(--accent); box-shadow: 0 0 0 2px var(--chip); }
