@@ -1,0 +1,11 @@
+{
+  "name": "BeeK",
+  "category": "Apps",
+  "description": "An open-source desktop translator for macOS and Windows 11 (preview) built with Rust and GPUI. Select text in another app and click the bee to translate it in place.",
+  "tags": [
+    "Productivity",
+    "Utilities"
+  ],
+  "repo_url": "https://github.com/kaisersong/beek",
+  "icon": "https://raw.githubusercontent.com/kaisersong/beek/64fa0d177d8e55e053ef669b9386f1e93e58786d/resources/icons/BeeK-app-256.png"
+}
