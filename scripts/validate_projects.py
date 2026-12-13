@@ -35,6 +35,11 @@ def load_catalog(directory=ROOT / "projects"):
         if error is not None:
             raise ValueError(f"{path}: {error.json_path}: {error.message}")
 
+        tags = entry.get("tags", [])
+        expected = sorted(tags, key=str.casefold)
+        if tags != expected:
+            raise ValueError(f"{path}: $.tags: expected alphabetical order: {json.dumps(expected)}")
+
         for field in ("repo_url", "website_url"):
             if field not in entry:
                 continue

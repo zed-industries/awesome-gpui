@@ -1,7 +1,7 @@
 {
   "name": "Noscat for desktop",
   "category": "Apps",
-  "tags": ["Remote Access", "Communication", "Files"],
+  "tags": ["Communication", "Files", "Remote Access"],
   "repo_url": "https://github.com/Letdown2491/noscat-desktop",
   "website_url": "https://nos.cat/",
   "icon": "https://raw.githubusercontent.com/Letdown2491/noscat-desktop/main/assets/noscat.svg",

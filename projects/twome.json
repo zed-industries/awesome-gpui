@@ -1,7 +1,7 @@
 {
   "name": "Twome",
   "category": "Apps",
-  "tags": ["Writing", "Text Editors"],
+  "tags": ["Text Editors", "Writing"],
   "repo_url": "https://github.com/twdoor/twome",
   "website_url": "https://twdoor.github.io/twome/",
   "icon": "https://raw.githubusercontent.com/twdoor/twome/main/twome_colored.svg",

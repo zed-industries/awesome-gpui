@@ -1,7 +1,7 @@
 {
   "name": "mobie-studio",
   "category": "Apps",
-  "tags": ["Developer Tools", "AI"],
+  "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/bayazidsustami/mobie-studio",
   "description": "AI-powered desktop application for automated mobile testing, built with Rust and GPUI."
 }

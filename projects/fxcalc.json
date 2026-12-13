@@ -1,7 +1,7 @@
 {
   "name": "FXCalc",
   "category": "Apps",
-  "tags": ["Utilities", "Productivity"],
+  "tags": ["Productivity", "Utilities"],
   "repo_url": "https://github.com/El3ubid/fxcalc",
   "website_url": "https://el3ubid.github.io/fxcalc/",
   "icon": "https://raw.githubusercontent.com/El3ubid/fxcalc/main/crates/app/assets/fxcalc.png",

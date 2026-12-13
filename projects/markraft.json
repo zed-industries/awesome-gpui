@@ -1,7 +1,7 @@
 {
   "name": "Markraft",
   "category": "Apps",
-  "tags": ["Writing", "Text Editors"],
+  "tags": ["Text Editors", "Writing"],
   "repo_url": "https://github.com/ahonn/markraft",
   "icon": "https://raw.githubusercontent.com/ahonn/markraft/master/assets/icon/Markraft.png",
   "screenshot": "https://raw.githubusercontent.com/ahonn/markraft/master/screenshots/public/captures/hero.png",

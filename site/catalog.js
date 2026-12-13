@@ -100,8 +100,7 @@ function card(project) {
   const categoryLabel = element("div", "category");
   categoryLabel.append(element("b", "", project.category));
   if (project.tags?.length) {
-    const sortedTags = [...project.tags].sort(collator.compare);
-    categoryLabel.append(" / ", sortedTags.join(" · "));
+    categoryLabel.append(" / ", project.tags.join(" · "));
   }
   const footer = element("div", "metadata");
   const activity = activityStatus(project);

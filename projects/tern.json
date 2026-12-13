@@ -1,7 +1,7 @@
 {
   "name": "tern",
   "category": "Apps",
-  "tags": ["Remote Access", "Terminals", "Files"],
+  "tags": ["Files", "Remote Access", "Terminals"],
   "repo_url": "https://github.com/your-moon/tern",
   "icon": "https://raw.githubusercontent.com/your-moon/tern/main/packaging/linux/tern.png",
   "screenshot": "https://raw.githubusercontent.com/your-moon/tern/main/docs/screenshots/connections.jpg",

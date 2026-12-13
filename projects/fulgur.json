@@ -1,7 +1,7 @@
 {
   "name": "Fulgur",
   "category": "Apps",
-  "tags": ["Text Editors", "Developer Tools", "Writing"],
+  "tags": ["Developer Tools", "Text Editors", "Writing"],
   "repo_url": "https://github.com/fulgur-app/Fulgur",
   "icon": "https://raw.githubusercontent.com/fulgur-app/Fulgur/main/assets/icon_square.webp",
   "screenshot": "https://raw.githubusercontent.com/fulgur-app/Fulgur/main/assets/readme/fulgur_1.webp",

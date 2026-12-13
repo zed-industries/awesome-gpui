@@ -1,7 +1,7 @@
 {
   "name": "Shepherd",
   "category": "Apps",
-  "tags": ["AI", "Terminals", "Developer Tools"],
+  "tags": ["AI", "Developer Tools", "Terminals"],
   "repo_url": "https://github.com/getshepherd/shepherd",
   "icon": "https://raw.githubusercontent.com/getshepherd/shepherd/main/docs/icon.png",
   "screenshot": "https://raw.githubusercontent.com/getshepherd/shepherd/main/docs/screenshot.png",
