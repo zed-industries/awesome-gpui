@@ -98,7 +98,11 @@ function card(project) {
   heading.append(link);
   const title = element("div");
   const categoryLabel = element("div", "category");
-  categoryLabel.textContent = [project.category, ...project.tags ?? []].join(" · ");
+  categoryLabel.append(element("b", "", project.category));
+  if (project.tags?.length) {
+    const sortedTags = [...project.tags].sort(collator.compare);
+    categoryLabel.append(" / ", sortedTags.join(" · "));
+  }
   const footer = element("div", "metadata");
   const activity = activityStatus(project);
   if (activity) {
