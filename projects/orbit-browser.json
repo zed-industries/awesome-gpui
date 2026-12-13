@@ -1,9 +1,9 @@
 {
   "name": "Orbit Browser",
+  "description": "Orbit Browser: the fast, quiet browser for the Mac. Rust and gpui over Chromium.",
   "category": "Apps",
   "tags": ["Browsers"],
   "repo_url": "https://github.com/emilnator/orbit",
   "website_url": "https://browsewithorbit.com/",
-  "icon": "https://raw.githubusercontent.com/emilnator/orbit/main/website/public/apple-touch-icon.png",
-  "description": "Orbit Browser: the fast, quiet browser for the Mac. Rust and gpui over Chromium."
+  "icon": "https://raw.githubusercontent.com/emilnator/orbit/main/website/public/apple-touch-icon.png"
 }

@@ -1,9 +1,9 @@
 {
   "name": "Easy-RVC",
+  "description": "A real-time voice changer for Windows that uses RVC models and includes a soundboard.",
   "category": "Apps",
   "tags": ["AI", "Audio"],
   "repo_url": "https://github.com/lumia1998/easy-rvc",
   "icon": "https://raw.githubusercontent.com/lumia1998/easy-rvc/main/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/lumia1998/easy-rvc/main/docs/screenshots/home-light.png",
-  "description": "A real-time voice changer for Windows that uses RVC models and includes a soundboard."
+  "screenshot": "https://raw.githubusercontent.com/lumia1998/easy-rvc/main/docs/screenshots/home-light.png"
 }

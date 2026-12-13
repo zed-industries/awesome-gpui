@@ -1,6 +1,6 @@
 {
   "name": "gpui-hooks",
+  "description": "React-style hooks for GPUI framework.",
   "category": "Libraries",
-  "repo_url": "https://github.com/leset0ng/gpui-hooks",
-  "description": "React-style hooks for GPUI framework."
+  "repo_url": "https://github.com/leset0ng/gpui-hooks"
 }

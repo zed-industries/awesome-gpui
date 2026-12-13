@@ -1,10 +1,10 @@
 {
   "name": "Guesthouse",
+  "description": "GPU virtual machines on Linux, macOS and Windows.",
   "category": "Apps",
   "tags": ["Infrastructure"],
   "repo_url": "https://github.com/ruxnlabs/guesthouse",
   "website_url": "https://guesthouse.ruxn.com/",
   "icon": "https://raw.githubusercontent.com/ruxnlabs/guesthouse/main/mac/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
-  "screenshot": "https://raw.githubusercontent.com/ruxnlabs/guesthouse/main/docs/images/app-library.jpg",
-  "description": "GPU virtual machines on Linux, macOS and Windows."
+  "screenshot": "https://raw.githubusercontent.com/ruxnlabs/guesthouse/main/docs/images/app-library.jpg"
 }

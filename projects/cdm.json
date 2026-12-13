@@ -1,7 +1,7 @@
 {
   "name": "Cdm",
+  "description": "A download manager for Windows with support for segmented HTTP downloads, web videos, and torrents.",
   "category": "Apps",
   "tags": ["Files"],
-  "repo_url": "https://github.com/C1131-G/Cdm",
-  "description": "A download manager for Windows with support for segmented HTTP downloads, web videos, and torrents."
+  "repo_url": "https://github.com/C1131-G/Cdm"
 }

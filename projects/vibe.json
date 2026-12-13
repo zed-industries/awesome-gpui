@@ -1,5 +1,6 @@
 {
   "name": "Vibe",
+  "description": "A native development environment that brings an editor, terminals, Git, browser, and coding agents together in one window.",
   "category": "Apps",
   "tags": [
     "AI",
@@ -7,6 +8,5 @@
   ],
   "repo_url": "https://github.com/govijr/Vibe",
   "icon": "https://raw.githubusercontent.com/govijr/Vibe/master/packaging/icon-1024.png",
-  "screenshot": "https://github.com/user-attachments/assets/1c2bf4a0-dcb0-46ee-97f4-36c36cfc50d0",
-  "description": "A native development environment that brings an editor, terminals, Git, browser, and coding agents together in one window."
+  "screenshot": "https://github.com/user-attachments/assets/1c2bf4a0-dcb0-46ee-97f4-36c36cfc50d0"
 }

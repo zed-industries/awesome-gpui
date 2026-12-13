@@ -1,8 +1,8 @@
 {
   "name": "sukusho",
+  "description": "A powerful screenshot manager for Windows.",
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/ssut/sukusho",
-  "description": "A powerful screenshot manager for Windows.",
   "screenshot": "https://raw.githubusercontent.com/ssut/sukusho/main/docs/screenshot.webp"
 }

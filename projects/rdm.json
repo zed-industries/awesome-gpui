@@ -1,10 +1,10 @@
 {
   "name": "rDM",
+  "description": "A full-featured download manager built with Rust & GPUI",
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/moiCR/rDM",
   "website_url": "https://rdm.moicr.dev/",
   "icon": "https://raw.githubusercontent.com/moiCR/rDM/dev/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/moiCR/rDM/dev/website/src/assets/screenshots/dashboard.png",
-  "description": "A full-featured download manager built with Rust & GPUI"
+  "screenshot": "https://raw.githubusercontent.com/moiCR/rDM/dev/website/src/assets/screenshots/dashboard.png"
 }

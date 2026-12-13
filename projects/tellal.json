@@ -1,9 +1,9 @@
 {
   "name": "Tellal",
+  "description": "A floating macOS panel that reads your T3 Code agent threads aloud with a local voice, built with Rust and GPUI.",
   "category": "Apps",
   "tags": ["AI", "Audio"],
   "repo_url": "https://github.com/cengizhankose/tellal",
   "icon": "https://raw.githubusercontent.com/cengizhankose/tellal/main/docs/media/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/cengizhankose/tellal/main/docs/media/en/panel-dark.png",
-  "description": "A floating macOS panel that reads your T3 Code agent threads aloud with a local voice, built with Rust and GPUI."
+  "screenshot": "https://raw.githubusercontent.com/cengizhankose/tellal/main/docs/media/en/panel-dark.png"
 }

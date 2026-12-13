@@ -2,6 +2,8 @@
 
 Each project has its own JSON file in [`projects/`](projects/). If you're updating a listing, edit that file. If you're adding a project, copy [Zed's listing](projects/zed.json) and rename it after your project. Use lowercase letters, numbers, and hyphens, like `my-app.json`.
 
+Keep fields in this order, skipping any you don't need: `name`, `description`, `category`, `tags`, `repo_url`, `website_url`, `icon`, `screenshot`.
+
 Fill in your project's `name` and write a short `description` of what it does. For `category`, pick `Apps`, `Libraries`, `Tooling`, or `Resources`.
 
 For `Apps`, include one to three distinct `tags` from the [schema](projects.schema.json). Match the casing in the schema and list tags alphabetically, for example `"tags": ["Developer Tools", "Text Editors"]`. Omit `tags` for all other categories.

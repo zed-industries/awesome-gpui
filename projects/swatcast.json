@@ -1,8 +1,8 @@
 {
   "name": "SwatCast",
+  "description": "A fast podcast app for Mac with bookmarks, playlists and on-device AI",
   "category": "Apps",
   "tags": ["Audio"],
   "website_url": "https://swatcast.com/",
-  "icon": "https://swatcast.com/logo.png",
-  "description": "A fast podcast app for Mac with bookmarks, playlists and on-device AI"
+  "icon": "https://swatcast.com/logo.png"
 }
