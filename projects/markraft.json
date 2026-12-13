@@ -4,5 +4,6 @@
   "tags": ["Writing", "Text Editors"],
   "repo_url": "https://github.com/ahonn/markraft",
   "icon": "https://raw.githubusercontent.com/ahonn/markraft/master/assets/icon/Markraft.png",
+  "screenshot": "https://raw.githubusercontent.com/ahonn/markraft/master/screenshots/public/captures/hero.png",
   "description": "A floating Markdown notepad for macOS. It formats as you type and keeps each note as a plain .md file that Obsidian can open."
 }
