@@ -1,10 +1,10 @@
 {
   "name": "course2md",
+  "description": "Turn YouTube, Bilibili, or local course/meeting recordings into slide-illustrated Markdown and HTML lecture notes.",
   "category": "Apps",
   "tags": ["AI", "Writing"],
   "repo_url": "https://github.com/mizorewww/course2md",
   "website_url": "https://vibewatching.xyz/",
   "icon": "https://raw.githubusercontent.com/mizorewww/course2md/main/desktop/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/mizorewww/course2md/main/docs/images/en/reader-dark.png",
-  "description": "Turn YouTube, Bilibili, or local course/meeting recordings into slide-illustrated Markdown and HTML lecture notes."
+  "screenshot": "https://raw.githubusercontent.com/mizorewww/course2md/main/docs/images/en/reader-dark.png"
 }

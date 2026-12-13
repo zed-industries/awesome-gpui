@@ -1,9 +1,9 @@
 {
   "name": "Hayai",
+  "description": "A minimal, blazing-fast launcher for Windows",
   "category": "Apps",
   "tags": ["Files", "Utilities"],
   "repo_url": "https://github.com/Ariaryy/hayai",
   "icon": "https://raw.githubusercontent.com/Ariaryy/hayai/main/assets/hayai.png",
-  "screenshot": "https://raw.githubusercontent.com/Ariaryy/hayai/main/docs/images/hayai-showcase.png",
-  "description": "A minimal, blazing-fast launcher for Windows"
+  "screenshot": "https://raw.githubusercontent.com/Ariaryy/hayai/main/docs/images/hayai-showcase.png"
 }

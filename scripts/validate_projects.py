@@ -17,6 +17,7 @@ def url_key(url):
 
 def load_catalog(directory=ROOT / "projects"):
     schema = json.loads((ROOT / "projects.schema.json").read_text(encoding="utf-8"))
+    properties = schema["$defs"]["project"]["properties"]
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
     paths = sorted(directory.glob("*.json"))
     if not paths:
@@ -48,9 +49,13 @@ def load_catalog(directory=ROOT / "projects"):
             if key in urls:
                 raise ValueError(f"{path}: duplicate project URL {url} (also in {urls[key]})")
             urls[key] = path
+
+        fields = [field for field in properties if field in entry]
+        if list(entry) != fields:
+            raise ValueError(f"{path}: expected field order: {', '.join(fields)}")
+
         projects.append(entry)
 
-    properties = schema["$defs"]["project"]["properties"]
     categories = properties["category"]["enum"]
     return {"categories": categories, "projects": projects}
 

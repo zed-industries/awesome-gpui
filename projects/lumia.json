@@ -1,9 +1,9 @@
 {
   "name": "Lumia",
+  "description": "A small, polished, high-performance, cross-platform image viewer built with Rust, GPUI, and gpui-component.",
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/iFence/Lumia",
   "icon": "https://raw.githubusercontent.com/iFence/Lumia/master/crates/lumia-app/resources/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/iFence/Lumia/master/assets/image.png",
-  "description": "A small, polished, high-performance, cross-platform image viewer built with Rust, GPUI, and gpui-component."
+  "screenshot": "https://raw.githubusercontent.com/iFence/Lumia/master/assets/image.png"
 }

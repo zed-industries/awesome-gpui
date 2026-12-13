@@ -1,7 +1,7 @@
 {
   "name": "BeeK",
-  "category": "Apps",
   "description": "An open-source desktop translator for macOS and Windows 11 (preview) built with Rust and GPUI. Select text in another app and click the bee to translate it in place.",
+  "category": "Apps",
   "tags": [
     "Productivity",
     "Utilities"

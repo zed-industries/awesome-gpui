@@ -1,9 +1,9 @@
 {
   "name": "Argus",
+  "description": "A fast, modern, information-rich Windows task manager built with Rust and GPUI.",
   "category": "Apps",
   "tags": ["Utilities"],
+  "repo_url": "https://github.com/Ray-lea/Argus",
   "icon": "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/logo.svg",
-  "screenshot": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png",
-  "description": "A fast, modern, information-rich Windows task manager built with Rust and GPUI.",
-  "repo_url": "https://github.com/Ray-lea/Argus"
+  "screenshot": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png"
 }

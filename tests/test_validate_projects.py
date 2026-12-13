@@ -9,8 +9,8 @@ def write_project(directory, slug, *, name=None, category="Libraries", **extra):
     (directory / f"{slug}.json").write_text(
         json.dumps({
             "name": name or slug,
-            "category": category,
             "description": slug,
+            "category": category,
             **extra,
         }),
         encoding="utf-8",
@@ -21,10 +21,17 @@ def test_catalog_lists_schema_categories_independently_of_project_order(tmp_path
     write_project(tmp_path, "a", name="Zulu", category="Apps", tags=["Data"], repo_url="https://github.com/owner/a")
     write_project(tmp_path, "b", name="alpha", category="Apps", tags=["Gaming"], website_url="https://example.com/b")
     write_project(tmp_path, "c", name="beta", category="Resources", website_url="https://example.com/c")
-    write_project(tmp_path, "d", name="Able", website_url="https://example.com/d", repo_url="https://github.com/owner/d")
+    write_project(tmp_path, "d", name="Able", repo_url="https://github.com/owner/d", website_url="https://example.com/d")
     catalog = load_catalog(tmp_path)
     assert catalog["categories"] == ["Apps", "Libraries", "Tooling", "Resources"]
     assert [entry["name"] for entry in catalog["projects"]] == ["Zulu", "alpha", "beta", "Able"]
+
+
+def test_catalog_reports_expected_order_for_present_fields(tmp_path):
+    write_project(tmp_path, "app", category="Apps", website_url="https://example.com", tags=["AI"])
+    expected = r"app\.json: expected field order: name, description, category, tags, website_url$"
+    with pytest.raises(ValueError, match=expected):
+        load_catalog(tmp_path)
 
 
 def test_catalog_requires_app_tags(tmp_path):

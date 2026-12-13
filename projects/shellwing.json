@@ -1,8 +1,8 @@
 {
   "name": "shellwing",
+  "description": "A fast, native SSH client with tabs, split panes, SFTP, port forwarding and an encrypted vault that syncs between devices, on libghostty-vt.",
   "category": "Apps",
   "tags": ["AI", "Remote Access", "Terminals"],
   "repo_url": "https://github.com/hivepaas/shellwing",
-  "icon": "https://raw.githubusercontent.com/hivepaas/shellwing/main/packaging/icons/shellwing.svg",
-  "description": "A fast, native SSH client with tabs, split panes, SFTP, port forwarding and an encrypted vault that syncs between devices, on libghostty-vt."
+  "icon": "https://raw.githubusercontent.com/hivepaas/shellwing/main/packaging/icons/shellwing.svg"
 }

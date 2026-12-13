@@ -1,6 +1,6 @@
 {
   "name": "gpui-nav",
+  "description": "Easy navigation library for GPUI applications.",
   "category": "Libraries",
-  "repo_url": "https://github.com/benodiwal/gpui-nav",
-  "description": "Easy navigation library for GPUI applications."
+  "repo_url": "https://github.com/benodiwal/gpui-nav"
 }

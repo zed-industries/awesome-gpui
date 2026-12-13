@@ -1,9 +1,9 @@
 {
   "name": "Kantor",
+  "description": "Small, fast office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files.",
   "category": "Apps",
   "tags": ["Data", "Productivity", "Writing"],
   "repo_url": "https://github.com/dzulfikar08/kantor",
   "icon": "https://raw.githubusercontent.com/dzulfikar08/kantor/main/assets/icons/kantor.svg",
-  "screenshot": "https://raw.githubusercontent.com/dzulfikar08/kantor/main/docs/images/sheets-formula-dark.webp",
-  "description": "Small, fast office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files."
+  "screenshot": "https://raw.githubusercontent.com/dzulfikar08/kantor/main/docs/images/sheets-formula-dark.webp"
 }

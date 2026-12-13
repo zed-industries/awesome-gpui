@@ -1,10 +1,10 @@
 {
   "name": "Twome",
+  "description": "A Markdown editor for drafting manuscripts, outlining chapters, and keeping a wiki alongside your draft in local files.",
   "category": "Apps",
   "tags": ["Text Editors", "Writing"],
   "repo_url": "https://github.com/twdoor/twome",
   "website_url": "https://twdoor.github.io/twome/",
   "icon": "https://raw.githubusercontent.com/twdoor/twome/main/twome_colored.svg",
-  "screenshot": "https://raw.githubusercontent.com/twdoor/twome/main/docs/assets/split.webp",
-  "description": "A Markdown editor for drafting manuscripts, outlining chapters, and keeping a wiki alongside your draft in local files."
+  "screenshot": "https://raw.githubusercontent.com/twdoor/twome/main/docs/assets/split.webp"
 }

@@ -1,9 +1,9 @@
 {
   "name": "Vibex",
+  "description": "A native, local-first AI coding workbench supporting Claude Code, Codex, ZCode, OpenCode, Cursor, Gemini CLI, GitHub Copilot, and any ACP-compatible agent, with a mobile client to monitor and steer sessions remotely.",
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/vibex-ai/vibex",
   "icon": "https://raw.githubusercontent.com/vibex-ai/vibex/main/apps/desktop/assets/app-icons/icon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/vibex-ai/vibex/main/docs/assets/features/terminal-browser-en.webp",
-  "description": "A native, local-first AI coding workbench supporting Claude Code, Codex, ZCode, OpenCode, Cursor, Gemini CLI, GitHub Copilot, and any ACP-compatible agent, with a mobile client to monitor and steer sessions remotely."
+  "screenshot": "https://raw.githubusercontent.com/vibex-ai/vibex/main/docs/assets/features/terminal-browser-en.webp"
 }

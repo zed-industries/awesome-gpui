@@ -1,9 +1,9 @@
 {
   "name": "Filetree",
+  "description": "A fast, open-source file browser for macOS built with Rust and GPUI.",
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/Graham-04/filetree.app",
   "icon": "https://raw.githubusercontent.com/Graham-04/filetree.app/main/packaging/Filetree.icon/Assets/Filetree.png",
-  "screenshot": "https://raw.githubusercontent.com/Graham-04/filetree.app/main/docs/showcase.webp",
-  "description": "A fast, open-source file browser for macOS built with Rust and GPUI."
+  "screenshot": "https://raw.githubusercontent.com/Graham-04/filetree.app/main/docs/showcase.webp"
 }

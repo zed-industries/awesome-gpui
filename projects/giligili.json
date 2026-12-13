@@ -1,10 +1,10 @@
 {
   "name": "GiliGili",
+  "description": "GiliGili: A third-party Bilibili desktop client built with GPUI",
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/mengdehong/GiliGili",
   "website_url": "https://giligili.wenmou.top/",
   "icon": "https://raw.githubusercontent.com/mengdehong/GiliGili/main/logo.svg",
-  "screenshot": "https://raw.githubusercontent.com/mengdehong/GiliGili/main/docs/screenshot/home.webp",
-  "description": "GiliGili: A third-party Bilibili desktop client built with GPUI"
+  "screenshot": "https://raw.githubusercontent.com/mengdehong/GiliGili/main/docs/screenshot/home.webp"
 }
