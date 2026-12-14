@@ -174,9 +174,11 @@ function artwork(project, large = false) {
 function classification(project, selectTag) {
   const label = element("span", "category", project.category);
   for (const tag of project.tags ?? []) {
+    const entry = element("span", "tag-entry");
     const item = element(selectTag ? "button" : "span", "tag", tag);
     if (selectTag) item.addEventListener("click", () => selectTag(tag));
-    label.append(item);
+    entry.append(item);
+    label.append(entry);
   }
   return label;
 }
