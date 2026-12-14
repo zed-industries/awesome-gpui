@@ -17,37 +17,66 @@
 <main>
   <header>
     <h1>Awesome GPUI</h1>
-    <a class="contribute" href="https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md">Add a project ↗</a>
-    <p>Explore apps, libraries, and tools built with or for <a href="https://www.gpui.rs">GPUI</a>, the Rust UI framework from the creators of <a href="https://zed.dev">Zed</a> and <a href="https://delta.dev">Delta</a>.</p>
-  </header>
-  <form id="filters" aria-label="Catalog filters">
     <label class="search">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-      <input id="q" type="search" aria-label="Search projects" placeholder="Search projects…">
+      <input id="q" type="search" aria-label="Search projects" aria-keyshortcuts="/" placeholder="Search projects…">
+      <kbd>/</kbd>
     </label>
-    <label class="choice">
-      <span id="category-label">Category</span>
-      <select id="category" aria-labelledby="category-label"><option value="">All</option></select>
-    </label>
-    <label class="choice">
-      <span id="sort-label">Sort by</span>
-      <select id="sort" aria-labelledby="sort-label"><option value="stars" selected>Stars</option><option value="az">Name</option></select>
-    </label>
-    <label class="choice archive-filter">
+    <a class="contribute" aria-label="Add a project" href="https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg>
+      <span>Add a project</span>
+    </a>
+  </header>
+  <nav id="categories" aria-label="Project category"></nav>
+  <div id="filters" role="group" aria-label="Catalog filters">
+    <button id="tag-toggle" popovertarget="tag-filter">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v9l9 9 9-9-9-9Z"/><circle cx="8" cy="8" r="1"/></svg>
+      <span>App tags</span>
+    </button>
+    <label class="archive-filter">
       <input id="archived" type="checkbox" value="1">
       Include archived
     </label>
-  </form>
-  <div id="tag-filter" hidden>
-    <button id="tag-toggle" type="button" aria-expanded="false" aria-controls="tags">Tags</button>
+    <button id="clear" hidden>Clear filters</button>
+    <span id="status" role="status">Loading projects…</span>
+    <label class="choice">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18m-4-4 4 4 4-4M17 21V3l-4 4m4-4 4 4"/></svg>
+      <span>Sort: Stars</span>
+      <select id="sort" aria-label="Sort by"><option value="stars">Stars</option><option value="az">Name</option></select>
+    </label>
+  </div>
+  <div id="tag-filter" popover>
+    <input type="search" placeholder="Find an app tag…" aria-label="Find an app tag" autofocus>
     <div id="tags" role="group" aria-label="Filter by app tag"></div>
+    <p hidden>No matching tags.</p>
   </div>
   <p id="star-note" hidden>No star counts in this build. Rebuild with <code>--github-metadata</code> to fetch them.</p>
-  <p id="status" role="status">Loading projects…</p>
+  <div id="empty" hidden>
+    <h2>No projects match</h2>
+    <p>Try a different search or filter.</p>
+    <button>Clear filters</button>
+  </div>
   <section id="results" class="grid" aria-label="Projects"></section>
 </main>
 <dialog id="preview" aria-labelledby="preview-name">
-  <form method="dialog"><strong id="preview-name"></strong><button aria-label="Close preview" autofocus>×</button></form>
-  <img alt="">
+  <div class="preview-layout">
+    <div class="details">
+      <div class="identity">
+        <h2 id="preview-name"></h2>
+      </div>
+      <form method="dialog">
+        <button aria-label="Close preview" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+      </form>
+      <div class="facts">
+        <div class="category"></div>
+        <div class="metadata"></div>
+      </div>
+      <p class="description"></p>
+      <div class="project-links"></div>
+    </div>
+    <div id="preview-media" class="media"></div>
+  </div>
 </dialog>
 </html>

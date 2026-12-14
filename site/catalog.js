@@ -1,44 +1,18 @@
-const form = document.querySelector("#filters");
-const fields = [...form.querySelectorAll("input, select")];
-const [search, category, sort, includeArchived] = fields;
-const tagFilter = document.querySelector("#tag-filter");
+const search = document.querySelector("#q");
+const categories = document.querySelector("#categories");
 const tagToggle = document.querySelector("#tag-toggle");
+const tagFilter = document.querySelector("#tag-filter");
+const tagSearch = tagFilter.querySelector("input");
 const tags = document.querySelector("#tags");
-tagToggle.addEventListener("click", () => {
-  tagToggle.ariaExpanded = String(tagToggle.ariaExpanded !== "true");
-});
-const preview = document.querySelector("#preview");
-preview.addEventListener("click", event => {
-  if (event.target === preview) preview.close();
-});
+const sort = document.querySelector("#sort");
+const archived = document.querySelector("#archived");
+const clear = document.querySelector("#clear");
+const empty = document.querySelector("#empty");
 const status = document.querySelector("#status");
 const results = document.querySelector("#results");
-const starNote = document.querySelector("#star-note");
+const preview = document.querySelector("#preview");
 const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 const numberFormat = new Intl.NumberFormat("en");
-const relativeTime = new Intl.RelativeTimeFormat("en");
-
-function activityStatus(project, today = new Date()) {
-  if (project.archived) return { status: "archived", label: "Repository archived" };
-  const date = new Date(Date.parse(project.last_commit_at));
-  if (!Number.isFinite(date.getTime())) return null;
-
-  const day = d => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86_400_000;
-  const days = day(today) - day(date);
-  const months = (today.getFullYear() - date.getFullYear()) * 12 + today.getMonth() - date.getMonth();
-  const withinSixMonths = months < 6 || (months === 6 && date.getDate() >= today.getDate());
-  const status = days <= 30 ? "active" : withinSixMonths ? "quiet" : "dormant";
-  return { status, label: `Last commit ${commitAge(days)}` };
-}
-
-function commitAge(days) {
-  if (days <= 0) return "today";
-  if (days === 1) return "yesterday";
-  if (days < 7) return relativeTime.format(-days, "day");
-  if (days < 30) return relativeTime.format(-Math.floor(days / 7), "week");
-  if (days < 365) return relativeTime.format(-Math.floor(days / 30), "month");
-  return relativeTime.format(-Math.floor(days / 365), "year");
-}
 
 function element(type, className, text) {
   const node = document.createElement(type);
@@ -47,171 +21,293 @@ function element(type, className, text) {
   return node;
 }
 
-const linkIcons = {
-  Repository: "m9 6-6 6 6 6m6-12 6 6-6 6",
-  Website: "M22 12a10 10 0 1 0-20 0 10 10 0 0 0 20 0ZM2 12h20M12 2c5 5 5 15 0 20-5-5-5-15 0-20Z",
-};
+document.addEventListener("keydown", event => {
+  if (event.key !== "/" || event.metaKey || event.ctrlKey || event.altKey ||
+      event.target.matches("input, select, textarea") || preview.open) return;
+  event.preventDefault();
+  tagFilter.hidePopover();
+  search.focus();
+});
 
-function projectLink(url, label) {
+function positionTags() {
+  const rect = tagToggle.getBoundingClientRect();
+  const below = innerHeight - rect.bottom >= rect.top;
+  tagFilter.style.left = `${rect.left}px`;
+  tagFilter.style.top = below ? `${rect.bottom + 6}px` : "auto";
+  tagFilter.style.bottom = below ? "auto" : `${innerHeight - rect.top + 6}px`;
+  tagFilter.style.maxHeight = `${Math.min(440, (below ? innerHeight - rect.bottom : rect.top) - 16)}px`;
+}
+
+tagFilter.addEventListener("toggle", event => {
+  if (event.newState === "open") {
+    positionTags();
+    window.addEventListener("resize", positionTags);
+    window.addEventListener("scroll", positionTags, { passive: true });
+  } else {
+    window.removeEventListener("resize", positionTags);
+    window.removeEventListener("scroll", positionTags);
+  }
+});
+
+function commitAge(days) {
+  if (days <= 0) return "Today";
+  if (days === 1) return "Yesterday";
+  if (days < 7) return `${days}d ago`;
+  if (days < 30) return `${Math.floor(days / 7)}w ago`;
+  if (days < 365) return `${Math.floor(days / 30)}mo ago`;
+  return `${Math.floor(days / 365)}y ago`;
+}
+
+function activity(project, today = new Date()) {
+  if (project.archived) return element("span", "activity archived", "Archived");
+  const date = new Date(Date.parse(project.last_commit_at));
+  if (!Number.isFinite(date.getTime())) return null;
+
+  const day = d => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86_400_000;
+  const days = day(today) - day(date);
+  const months = (today.getFullYear() - date.getFullYear()) * 12 + today.getMonth() - date.getMonth();
+  const recent = months < 6 || (months === 6 && date.getDate() >= today.getDate());
+  const level = days <= 30 ? "active" : recent ? "quiet" : "dormant";
+  const label = element("span", `activity ${level}`, commitAge(days));
+  label.title = `Last commit: ${date.toLocaleDateString()}`;
+  label.ariaLabel = label.title;
+  return label;
+}
+
+function starCount(project) {
+  if (!Number.isInteger(project.stars)) return null;
+  const count = numberFormat.format(project.stars);
+  const label = element("span", "stars", count);
+  label.title = `${count} GitHub stars`;
+  label.ariaLabel = label.title;
+  return label;
+}
+
+function projectLink(url, label, showLabel) {
   const anchor = element("a", "project-link");
   anchor.href = url;
   anchor.title = url;
-  anchor.setAttribute("aria-label", label);
-  if (label === "GitHub" || label === "GitLab") {
-    const icon = element("span", `brand-icon ${label.toLowerCase()}`);
-    icon.setAttribute("aria-hidden", "true");
-    anchor.append(icon);
-    return anchor;
-  }
-  const ns = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(ns, "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("aria-hidden", "true");
-  const path = document.createElementNS(ns, "path");
-  path.setAttribute("d", linkIcons[label]);
-  path.setAttribute("fill", "none");
-  path.setAttribute("stroke", "currentColor");
-  path.setAttribute("stroke-width", "1.7");
-  svg.append(path);
-  anchor.append(svg);
+  anchor.ariaLabel = label;
+  const icon = element("span", `link-icon ${label.toLowerCase()}`);
+  icon.ariaHidden = "true";
+  anchor.append(icon);
+  if (showLabel) anchor.append(label);
   return anchor;
 }
 
-function card(project) {
-  const article = element("article", "card");
-  const identity = element("div", "identity");
-  const initial = project.name.trim().slice(0, 1).toUpperCase();
+const hosts = new Map([
+  ["github.com", "GitHub"],
+  ["gitlab.com", "GitLab"],
+  ["tangled.org", "Tangled"],
+]);
+
+function projectLinks(project, showLabels = false) {
+  const links = [];
+  if (project.repo_url) {
+    const host = new URL(project.repo_url).hostname.replace(/^www\./, "");
+    links.push(projectLink(project.repo_url, hosts.get(host) ?? "Repository", showLabels));
+  }
+  if (project.website_url) {
+    links.push(projectLink(project.website_url, "Website", showLabels || !project.repo_url));
+  }
+  return links;
+}
+
+function image(url, className, lazy) {
+  const img = element("img", className);
+  img.alt = "";
+  img.referrerPolicy = "no-referrer";
+  img.loading = lazy ? "lazy" : "eager";
+  img.decoding = "async";
+  img.src = url;
+  return img;
+}
+
+function projectIcon(project, lazy = true) {
+  const initial = project.name.trim()[0].toUpperCase();
   const icon = element("span", "icon", initial);
-  icon.setAttribute("aria-hidden", "true");
+  icon.ariaHidden = "true";
   if (project.icon && project.icon !== project.screenshot) {
-    const img = element("img");
-    img.alt = "";
-    img.loading = "lazy";
-    img.referrerPolicy = "no-referrer";
+    const img = image(project.icon, "", lazy);
     img.addEventListener("error", () => { icon.textContent = initial; }, { once: true });
-    img.src = project.icon;
     icon.replaceChildren(img);
   }
+  return icon;
+}
+
+// The same artwork frames the thumbnail and the dialog. Reserve its size even
+// while an image is loading or when a remote screenshot is unavailable.
+function artwork(project, large = false) {
+  const media = element(large ? "div" : "button", "media");
+  const hues = [225, 12, 185, 269, 150, 30, 337, 201, 258];
+  let hash = 0;
+  for (const char of project.name) hash = (hash * 31 + char.codePointAt(0)) >>> 0;
+  media.style.setProperty("--hue", hues[hash % hues.length]);
+  if (!large) media.append(projectIcon(project));
+
+  function cover() {
+    media.classList.add("cover");
+    media.append(element("span", "cover-name", project.name));
+  }
+  if (!project.screenshot) {
+    cover();
+  } else {
+    const img = image(project.screenshot, "screenshot", !large);
+    const visual = large ? element("a", "original") : media;
+    if (large) {
+      visual.href = project.screenshot;
+      visual.target = "_blank";
+      visual.rel = "noopener noreferrer";
+      visual.ariaLabel = `Open full-size ${project.name} screenshot in a new tab`;
+      visual.title = "Open full-size screenshot ↗";
+      media.append(visual);
+    }
+    img.addEventListener("error", () => {
+      (large ? visual : img).remove();
+      cover();
+    }, { once: true });
+    visual.append(img);
+  }
+  return media;
+}
+
+function classification(project, selectTag) {
+  const label = element("span", "category", project.category);
+  for (const tag of project.tags ?? []) {
+    const item = element(selectTag ? "button" : "span", "tag", tag);
+    if (selectTag) item.addEventListener("click", () => selectTag(tag));
+    label.append(item);
+  }
+  return label;
+}
+
+function showPreview(project) {
+  const media = artwork(project, true);
+  media.id = "preview-media";
+  preview.querySelector("#preview-media").replaceWith(media);
+  const identity = preview.querySelector(".identity");
+  identity.querySelector(".icon")?.remove();
+  identity.prepend(projectIcon(project, false));
+  preview.querySelector("h2").textContent = project.name;
+  preview.querySelector(".category").replaceWith(classification(project));
+  preview.querySelector(".metadata").replaceChildren(...[starCount(project), activity(project)].filter(Boolean));
+  preview.querySelector(".description").textContent = project.description;
+  preview.querySelector(".project-links").replaceChildren(...projectLinks(project, true));
+  preview.showModal();
+  preview.scrollTop = 0;
+}
+
+preview.addEventListener("click", event => {
+  if (event.target === preview) preview.close();
+});
+
+function card(project, selectTag) {
+  const article = element("article", "card");
+  const button = artwork(project);
+  button.ariaLabel = `Preview ${project.name}`;
+  button.setAttribute("aria-haspopup", "dialog");
+  button.addEventListener("click", () => showPreview(project));
+
+  const identity = element("div", "identity");
   const heading = element("h2");
-  const link = element("a", "", project.name);
-  link.href = project.repo_url ?? project.website_url;
-  heading.append(link);
-  const title = element("div");
-  const categoryLabel = element("div", "category");
-  categoryLabel.append(element("b", "", project.category));
-  if (project.tags?.length) {
-    categoryLabel.append(" ", element("span", "tags", project.tags.join(" · ")));
-  }
-  const footer = element("div", "metadata");
-  const activity = activityStatus(project);
-  if (activity) {
-    const dot = element("span", `activity-dot ${activity.status}`);
-    dot.dataset.tooltip = activity.label;
-    dot.setAttribute("role", "img");
-    dot.tabIndex = 0;
-    dot.setAttribute("aria-label", activity.label);
-    footer.append(dot);
-  }
-  title.append(heading, categoryLabel);
-  if (Number.isInteger(project.stars)) {
-    const count = numberFormat.format(project.stars);
-    const stars = element("div", "stars");
-    stars.title = `${count} GitHub stars`;
-    const icon = element("span", "star-icon");
-    icon.setAttribute("role", "img");
-    icon.setAttribute("aria-label", "GitHub stars:");
-    stars.append(icon, count);
-    footer.append(stars);
-  }
-  identity.append(icon, title);
+  const name = element("a", "", project.name);
+  name.href = project.repo_url ?? project.website_url;
+  heading.append(name);
   const links = element("div", "project-links");
-  if (project.repo_url) {
-    const host = new URL(project.repo_url).hostname.toLowerCase();
-    const label = host === "github.com" ? "GitHub" : host === "gitlab.com" ? "GitLab" : "Repository";
-    links.append(projectLink(project.repo_url, label));
-  }
-  if (project.website_url) links.append(projectLink(project.website_url, "Website"));
-  identity.append(links);
-  article.append(identity, element("p", "description", project.description), footer);
-  if (project.screenshot) {
-    const button = element("button", "thumbnail");
-    button.type = "button";
-    button.title = `Preview ${project.name}`;
-    button.setAttribute("aria-label", button.title);
-    button.setAttribute("aria-haspopup", "dialog");
-    const screenshot = element("img", "screenshot");
-    screenshot.alt = "";
-    screenshot.loading = "lazy";
-    screenshot.referrerPolicy = "no-referrer";
-    screenshot.addEventListener("error", () => button.remove(), { once: true });
-    screenshot.src = project.screenshot;
-    button.append(screenshot);
-    button.addEventListener("click", () => {
-      preview.querySelector("strong").textContent = project.name;
-      const image = preview.querySelector("img");
-      image.referrerPolicy = "no-referrer";
-      image.src = project.screenshot;
-      image.alt = `${project.name} screenshot`;
-      preview.showModal();
-    });
-    footer.append(button);
-  }
+  links.append(...projectLinks(project));
+  identity.append(heading, links);
+  const count = starCount(project);
+  if (count) identity.append(count);
+  const facts = element("div", "facts");
+  facts.append(classification(project, selectTag));
+  const lastCommit = activity(project);
+  if (lastCommit) facts.append(lastCommit);
+  article.append(button, identity, element("p", "excerpt", project.description), facts);
   return article;
 }
 
 async function start() {
   const response = await fetch("./catalog.json", { cache: "no-cache" });
   if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
-  const { categories, projects } = await response.json();
+  const catalog = await response.json();
+  const { projects } = catalog;
   const hasStars = projects.some(project => Number.isInteger(project.stars));
-  for (const name of categories) {
-    category.add(new Option(name, name));
-  }
-  const defaults = new Map(fields.map(field => [field, field.type === "checkbox" ? "" : field.value]));
-  if (categories.includes("Apps")) defaults.set(category, "Apps");
-  const tagNames = [...new Set(projects.flatMap(project => project.tags ?? []))].sort(collator.compare);
+  const defaultCategory = catalog.categories.includes("Apps") ? "Apps" : "";
+  let category = defaultCategory;
   let selectedTag = "";
+  const categoryButtons = new Map();
   const tagButtons = new Map();
-  for (const name of tagNames) {
-    const button = element("button", "", name);
-    button.type = "button";
-    button.append(element("span"));
-    button.addEventListener("click", () => {
-      selectedTag = selectedTag === name ? "" : name;
-      tagToggle.ariaExpanded = "false";
-      render();
-      if (!selectedTag && tagToggle.offsetWidth) tagToggle.focus();
-      saveFilters();
-    });
-    tags.append(button);
-    tagButtons.set(name, button);
+
+  function option(name, label, parent, select) {
+    const button = element("button", "", label);
+    button.value = name;
+    button.append(element("span", "count"));
+    button.addEventListener("click", () => select(name));
+    parent.append(button);
+    return button;
   }
+
+  for (const name of ["", ...catalog.categories]) {
+    categoryButtons.set(name, option(name, name || "All", categories, value => {
+      category = value;
+      update();
+    }));
+  }
+  function selectTag(name) {
+    selectedTag = selectedTag === name ? "" : name;
+    tagFilter.hidePopover();
+    update();
+    tagToggle.focus({ preventScroll: true });
+  }
+  const tagNames = [...new Set(projects.flatMap(p => p.tags ?? []))].sort(collator.compare);
+  for (const name of ["", ...tagNames]) {
+    tagButtons.set(name, option(name, name || "Any tag", tags, selectTag));
+  }
+  function findTags() {
+    const term = tagSearch.value.trim().toLowerCase();
+    for (const [name, button] of tagButtons) button.hidden = !name.toLowerCase().includes(term);
+    tagFilter.querySelector("p").hidden = !!tags.querySelector("button:not([hidden])");
+  }
+  tagSearch.addEventListener("input", findTags);
+  tagSearch.addEventListener("keydown", event => {
+    if (event.key === "Enter") tags.querySelector("button:not([hidden])")?.click();
+  });
+  tagFilter.addEventListener("beforetoggle", event => {
+    if (event.newState !== "open") return;
+    tagSearch.value = "";
+    findTags();
+  });
+
   const cards = new Map();
   function render() {
-    starNote.hidden = sort.value !== "stars" || hasStars;
+    tagToggle.hidden = !tagNames.length || (category !== "" && category !== "Apps");
+    if (tagToggle.hidden) selectedTag = "";
     const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const candidates = projects.filter(project => {
-      if (!includeArchived.checked && project.archived) return false;
-      if (category.value && project.category !== category.value) return false;
+      if (!archived.checked && project.archived) return false;
       const text = `${project.name} ${project.description}`.toLowerCase();
       return words.every(word => text.includes(word));
     });
-    tagFilter.hidden = !tagNames.length || (category.value !== "" && category.value !== "Apps");
-    if (tagFilter.hidden) {
-      selectedTag = "";
-      tagToggle.ariaExpanded = "false";
+    const inCategory = candidates.filter(project => !category || project.category === category);
+    for (const [name, button] of categoryButtons) {
+      button.ariaPressed = String(name === category);
+      button.lastChild.textContent = name ? candidates.filter(p => p.category === name).length : candidates.length;
     }
-    const counts = new Map();
-    for (const project of candidates) {
-      for (const name of project.tags ?? []) counts.set(name, (counts.get(name) ?? 0) + 1);
+    const tagCounts = new Map();
+    for (const project of inCategory) {
+      for (const tag of project.tags ?? []) tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
     }
     for (const [name, button] of tagButtons) {
-      button.setAttribute("aria-pressed", name === selectedTag);
-      button.querySelector("span").textContent = counts.get(name) ?? 0;
+      button.ariaPressed = String(name === selectedTag);
+      button.lastChild.textContent = name ? tagCounts.get(name) ?? 0 : inCategory.length;
     }
-    const matches = selectedTag
-      ? candidates.filter(project => project.tags?.includes(selectedTag))
-      : candidates;
+    tagToggle.querySelector("span").textContent = selectedTag || "App tags";
+    tagToggle.classList.toggle("selected", !!selectedTag);
+    sort.parentElement.querySelector("span").textContent = `Sort: ${sort.selectedOptions[0].text}`;
+    clear.hidden = !(archived.checked || selectedTag || search.value);
+    document.querySelector("#star-note").hidden = sort.value !== "stars" || hasStars;
+
+    const matches = selectedTag ? inCategory.filter(p => p.tags?.includes(selectedTag)) : inCategory;
     matches.sort((a, b) => {
       if (sort.value === "stars") {
         const byStars = (b.stars ?? -1) - (a.stars ?? -1);
@@ -220,45 +316,51 @@ async function start() {
       return collator.compare(a.name, b.name);
     });
     results.replaceChildren(...matches.map(project => {
-      if (!cards.has(project)) cards.set(project, card(project));
+      if (!cards.has(project)) cards.set(project, card(project, selectTag));
       return cards.get(project);
     }));
-    status.textContent = matches.length
-      ? `${matches.length} of ${projects.length} projects`
-      : "No projects match. Try a different search or filter.";
+    empty.hidden = matches.length !== 0;
+    status.textContent = `${matches.length} of ${projects.length} projects`;
   }
 
   function restore() {
     const params = new URLSearchParams(location.search);
-    const tag = params.get("tag");
-    selectedTag = tagButtons.has(tag) ? tag : "";
-    for (const field of fields) {
-      const value = params.get(field.id) ?? defaults.get(field);
-      if (field.type === "checkbox") field.checked = value === field.value;
-      else field.value = value;
-      if (field instanceof HTMLSelectElement && field.selectedIndex < 0) field.value = defaults.get(field);
-    }
+    category = categoryButtons.has(params.get("category")) ? params.get("category") : defaultCategory;
+    selectedTag = tagButtons.has(params.get("tag")) ? params.get("tag") : "";
+    search.value = params.get("q") ?? "";
+    sort.value = params.get("sort") === "az" ? "az" : "stars";
+    archived.checked = params.get("archived") === "1";
     render();
   }
 
-  function saveFilters() {
+  function update() {
+    render();
     const url = new URL(location.href);
     url.searchParams.delete("view");
     url.searchParams.delete("type");
-    if (selectedTag) url.searchParams.set("tag", selectedTag);
-    else url.searchParams.delete("tag");
-    for (const field of fields) {
-      const value = field.type === "checkbox" && !field.checked ? "" : field.value;
-      if (value === defaults.get(field)) url.searchParams.delete(field.id);
-      else url.searchParams.set(field.id, value);
+    const filters = {
+      category: category === defaultCategory ? null : category,
+      tag: selectedTag || null,
+      q: search.value || null,
+      sort: sort.value === "stars" ? null : sort.value,
+      archived: archived.checked ? "1" : null,
+    };
+    for (const [key, value] of Object.entries(filters)) {
+      if (value === null) url.searchParams.delete(key);
+      else url.searchParams.set(key, value);
     }
     history.replaceState(null, "", url);
+    window.scrollTo(0, 0);
   }
-  form.addEventListener("input", () => {
-    render();
-    saveFilters();
-  });
-  form.addEventListener("submit", event => event.preventDefault());
+  function reset() {
+    search.value = selectedTag = "";
+    archived.checked = false;
+    update();
+    categoryButtons.get(category).focus();
+  }
+  clear.addEventListener("click", reset);
+  empty.querySelector("button").addEventListener("click", reset);
+  for (const field of [search, sort, archived]) field.addEventListener("input", update);
   window.addEventListener("popstate", restore);
   restore();
 }

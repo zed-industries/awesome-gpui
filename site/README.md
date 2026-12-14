@@ -21,14 +21,18 @@ If Pages is unavailable, the build proceeds without fallback data.
 The browser shows the age of the latest commit on the default branch (`last_commit_at`).
 For directory links, only commits affecting that directory count. The dot is green
 through 30 days, amber through six months, gray after that, and hollow for archived
-repositories. Hover over or focus the dot to see the relative commit age.
+repositories.
 
 Projects without a star count sort after projects with
 a count (including zero); ties sort alphabetically.
 
-Use **Category** to browse apps, libraries, tooling, or resources.
-Projects marked as archived are hidden unless you check **Include archived**.
-Projects without activity data remain visible. All filters and sorting are shareable through the URL.
+Use the category tabs to browse the catalog. **App tags** is available in Apps
+and All. Archived projects are hidden unless you check **Include archived**.
+Search matches project names and descriptions. Filters and sorting by stars or
+name are shareable through the URL.
+
+Click a screenshot or cover to open the project dialog with the complete
+description and links. Press Escape or click outside to return to the same spot.
 
 ## Publishing
 
