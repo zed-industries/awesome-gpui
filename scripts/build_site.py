@@ -17,7 +17,10 @@ def main():
     parser.add_argument("--github-metadata", action="store_true",
                         help="Fetch GitHub repository stars and activity")
     args = parser.parse_args()
-    catalog = load_catalog()
+    try:
+        catalog = load_catalog()
+    except ValueError as error:
+        raise SystemExit(str(error)) from error
     projects = catalog["projects"]
     if args.github_metadata:
         load_dotenv(ROOT / ".env")

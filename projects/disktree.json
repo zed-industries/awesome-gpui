@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files", "Utilities"],
   "repo_url": "https://github.com/tobi/disktree",
-  "icon": "https://raw.githubusercontent.com/tobi/disktree/main/assets/disktree.svg",
-  "screenshot": "https://raw.githubusercontent.com/tobi/disktree/main/assets/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/tobi/disktree/8bc10da969955e42c5196f79d77853237c7fe22d/assets/disktree.svg",
+  "screenshot": "https://raw.githubusercontent.com/tobi/disktree/8bc10da969955e42c5196f79d77853237c7fe22d/assets/screenshot.png"
 }

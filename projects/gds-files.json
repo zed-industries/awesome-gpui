@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/GanDesktop/gds/tree/main/bin/files",
-  "icon": "https://raw.githubusercontent.com/GanDesktop/gds/main/assets/files/icon-desktop.svg",
-  "screenshot": "https://raw.githubusercontent.com/GanDesktop/gds/main/bin/files/docs/assets/overview.png"
+  "icon": "https://raw.githubusercontent.com/GanDesktop/gds/f030f0ed74c8095bfa2711c7b71e31ca398abb1f/assets/files/icon-desktop.svg",
+  "screenshot": "https://raw.githubusercontent.com/GanDesktop/gds/f030f0ed74c8095bfa2711c7b71e31ca398abb1f/bin/files/docs/assets/overview.png"
 }

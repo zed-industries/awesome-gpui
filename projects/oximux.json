@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools", "Version Control"],
   "repo_url": "https://github.com/nhtera/OxiMux",
-  "icon": "https://raw.githubusercontent.com/nhtera/OxiMux/main/apps/landing/public/apple-touch-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/nhtera/OxiMux/main/apps/landing/src/assets/shots/worktrees.png"
+  "icon": "https://raw.githubusercontent.com/nhtera/OxiMux/ed65a295ef882d16da92b2d91107df0ba984b8ae/apps/landing/public/apple-touch-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/nhtera/OxiMux/ed65a295ef882d16da92b2d91107df0ba984b8ae/apps/landing/src/assets/shots/worktrees.png"
 }

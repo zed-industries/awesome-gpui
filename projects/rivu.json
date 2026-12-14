@@ -4,5 +4,5 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/rtgiskard/rivu",
-  "icon": "https://raw.githubusercontent.com/rtgiskard/rivu/main/crates/rivu-presentation/data/icons/rivu.svg"
+  "icon": "https://raw.githubusercontent.com/rtgiskard/rivu/fec6cc2ca58db24c1b24cc7aa31f6c8c908961bb/crates/rivu-presentation/data/icons/rivu.svg"
 }

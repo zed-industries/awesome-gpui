@@ -5,6 +5,6 @@
   "tags": ["Audio"],
   "repo_url": "https://github.com/leonidstern/togeda",
   "website_url": "https://togeda.app/",
-  "icon": "https://raw.githubusercontent.com/leonidstern/togeda/main/crates/app/linux/icons/togeda-512.png",
-  "screenshot": "https://raw.githubusercontent.com/leonidstern/togeda/main/docs/guide/images/arrangement.png"
+  "icon": "https://raw.githubusercontent.com/leonidstern/togeda/753b916b586d8771a521d52b156a60fe51bb36c8/crates/app/linux/icons/togeda-512.png",
+  "screenshot": "https://raw.githubusercontent.com/leonidstern/togeda/753b916b586d8771a521d52b156a60fe51bb36c8/docs/guide/images/arrangement.png"
 }

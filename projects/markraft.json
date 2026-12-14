@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Text Editors", "Writing"],
   "repo_url": "https://github.com/ahonn/markraft",
-  "icon": "https://raw.githubusercontent.com/ahonn/markraft/master/assets/icon/Markraft.png",
-  "screenshot": "https://raw.githubusercontent.com/ahonn/markraft/master/screenshots/public/captures/hero.png"
+  "icon": "https://raw.githubusercontent.com/ahonn/markraft/0a0861ba0d480a0af4688a329f7979fc6df9dbae/assets/icon/Markraft.png",
+  "screenshot": "https://raw.githubusercontent.com/ahonn/markraft/0a0861ba0d480a0af4688a329f7979fc6df9dbae/screenshots/public/captures/hero.png"
 }

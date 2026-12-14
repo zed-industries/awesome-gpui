@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["APIs"],
   "repo_url": "https://github.com/buildzaku/zaku",
-  "icon": "https://raw.githubusercontent.com/buildzaku/zaku/main/crates/zaku/resources/app-icon-no-padding.png",
-  "screenshot": "https://raw.githubusercontent.com/buildzaku/zaku/main/assets/readme/zaku_screenshot_dark.png"
+  "icon": "https://raw.githubusercontent.com/buildzaku/zaku/9947aa548b49f72fc4a42b8db4baaaf7b1a1f504/crates/zaku/resources/app-icon-no-padding.png",
+  "screenshot": "https://raw.githubusercontent.com/buildzaku/zaku/9947aa548b49f72fc4a42b8db4baaaf7b1a1f504/assets/readme/zaku_screenshot_dark.png"
 }

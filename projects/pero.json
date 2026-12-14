@@ -5,6 +5,6 @@
   "tags": ["AI", "Reading"],
   "repo_url": "https://github.com/phodal/pero",
   "website_url": "https://openpero.com/",
-  "icon": "https://raw.githubusercontent.com/phodal/pero/master/resources/brand/app-icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/phodal/pero/master/docs/fitness/images/windows-agent-chat/workspace-light.png"
+  "icon": "https://raw.githubusercontent.com/phodal/pero/8af4e39cecd1069154ccb8d866e92cc47bff3f1d/resources/brand/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/phodal/pero/8af4e39cecd1069154ccb8d866e92cc47bff3f1d/docs/fitness/images/windows-agent-chat/workspace-light.png"
 }

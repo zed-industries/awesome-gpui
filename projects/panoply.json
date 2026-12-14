@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files", "Media"],
   "repo_url": "https://github.com/anzal1/panoply",
-  "icon": "https://raw.githubusercontent.com/anzal1/panoply/main/apps/desktop/packaging/linux/icons/hicolor/256x256/apps/panoply.png",
-  "screenshot": "https://raw.githubusercontent.com/anzal1/panoply/main/docs/assets/screens/app-home-light.png"
+  "icon": "https://raw.githubusercontent.com/anzal1/panoply/2b4f9c3eaaecf572049e0a78b901967dde0850b2/apps/desktop/packaging/linux/icons/hicolor/256x256/apps/panoply.png",
+  "screenshot": "https://raw.githubusercontent.com/anzal1/panoply/2b4f9c3eaaecf572049e0a78b901967dde0850b2/docs/assets/screens/app-home-light.png"
 }

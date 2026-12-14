@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Productivity"],
   "repo_url": "https://github.com/bloomsynth/latte-books",
-  "icon": "https://raw.githubusercontent.com/bloomsynth/latte-books/main/crates/latte-app/icons/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/bloomsynth/latte-books/main/docs/images/dashboard.png"
+  "icon": "https://raw.githubusercontent.com/bloomsynth/latte-books/81d71cccaa466d07342b5552524a66f19f4613bd/crates/latte-app/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/bloomsynth/latte-books/81d71cccaa466d07342b5552524a66f19f4613bd/docs/images/dashboard.png"
 }

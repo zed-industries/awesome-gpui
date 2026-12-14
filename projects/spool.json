@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Communication"],
   "repo_url": "https://github.com/wes/spool",
-  "icon": "https://raw.githubusercontent.com/wes/spool/master/crates/app/icons/spool.png",
-  "screenshot": "https://raw.githubusercontent.com/wes/spool/master/docs/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/wes/spool/4d74a0135ad7aef0ddea63f4a85060f9f2f84464/crates/app/icons/spool.png",
+  "screenshot": "https://raw.githubusercontent.com/wes/spool/4d74a0135ad7aef0ddea63f4a85060f9f2f84464/docs/screenshot.png"
 }

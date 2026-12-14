@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Developer Tools"],
   "repo_url": "https://github.com/M0Rf30/sonda",
-  "icon": "https://raw.githubusercontent.com/M0Rf30/sonda/main/data/icons/hicolor/scalable/apps/io.github.m0rf30.sonda.svg",
-  "screenshot": "https://raw.githubusercontent.com/M0Rf30/sonda/main/design/shots/release-pseudocode.png"
+  "icon": "https://raw.githubusercontent.com/M0Rf30/sonda/5ee3d8c0c54ce00e1ecd6b80c74e4d40fa15b25b/data/icons/hicolor/scalable/apps/io.github.m0rf30.sonda.svg",
+  "screenshot": "https://raw.githubusercontent.com/M0Rf30/sonda/5ee3d8c0c54ce00e1ecd6b80c74e4d40fa15b25b/design/shots/release-pseudocode.png"
 }

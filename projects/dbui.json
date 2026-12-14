@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data"],
   "repo_url": "https://github.com/JosueRhea/dbui",
-  "icon": "https://raw.githubusercontent.com/JosueRhea/dbui/main/packaging/icon-master.png",
+  "icon": "https://raw.githubusercontent.com/JosueRhea/dbui/878e60bef27403571b23301a9230be09a29e6d7e/packaging/icon-master.png",
   "screenshot": "https://raw.githubusercontent.com/JosueRhea/dbui/3747db85658cceb0b2205d841dcbe32c84a26782/docs/screenshots/table.png"
 }

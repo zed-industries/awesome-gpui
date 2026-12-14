@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Developer Tools", "Text Editors"],
   "repo_url": "https://github.com/ragtux/WEEP",
-  "icon": "https://raw.githubusercontent.com/ragtux/WEEP/main/crates/weep/assets/icons/weep/weep.png",
-  "screenshot": "https://raw.githubusercontent.com/ragtux/WEEP/main/docs/img/app/workspace.png"
+  "icon": "https://raw.githubusercontent.com/ragtux/WEEP/8eb6ad25c14c30acb179b56a7efde4961d5dcbde/crates/weep/assets/icons/weep/weep.png",
+  "screenshot": "https://raw.githubusercontent.com/ragtux/WEEP/8eb6ad25c14c30acb179b56a7efde4961d5dcbde/docs/img/app/workspace.png"
 }

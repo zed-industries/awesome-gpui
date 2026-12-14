@@ -3,6 +3,6 @@
   "description": "A batteries-included template for native desktop apps with GPUI and gpui-kit, with a sample app, QA tooling, screenshot tests and a release kit for Linux and macOS.",
   "category": "Resources",
   "repo_url": "https://github.com/TerrorSquad/gpui-stack",
-  "icon": "https://raw.githubusercontent.com/TerrorSquad/gpui-stack/main/crates/app/assets/icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/TerrorSquad/gpui-stack/main/site/img/notes-light.png"
+  "icon": "https://raw.githubusercontent.com/TerrorSquad/gpui-stack/fdb33ac96fb45d68a4282e25e8f626e7b6a83f7c/crates/app/assets/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/TerrorSquad/gpui-stack/fdb33ac96fb45d68a4282e25e8f626e7b6a83f7c/site/img/notes-light.png"
 }

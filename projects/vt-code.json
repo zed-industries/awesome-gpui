@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/vinhnx/VTCode",
-  "icon": "https://raw.githubusercontent.com/vinhnx/VTCode/main/resources/icons/vtcode-app-light-512.png",
-  "screenshot": "https://raw.githubusercontent.com/vinhnx/VTCode/main/resources/screenshots/vtcode-desktop-light.png"
+  "icon": "https://raw.githubusercontent.com/vinhnx/VTCode/4bb1fc1d4a1f3f4d7a5152f20375e85c40cdccdf/resources/icons/vtcode-app-light-512.png",
+  "screenshot": "https://raw.githubusercontent.com/vinhnx/VTCode/4bb1fc1d4a1f3f4d7a5152f20375e85c40cdccdf/resources/screenshots/vtcode-desktop-light.png"
 }

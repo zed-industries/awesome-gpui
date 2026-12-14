@@ -60,13 +60,13 @@
           "type": "string",
           "format": "uri",
           "pattern": "^https://",
-          "description": "Optional icon displayed alongside the project name."
+          "description": "Optional square icon. Use a public GitHub attachment URL or a raw HTTPS image URL pinned to a full commit SHA."
         },
         "screenshot": {
           "type": "string",
           "format": "uri",
           "pattern": "^https://",
-          "description": "Optional screenshot displayed in the web catalog."
+          "description": "Optional screenshot of the project in use. Use a public GitHub attachment URL or a raw HTTPS image URL pinned to a full commit SHA."
         }
       }
     }

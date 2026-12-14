@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Developer Tools", "Gaming"],
   "repo_url": "https://github.com/Mossworm/unreal-hub",
-  "icon": "https://raw.githubusercontent.com/Mossworm/unreal-hub/main/assets/app-icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/Mossworm/unreal-hub/main/docs/screenshots/hero.png"
+  "icon": "https://raw.githubusercontent.com/Mossworm/unreal-hub/86ddc0ae97ec208ee96ac0c67080421385e9b24b/assets/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/Mossworm/unreal-hub/86ddc0ae97ec208ee96ac0c67080421385e9b24b/docs/screenshots/hero.png"
 }

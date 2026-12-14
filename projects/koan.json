@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/radiosilence/koan",
-  "icon": "https://raw.githubusercontent.com/radiosilence/koan/main/crates/koan-gui/packaging/AppIcon.svg",
-  "screenshot": "https://raw.githubusercontent.com/radiosilence/koan/main/site/public/screens/gui-albums.webp"
+  "icon": "https://raw.githubusercontent.com/radiosilence/koan/fee759bc4f4d2feb0b543f2aa9accb3fa4b67c63/crates/koan-gui/packaging/AppIcon.svg",
+  "screenshot": "https://raw.githubusercontent.com/radiosilence/koan/fee759bc4f4d2feb0b543f2aa9accb3fa4b67c63/site/public/screens/gui-albums.webp"
 }

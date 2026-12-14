@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files", "Remote Access", "Terminals"],
   "repo_url": "https://github.com/your-moon/tern",
-  "icon": "https://raw.githubusercontent.com/your-moon/tern/main/packaging/linux/tern.png",
-  "screenshot": "https://raw.githubusercontent.com/your-moon/tern/main/docs/screenshots/connections.jpg"
+  "icon": "https://raw.githubusercontent.com/your-moon/tern/9377203dc4ff2aa4a222cb3e35110b773eddd2a4/packaging/linux/tern.png",
+  "screenshot": "https://raw.githubusercontent.com/your-moon/tern/9377203dc4ff2aa4a222cb3e35110b773eddd2a4/docs/screenshots/connections.jpg"
 }

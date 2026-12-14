@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/AungMyoKyaw/motaa-desktop",
-  "icon": "https://raw.githubusercontent.com/AungMyoKyaw/motaa-desktop/master/assets/app-icon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/AungMyoKyaw/motaa-desktop/master/docs/screenshots/01-rasi-chart.png"
+  "icon": "https://raw.githubusercontent.com/AungMyoKyaw/motaa-desktop/deb565f5b178263190e9176314cdbb17a038aeda/assets/app-icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/AungMyoKyaw/motaa-desktop/deb565f5b178263190e9176314cdbb17a038aeda/docs/screenshots/01-rasi-chart.png"
 }

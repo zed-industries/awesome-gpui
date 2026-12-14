@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/sonorahq/sonora",
-  "icon": "https://raw.githubusercontent.com/sonorahq/sonora/main/assets/linux/icons/hicolor/256x256/apps/sonora.png",
-  "screenshot": "https://raw.githubusercontent.com/sonorahq/sonora/main/.github/screenshots/now-playing.png"
+  "icon": "https://raw.githubusercontent.com/sonorahq/sonora/808b18e61a418fafd3f2ba190368eb247ed5e1c7/assets/linux/icons/hicolor/256x256/apps/sonora.png",
+  "screenshot": "https://raw.githubusercontent.com/sonorahq/sonora/808b18e61a418fafd3f2ba190368eb247ed5e1c7/.github/screenshots/now-playing.png"
 }

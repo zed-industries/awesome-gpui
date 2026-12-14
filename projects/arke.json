@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/Koimsurai/Arke",
-  "icon": "https://raw.githubusercontent.com/Koimsurai/Arke/main/crates/app/assets/brand/arke.svg",
-  "screenshot": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero-dark.webp"
+  "icon": "https://raw.githubusercontent.com/Koimsurai/Arke/b7254b96c246b9927871c9611f3a24505cf2d61f/crates/app/assets/brand/arke.svg",
+  "screenshot": "https://raw.githubusercontent.com/Koimsurai/Arke/b7254b96c246b9927871c9611f3a24505cf2d61f/.github/assets/hero-dark.webp"
 }

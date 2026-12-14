@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Version Control"],
   "repo_url": "https://github.com/jondot/hi5",
-  "icon": "https://raw.githubusercontent.com/jondot/hi5/main/assets/hi5-1024.png",
-  "screenshot": "https://raw.githubusercontent.com/jondot/hi5/main/docs/screenshots/inbox.png"
+  "icon": "https://raw.githubusercontent.com/jondot/hi5/221be74d15528809dbd312675c6ad371ce9aef74/assets/hi5-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/jondot/hi5/221be74d15528809dbd312675c6ad371ce9aef74/docs/screenshots/inbox.png"
 }

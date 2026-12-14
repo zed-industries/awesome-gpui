@@ -5,6 +5,6 @@
   "tags": ["AI", "Terminals"],
   "repo_url": "https://github.com/nowledge-co/con-terminal",
   "website_url": "https://con.nowledge.co",
-  "icon": "https://raw.githubusercontent.com/nowledge-co/con-terminal/main/crates/con-remote/web/icon-192.png",
+  "icon": "https://raw.githubusercontent.com/nowledge-co/con-terminal/7b7ef3380c66cfe4a5711a9ff82702a8a877529e/crates/con-remote/web/icon-192.png",
   "screenshot": "https://github.com/user-attachments/assets/389898d6-56bf-46aa-9279-65e59a57ed23"
 }

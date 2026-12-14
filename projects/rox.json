@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/zealsprince/rox",
-  "icon": "https://raw.githubusercontent.com/zealsprince/rox/main/crates/rox/assets/app/rox.png",
-  "screenshot": "https://raw.githubusercontent.com/zealsprince/rox/main/docs/0S-screenshots/Preview_Dark.png"
+  "icon": "https://raw.githubusercontent.com/zealsprince/rox/7ca28f2d139e8d86130c9d51659b936dee983958/crates/rox/assets/app/rox.png",
+  "screenshot": "https://raw.githubusercontent.com/zealsprince/rox/7ca28f2d139e8d86130c9d51659b936dee983958/docs/0S-screenshots/Preview_Dark.png"
 }

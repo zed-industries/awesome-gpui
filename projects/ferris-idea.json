@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools", "Text Editors"],
   "repo_url": "https://github.com/DamienDrash/ferris-idea",
-  "icon": "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/packaging/icons/linux/hicolor/scalable/apps/ferris-idea.svg",
-  "screenshot": "https://raw.githubusercontent.com/DamienDrash/ferris-idea/main/docs/images/shot-1-hero-dark.png"
+  "icon": "https://raw.githubusercontent.com/DamienDrash/ferris-idea/37843f0e61b9a526be5039a6ddf58f16e202b0b3/packaging/icons/linux/hicolor/scalable/apps/ferris-idea.svg",
+  "screenshot": "https://raw.githubusercontent.com/DamienDrash/ferris-idea/37843f0e61b9a526be5039a6ddf58f16e202b0b3/docs/images/shot-1-hero-dark.png"
 }

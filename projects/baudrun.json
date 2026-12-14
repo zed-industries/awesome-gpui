@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Terminals"],
   "repo_url": "https://github.com/packetThrower/Baudrun",
-  "icon": "https://raw.githubusercontent.com/packetThrower/Baudrun/main/build/appicon.png",
-  "screenshot": "https://raw.githubusercontent.com/packetThrower/Baudrun/main/docs-next/public/screenshots/macos-dark-baudrun.png"
+  "icon": "https://raw.githubusercontent.com/packetThrower/Baudrun/026e1fc0ccdcd558a04a1b5ad00263adc47324de/build/appicon.png",
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/Baudrun/026e1fc0ccdcd558a04a1b5ad00263adc47324de/docs-next/public/screenshots/macos-dark-baudrun.png"
 }

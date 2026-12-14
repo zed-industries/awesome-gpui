@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/pruven/saiki",
-  "icon": "https://raw.githubusercontent.com/pruven/saiki/main/pkgbuild/saiki.svg",
-  "screenshot": "https://raw.githubusercontent.com/pruven/saiki/main/preview.png"
+  "icon": "https://raw.githubusercontent.com/pruven/saiki/c749ec18d362c46e68d629407f4d5d294e169f52/pkgbuild/saiki.svg",
+  "screenshot": "https://raw.githubusercontent.com/pruven/saiki/c749ec18d362c46e68d629407f4d5d294e169f52/preview.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://github.com/l0ng-ai/tty7",
-  "icon": "https://raw.githubusercontent.com/l0ng-ai/tty7/main/assets/app-icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/l0ng-ai/tty7/main/docs/images/agents-overview.webp"
+  "icon": "https://raw.githubusercontent.com/l0ng-ai/tty7/07062604bac7028f546d99890a5c10e3bc8deb55/assets/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/l0ng-ai/tty7/07062604bac7028f546d99890a5c10e3bc8deb55/docs/images/agents-overview.webp"
 }

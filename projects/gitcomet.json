@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Version Control"],
   "repo_url": "https://github.com/Auto-Explore/GitComet",
-  "icon": "https://raw.githubusercontent.com/Auto-Explore/GitComet/main/assets/gitcomet_logo.svg",
-  "screenshot": "https://raw.githubusercontent.com/Auto-Explore/GitComet/dev/assets/gitcomet-demo-thumbnail.png"
+  "icon": "https://raw.githubusercontent.com/Auto-Explore/GitComet/2a99519d75fa6a31a80d7b6379ff48a4f5481ed1/assets/gitcomet_logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/Auto-Explore/GitComet/c46854ee2912de7c22da91310b907a5ad7c1d95c/assets/gitcomet-demo-thumbnail.png"
 }

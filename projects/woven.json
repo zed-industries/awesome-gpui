@@ -5,6 +5,6 @@
   "tags": ["AI", "Browsers"],
   "repo_url": "https://github.com/tielemans-dev/woven",
   "website_url": "https://wovenbrowser.com",
-  "icon": "https://raw.githubusercontent.com/tielemans-dev/woven/main/app/platform/windows/package/Assets/Square150x150Logo.png",
-  "screenshot": "https://raw.githubusercontent.com/tielemans-dev/woven/main/docs/images/woven.webp"
+  "icon": "https://raw.githubusercontent.com/tielemans-dev/woven/c79f9c51997a4387126c8b343dcff9bf3c7475ee/app/platform/windows/package/Assets/Square150x150Logo.png",
+  "screenshot": "https://raw.githubusercontent.com/tielemans-dev/woven/c79f9c51997a4387126c8b343dcff9bf3c7475ee/docs/images/woven.webp"
 }

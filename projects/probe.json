@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["APIs"],
   "repo_url": "https://github.com/crizant/probe",
-  "icon": "https://raw.githubusercontent.com/crizant/probe/refs/heads/main/docs/assets/probe-app-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/crizant/probe/main/docs/assets/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/crizant/probe/c75b52e7af2a90c3f3df78864d502bc2654482f1/docs/assets/probe-app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/crizant/probe/c75b52e7af2a90c3f3df78864d502bc2654482f1/docs/assets/screenshot.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Developer Tools", "Infrastructure"],
   "repo_url": "https://github.com/aprofetb/tailpane",
-  "icon": "https://raw.githubusercontent.com/aprofetb/tailpane/main/crates/tailpane/assets/tailpane.png",
-  "screenshot": "https://raw.githubusercontent.com/aprofetb/tailpane/main/docs/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/aprofetb/tailpane/35833c2de44f7e504e683a5d3d30f75efeda515f/crates/tailpane/assets/tailpane.png",
+  "screenshot": "https://raw.githubusercontent.com/aprofetb/tailpane/35833c2de44f7e504e683a5d3d30f75efeda515f/docs/screenshot.png"
 }

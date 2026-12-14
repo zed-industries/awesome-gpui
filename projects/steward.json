@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/iFence/steward",
-  "icon": "https://raw.githubusercontent.com/iFence/steward/master/assets/steward.png",
-  "screenshot": "https://raw.githubusercontent.com/iFence/steward/master/assets/steward-screenshot.png"
+  "icon": "https://raw.githubusercontent.com/iFence/steward/80f89ae28dcfdb27c626915b43a5b99d0d4516d4/assets/steward.png",
+  "screenshot": "https://raw.githubusercontent.com/iFence/steward/80f89ae28dcfdb27c626915b43a5b99d0d4516d4/assets/steward-screenshot.png"
 }

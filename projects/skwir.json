@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/skwir-org/skwir",
-  "icon": "https://raw.githubusercontent.com/skwir-org/skwir/main/crates/ui/assets/org.skwir.skwir.svg",
-  "screenshot": "https://raw.githubusercontent.com/skwir-org/skwir/main/docs/images/screenshot-dark.png"
+  "icon": "https://raw.githubusercontent.com/skwir-org/skwir/b2a3e0689f1262cebfaa3d9295c7e36cf4749a87/crates/ui/assets/org.skwir.skwir.svg",
+  "screenshot": "https://raw.githubusercontent.com/skwir-org/skwir/b2a3e0689f1262cebfaa3d9295c7e36cf4749a87/docs/images/screenshot-dark.png"
 }

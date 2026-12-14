@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/DFanso/starlink-tray",
-  "icon": "https://raw.githubusercontent.com/DFanso/starlink-tray/main/assets/starlink-48.png",
-  "screenshot": "https://raw.githubusercontent.com/DFanso/starlink-tray/main/docs/dashboard-overview.png"
+  "icon": "https://raw.githubusercontent.com/DFanso/starlink-tray/9a7adfe3ae09536e377e1ad085d4b4ec1456712a/assets/starlink-48.png",
+  "screenshot": "https://raw.githubusercontent.com/DFanso/starlink-tray/9a7adfe3ae09536e377e1ad085d4b4ec1456712a/docs/dashboard-overview.png"
 }

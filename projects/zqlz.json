@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data"],
   "repo_url": "https://github.com/samurmaykrr/zqlz",
-  "icon": "https://raw.githubusercontent.com/samurmaykrr/zqlz/main/crates/zqlz-app/resources/app-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/samurmaykrr/zqlz/main/ss.png"
+  "icon": "https://raw.githubusercontent.com/samurmaykrr/zqlz/7348d78837535ebe6f6dd41725b7ceb6578fbb67/crates/zqlz-app/resources/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/samurmaykrr/zqlz/7348d78837535ebe6f6dd41725b7ceb6578fbb67/ss.png"
 }

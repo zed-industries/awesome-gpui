@@ -5,6 +5,6 @@
   "tags": ["AI", "Developer Tools", "Terminals"],
   "repo_url": "https://github.com/sheprd-labs/sheprd",
   "website_url": "https://sheprd.org",
-  "icon": "https://raw.githubusercontent.com/sheprd-labs/sheprd/main/assets/icons/sheprd-icon-square.png",
-  "screenshot": "https://raw.githubusercontent.com/sheprd-labs/sheprd/main/docs/screenshots/workspaces.png"
+  "icon": "https://raw.githubusercontent.com/sheprd-labs/sheprd/b1c827ac24e645203d378b3216d58df209c5ce96/assets/icons/sheprd-icon-square.png",
+  "screenshot": "https://raw.githubusercontent.com/sheprd-labs/sheprd/b1c827ac24e645203d378b3216d58df209c5ce96/docs/screenshots/workspaces.png"
 }

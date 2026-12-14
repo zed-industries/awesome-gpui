@@ -5,6 +5,6 @@
   "tags": ["Design", "Media"],
   "repo_url": "https://github.com/photrez/photrez",
   "website_url": "https://photrez.github.io/",
-  "icon": "https://raw.githubusercontent.com/photrez/photrez/main/crates/photrez/assets/icons/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/photrez/photrez/main/media/layers.png"
+  "icon": "https://raw.githubusercontent.com/photrez/photrez/f02fba57c64068df5db0f63bba0891807a34b076/crates/photrez/assets/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/photrez/photrez/f02fba57c64068df5db0f63bba0891807a34b076/media/layers.png"
 }

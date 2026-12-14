@@ -3,6 +3,6 @@
   "description": "shadcn/ui-style components for GPUI that you copy into your app with `cargo hyuskui add`, including charts, a data table and blocks, with live WebAssembly previews at [ui.hyuskui.com](https://ui.hyuskui.com).",
   "category": "Libraries",
   "repo_url": "https://github.com/hyuskui/ui",
-  "icon": "https://raw.githubusercontent.com/hyuskui/ui/main/brand/hyuskui-icon-512.png",
-  "screenshot": "https://raw.githubusercontent.com/hyuskui/ui/main/apps/www/public/opengraph-image.png"
+  "icon": "https://raw.githubusercontent.com/hyuskui/ui/79b0e67c85e69a3e466e9f8fc3f0e2205eb5d2e0/brand/hyuskui-icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/hyuskui/ui/79b0e67c85e69a3e466e9f8fc3f0e2205eb5d2e0/apps/www/public/opengraph-image.png"
 }

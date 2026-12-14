@@ -3,5 +3,5 @@
   "description": "A native port of the HeroUI v3 design system to GPUI, with every documented component plus desktop extensions like virtual lists, tree views, and command palettes.",
   "category": "Libraries",
   "repo_url": "https://github.com/Porabuild/HeroGPUI",
-  "screenshot": "https://raw.githubusercontent.com/Porabuild/HeroGPUI/master/.shots/allcomponents-v3.png"
+  "screenshot": "https://raw.githubusercontent.com/Porabuild/HeroGPUI/7e26c2bc7302763f14ea0871278990ea42a49f26/.shots/allcomponents-v3.png"
 }

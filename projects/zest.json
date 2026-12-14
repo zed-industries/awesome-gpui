@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["APIs"],
   "repo_url": "https://github.com/dungmv/zest",
-  "icon": "https://raw.githubusercontent.com/dungmv/zest/main/crates/app/resources/app_icon_256.png",
-  "screenshot": "https://raw.githubusercontent.com/dungmv/zest/main/assets/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/dungmv/zest/50b7e65e514f7a1cfe8186abf6ac942012c25b86/crates/app/resources/app_icon_256.png",
+  "screenshot": "https://raw.githubusercontent.com/dungmv/zest/50b7e65e514f7a1cfe8186abf6ac942012c25b86/assets/screenshot.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data"],
   "repo_url": "https://github.com/modernrelay/omnigraph-studio",
-  "icon": "https://avatars.githubusercontent.com/u/206314331",
-  "screenshot": "https://raw.githubusercontent.com/ModernRelay/omnigraph-studio/main/docs/images/demo-poster.png"
+  "icon": "https://raw.githubusercontent.com/ModernRelay/omnigraph-studio/45bbf511ab780667d6432ac010bcf2855bbd5461/resources/icon/icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/ModernRelay/omnigraph-studio/45bbf511ab780667d6432ac010bcf2855bbd5461/docs/images/demo-poster.png"
 }

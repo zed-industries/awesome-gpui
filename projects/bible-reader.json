@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Reading"],
   "repo_url": "https://github.com/bryaneaton13/bible-reader-desktop",
-  "icon": "https://raw.githubusercontent.com/bryaneaton13/bible-reader-desktop/main/assets/AppIcon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/bryaneaton13/bible-reader-desktop/main/docs/screenshots/reader-light.png"
+  "icon": "https://raw.githubusercontent.com/bryaneaton13/bible-reader-desktop/482b605432744dee62e2abb7c9bb948f59a3182f/assets/AppIcon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/bryaneaton13/bible-reader-desktop/482b605432744dee62e2abb7c9bb948f59a3182f/docs/screenshots/reader-light.png"
 }

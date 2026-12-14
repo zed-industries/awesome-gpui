@@ -5,6 +5,6 @@
   "tags": ["Media"],
   "repo_url": "https://github.com/ispikers/plaivo",
   "website_url": "https://plaivo.app",
-  "icon": "https://raw.githubusercontent.com/ispikers/plaivo/main/resources/app.ico",
-  "screenshot": "https://raw.githubusercontent.com/ispikers/plaivo/main/workers/site/public/shots/desktop-home.webp"
+  "icon": "https://raw.githubusercontent.com/ispikers/plaivo/5a0c7dd1580a515ed41d6ce92f375323147a9065/resources/app.ico",
+  "screenshot": "https://raw.githubusercontent.com/ispikers/plaivo/5a0c7dd1580a515ed41d6ce92f375323147a9065/workers/site/public/shots/desktop-home.webp"
 }

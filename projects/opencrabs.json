@@ -5,6 +5,6 @@
   "tags": ["AI"],
   "repo_url": "https://github.com/opencrabs/opencrabs",
   "website_url": "https://opencrabs.com/",
-  "icon": "https://raw.githubusercontent.com/opencrabs/opencrabs/main/src/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/opencrabs/opencrabs/main/src/assets/split-panes.png"
+  "icon": "https://raw.githubusercontent.com/opencrabs/opencrabs/32fd1c6df7c178a6e857b49db5392e19317f891c/src/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/opencrabs/opencrabs/32fd1c6df7c178a6e857b49db5392e19317f891c/src/assets/split-panes.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Design"],
   "repo_url": "https://github.com/cradiy/rovar",
-  "icon": "https://raw.githubusercontent.com/cradiy/rovar/main/assets/rovar-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/cradiy/rovar/main/docs/screenshots/analytics.png"
+  "icon": "https://raw.githubusercontent.com/cradiy/rovar/3b4cd01ace376adf120ece3222eedf3171328edc/assets/rovar-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/cradiy/rovar/3b4cd01ace376adf120ece3222eedf3171328edc/docs/screenshots/analytics.png"
 }

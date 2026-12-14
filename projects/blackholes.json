@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools", "Terminals"],
   "repo_url": "https://github.com/andygeek/blackholes",
-  "icon": "https://raw.githubusercontent.com/andygeek/blackholes/main/assets/app-logo-transparent.png",
-  "screenshot": "https://raw.githubusercontent.com/andygeek/blackholes/main/docs/media/task-sessions.webp"
+  "icon": "https://raw.githubusercontent.com/andygeek/blackholes/437f4beb46ca1bf44582dea3ba279d2ade1016ee/assets/app-logo-transparent.png",
+  "screenshot": "https://raw.githubusercontent.com/andygeek/blackholes/437f4beb46ca1bf44582dea3ba279d2ade1016ee/docs/media/task-sessions.webp"
 }

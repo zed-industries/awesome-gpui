@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Design", "Developer Tools"],
   "repo_url": "https://github.com/ozanvos/monoprint",
-  "icon": "https://raw.githubusercontent.com/ozanvos/monoprint/main/website/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/ozanvos/monoprint/main/docs/images/hero.png"
+  "icon": "https://raw.githubusercontent.com/ozanvos/monoprint/2d975bf3cc5d83433d4d1ed0e12e77ea8a07ec93/website/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ozanvos/monoprint/2d975bf3cc5d83433d4d1ed0e12e77ea8a07ec93/docs/images/hero.png"
 }

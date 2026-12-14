@@ -5,6 +5,6 @@
   "tags": ["Browsers"],
   "repo_url": "https://github.com/ardia-browser/ardia",
   "website_url": "https://ardia.dev",
-  "icon": "https://raw.githubusercontent.com/ardia-browser/ardia/main/apps/site/src/assets/app-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/ardia-browser/ardia/main/apps/site/src/assets/shots/window.webp"
+  "icon": "https://raw.githubusercontent.com/ardia-browser/ardia/f4accf28d016ef3ce30f98fe58685769ca35c196/apps/site/src/assets/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ardia-browser/ardia/f4accf28d016ef3ce30f98fe58685769ca35c196/apps/site/src/assets/shots/window.webp"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Developer Tools"],
   "repo_url": "https://github.com/kakilangit/matcha",
-  "icon": "https://raw.githubusercontent.com/kakilangit/matcha/main/assets/icons/matcha-256.png",
-  "screenshot": "https://raw.githubusercontent.com/kakilangit/static/refs/heads/main/matcha/matcha_screenshot.png"
+  "icon": "https://raw.githubusercontent.com/kakilangit/matcha/de69f038207fa9de3f696b33c71e8c6f89a09356/assets/icons/matcha-256.png",
+  "screenshot": "https://raw.githubusercontent.com/kakilangit/static/0fc8aa1c0ce804572c26de2fba5424ff677d0710/matcha/matcha_screenshot.png"
 }

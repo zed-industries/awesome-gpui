@@ -4,5 +4,5 @@
   "category": "Apps",
   "tags": ["Productivity", "Writing"],
   "repo_url": "https://github.com/LeadcodeDev/remindr",
-  "icon": "https://raw.githubusercontent.com/LeadcodeDev/remindr/main/crates/gpui/assets/icons/remindr1024x1024@2x.png"
+  "icon": "https://raw.githubusercontent.com/LeadcodeDev/remindr/79fa9c1b793f6afd64cadc273ff137b60101937e/crates/gpui/assets/icons/remindr1024x1024@2x.png"
 }

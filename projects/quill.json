@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Communication"],
   "repo_url": "https://github.com/shinycake/quill",
-  "icon": "https://raw.githubusercontent.com/shinycake/quill/main/site/img/icon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/shinycake/quill/main/site/img/shot-chat-dark.webp"
+  "icon": "https://raw.githubusercontent.com/shinycake/quill/65ae6e1e6e43abdb72a8759d25dcb79e78462b1e/site/img/icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/shinycake/quill/65ae6e1e6e43abdb72a8759d25dcb79e78462b1e/site/img/shot-chat-dark.webp"
 }

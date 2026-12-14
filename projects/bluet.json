@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/suryavamsi6/bluet",
-  "icon": "https://raw.githubusercontent.com/suryavamsi6/bluet/main/packaging/linux/dev.bluet.manager.svg",
-  "screenshot": "https://raw.githubusercontent.com/suryavamsi6/bluet/main/docs/screenshots/main-window.png"
+  "icon": "https://raw.githubusercontent.com/suryavamsi6/bluet/0ce8440851da32a01818779809f002322fae620a/packaging/linux/dev.bluet.manager.svg",
+  "screenshot": "https://raw.githubusercontent.com/suryavamsi6/bluet/0ce8440851da32a01818779809f002322fae620a/docs/screenshots/main-window.png"
 }

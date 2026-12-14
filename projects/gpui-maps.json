@@ -3,6 +3,6 @@
   "description": "A native vector-map engine for GPUI: MapLibre styles, PMTiles, a globe, 3D buildings and data overlays, drawn on the GPU.",
   "category": "Libraries",
   "repo_url": "https://github.com/swatmobility/gpui-maps",
-  "icon": "https://raw.githubusercontent.com/swatmobility/gpui-maps/master/site/favicon.svg",
-  "screenshot": "https://raw.githubusercontent.com/swatmobility/gpui-maps/master/site/img/web-demo.webp"
+  "icon": "https://raw.githubusercontent.com/swatmobility/gpui-maps/e31a95c1aad97b4db30bda2f6f3516deedf17b14/site/favicon.svg",
+  "screenshot": "https://raw.githubusercontent.com/swatmobility/gpui-maps/e31a95c1aad97b4db30bda2f6f3516deedf17b14/site/img/web-demo.webp"
 }

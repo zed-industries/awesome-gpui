@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files", "Productivity"],
   "repo_url": "https://github.com/ipavlin98/traydex",
-  "icon": "https://raw.githubusercontent.com/ipavlin98/traydex/main/assets/traydex.png",
-  "screenshot": "https://raw.githubusercontent.com/ipavlin98/traydex/main/e2e/baselines/win19045-120dpi-light/grid-dark-en.png"
+  "icon": "https://raw.githubusercontent.com/ipavlin98/traydex/a4919ff9bef258adbd13162b83fccb98058aa9fe/assets/traydex.png",
+  "screenshot": "https://raw.githubusercontent.com/ipavlin98/traydex/a4919ff9bef258adbd13162b83fccb98058aa9fe/e2e/baselines/win19045-120dpi-light/grid-dark-en.png"
 }

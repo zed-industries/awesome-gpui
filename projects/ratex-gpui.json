@@ -3,5 +3,5 @@
   "description": "A LaTeX math renderer and a structural, MathQuill-style formula editor for GPUI, built on the RaTeX engine.",
   "category": "Libraries",
   "repo_url": "https://github.com/packetThrower/ratex-gpui",
-  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/main/docs/public/screenshots/zorite-math-dark.png"
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/54f10e2684e8a1673ee6741e00f15bbc6b5742a0/docs/public/screenshots/zorite-math-dark.png"
 }

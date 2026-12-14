@@ -3,5 +3,5 @@
   "description": "React bindings for building native GPU-accelerated GPUI desktop applications without Electron.",
   "category": "Libraries",
   "repo_url": "https://github.com/remorses/gpuix",
-  "screenshot": "https://raw.githubusercontent.com/remorses/gpuix/main/docs/images/mail-app.jpg"
+  "screenshot": "https://raw.githubusercontent.com/remorses/gpuix/162e372e02dd6f3c4cd1a261de7762f72107c704/docs/images/mail-app.jpg"
 }

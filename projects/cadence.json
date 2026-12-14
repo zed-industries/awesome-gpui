@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/infomiho/cadence",
-  "icon": "https://raw.githubusercontent.com/infomiho/cadence/main/assets/AppIcon.svg",
-  "screenshot": "https://raw.githubusercontent.com/infomiho/cadence/main/assets/cadence.webp"
+  "icon": "https://raw.githubusercontent.com/infomiho/cadence/45bd42ac1cfaf58d4dbf8d4365907610d9e045c2/assets/AppIcon.svg",
+  "screenshot": "https://raw.githubusercontent.com/infomiho/cadence/45bd42ac1cfaf58d4dbf8d4365907610d9e045c2/assets/cadence.webp"
 }

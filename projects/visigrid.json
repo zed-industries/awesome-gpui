@@ -5,6 +5,6 @@
   "tags": ["Data", "Productivity"],
   "repo_url": "https://github.com/VisiGrid/VisiGrid",
   "website_url": "https://visigrid.app/",
-  "icon": "https://raw.githubusercontent.com/VisiGrid/VisiGrid/main/gpui-app/assets/AppIcon.iconset/icon_512x512.png",
-  "screenshot": "https://raw.githubusercontent.com/VisiGrid/VisiGrid/main/assets/readme/src/shot-hero.png"
+  "icon": "https://raw.githubusercontent.com/VisiGrid/VisiGrid/01cdb62454d49d2ea8aa2ece950f4ebe6f9c4d84/gpui-app/assets/AppIcon.iconset/icon_512x512.png",
+  "screenshot": "https://raw.githubusercontent.com/VisiGrid/VisiGrid/01cdb62454d49d2ea8aa2ece950f4ebe6f9c4d84/assets/readme/src/shot-hero.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files", "Remote Access", "Terminals"],
   "repo_url": "https://github.com/qfdk/sshl",
-  "icon": "https://raw.githubusercontent.com/qfdk/sshl/main/assets/icons/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/qfdk/sshl/main/docs/screenshots/terminal.png"
+  "icon": "https://raw.githubusercontent.com/qfdk/sshl/7547704cca1ab8905da78a7e55671818a6a542e3/assets/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/qfdk/sshl/7547704cca1ab8905da78a7e55671818a6a542e3/docs/screenshots/terminal.png"
 }

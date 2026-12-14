@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://github.com/AnalyseDeCircuit/oxideterm",
-  "icon": "https://raw.githubusercontent.com/AnalyseDeCircuit/oxideterm/main/crates/oxideterm-gpui-app/resources/icons/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/AnalyseDeCircuit/oxideterm/HEAD/docs/screenshots/mixed-workspace.png"
+  "icon": "https://raw.githubusercontent.com/AnalyseDeCircuit/oxideterm/677c6555f97962d34392ec0654f5003e6884ad3a/crates/oxideterm-gpui-app/resources/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/AnalyseDeCircuit/oxideterm/677c6555f97962d34392ec0654f5003e6884ad3a/docs/screenshots/mixed-workspace.png"
 }

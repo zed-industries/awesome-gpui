@@ -3,5 +3,5 @@
   "description": "a high level plotting library 100% in rust inspired by [plotly express](https://plotly.com/python/plotly-express/) and using d3rs.",
   "category": "Libraries",
   "repo_url": "https://github.com/pierreaubert/gpui-toolkit/tree/main/crates/gpui-px",
-  "screenshot": "https://raw.githubusercontent.com/pierreaubert/gpui-toolkit/main/qa/visual/wasm/baselines/px-heatmap.png"
+  "screenshot": "https://raw.githubusercontent.com/pierreaubert/gpui-toolkit/a2831b8cab29059415798b297578ebef9463d5df/qa/visual/wasm/baselines/px-heatmap.png"
 }

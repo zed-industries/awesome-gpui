@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Design"],
   "repo_url": "https://github.com/arximus88/slicenv",
-  "icon": "https://raw.githubusercontent.com/arximus88/slicenv/main/crates/app/assets/app/slicenv.svg",
-  "screenshot": "https://raw.githubusercontent.com/arximus88/slicenv/main/packaging/screenshots/02-prepare.png"
+  "icon": "https://raw.githubusercontent.com/arximus88/slicenv/23d6a905db9ec4faf8e29fec5965c50d9f3703ed/crates/app/assets/app/slicenv.svg",
+  "screenshot": "https://raw.githubusercontent.com/arximus88/slicenv/23d6a905db9ec4faf8e29fec5965c50d9f3703ed/packaging/screenshots/02-prepare.png"
 }

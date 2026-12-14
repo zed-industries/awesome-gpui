@@ -5,6 +5,6 @@
   "tags": ["Terminals"],
   "repo_url": "https://github.com/pwittchen/nox",
   "website_url": "https://noxterminal.app/",
-  "icon": "https://raw.githubusercontent.com/pwittchen/nox/master/logo.png",
-  "screenshot": "https://raw.githubusercontent.com/pwittchen/nox/master/promo/screenshots/hero.png"
+  "icon": "https://raw.githubusercontent.com/pwittchen/nox/f843a9f063c19c3ada1f962e198680556ad5ad7a/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/pwittchen/nox/f843a9f063c19c3ada1f962e198680556ad5ad7a/promo/screenshots/hero.png"
 }

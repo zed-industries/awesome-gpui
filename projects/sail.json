@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Developer Tools", "Infrastructure"],
   "repo_url": "https://github.com/elsescape/sail",
-  "icon": "https://raw.githubusercontent.com/elsescape/sail/main/assets/macos/icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/elsescape/sail/main/docs/images/pods.png"
+  "icon": "https://raw.githubusercontent.com/elsescape/sail/932d75a202cb3ef99a116f54ed055ee6560e3681/assets/macos/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/elsescape/sail/932d75a202cb3ef99a116f54ed055ee6560e3681/docs/images/pods.png"
 }

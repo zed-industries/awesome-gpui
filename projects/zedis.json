@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data"],
   "repo_url": "https://github.com/vicanso/zedis",
-  "icon": "https://raw.githubusercontent.com/vicanso/zedis/main/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/vicanso/zedis/main/docs/images/key-browser.png"
+  "icon": "https://raw.githubusercontent.com/vicanso/zedis/6e4049ab534d3032ec5eebf46175e04a74bb5506/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/vicanso/zedis/6e4049ab534d3032ec5eebf46175e04a74bb5506/docs/images/key-browser.png"
 }

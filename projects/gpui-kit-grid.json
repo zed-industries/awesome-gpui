@@ -3,6 +3,6 @@
   "description": "A live data grid for gpui-kit: rows updated by key from any thread, change highlight, and background sorting, filtering, grouping and trees.",
   "category": "Libraries",
   "repo_url": "https://github.com/GigLaboCom/gpui-kit-grid",
-  "icon": "https://raw.githubusercontent.com/GigLaboCom/gpui-kit-grid/main/site/public/favicon.svg",
-  "screenshot": "https://raw.githubusercontent.com/GigLaboCom/gpui-kit-grid/main/site/public/posters/quotes.webp"
+  "icon": "https://raw.githubusercontent.com/GigLaboCom/gpui-kit-grid/f3e1d660810d5d3a5b1fc46df17987ebfcf5ee0c/site/public/favicon.svg",
+  "screenshot": "https://raw.githubusercontent.com/GigLaboCom/gpui-kit-grid/f3e1d660810d5d3a5b1fc46df17987ebfcf5ee0c/site/public/posters/quotes.webp"
 }

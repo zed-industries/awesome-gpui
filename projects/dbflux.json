@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data"],
   "repo_url": "https://github.com/0xErwin1/dbflux",
-  "icon": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/0xErwin1/dbflux/main/docs/images/editor/query-result-dark.webp"
+  "icon": "https://raw.githubusercontent.com/0xErwin1/dbflux/57af3158041a1a26bbd658ac8efd3ec2588823c2/resources/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/0xErwin1/dbflux/57af3158041a1a26bbd658ac8efd3ec2588823c2/docs/images/editor/query-result-dark.webp"
 }

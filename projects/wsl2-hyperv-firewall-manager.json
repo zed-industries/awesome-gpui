@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/ssut/WSL2-HyperV-Firewall-Manager",
-  "icon": "https://raw.githubusercontent.com/ssut/WSL2-HyperV-Firewall-Manager/main/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/ssut/WSL2-HyperV-Firewall-Manager/main/docs/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/ssut/WSL2-HyperV-Firewall-Manager/5bbf3eadc88539362b86f2a96cac72d5fb214662/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ssut/WSL2-HyperV-Firewall-Manager/5bbf3eadc88539362b86f2a96cac72d5fb214662/docs/screenshot.png"
 }

@@ -3,6 +3,6 @@
   "description": "Shadcn-styled GPUI components with theming and a CLI to copy editable Rust source into your app or use components as a crate.",
   "category": "Libraries",
   "repo_url": "https://github.com/karyalabs/gpuicn",
-  "icon": "https://raw.githubusercontent.com/karyalabs/gpuicn/main/web/public/brand/gpuicn-panels-transparent.png",
-  "screenshot": "https://raw.githubusercontent.com/karyalabs/gpuicn/main/docs/screenshots/v0.9.0/app-light.png"
+  "icon": "https://raw.githubusercontent.com/karyalabs/gpuicn/23295e8f9c50f096f741bdc98e5b25ad10891c12/web/public/brand/gpuicn-panels-transparent.png",
+  "screenshot": "https://raw.githubusercontent.com/karyalabs/gpuicn/23295e8f9c50f096f741bdc98e5b25ad10891c12/docs/screenshots/v0.9.0/app-light.png"
 }

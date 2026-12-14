@@ -5,6 +5,6 @@
   "tags": ["Developer Tools", "Writing"],
   "repo_url": "https://github.com/ldnddev/dd_siteforge",
   "website_url": "https://ldnddev.github.io/dd_siteforge/",
-  "icon": "https://raw.githubusercontent.com/ldnddev/dd_siteforge/master/assets/icons/png/512/dd_siteforge.png",
-  "screenshot": "https://raw.githubusercontent.com/ldnddev/dd_siteforge/master/docs/images/04-edit-form.png"
+  "icon": "https://raw.githubusercontent.com/ldnddev/dd_siteforge/5e2b4de6dbdd7a0fd9c584081abbfdd366bda8df/assets/icons/png/512/dd_siteforge.png",
+  "screenshot": "https://raw.githubusercontent.com/ldnddev/dd_siteforge/5e2b4de6dbdd7a0fd9c584081abbfdd366bda8df/docs/images/04-edit-form.png"
 }

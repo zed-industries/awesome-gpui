@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/Moltenship/kiri",
-  "icon": "https://raw.githubusercontent.com/Moltenship/kiri/main/src/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/Moltenship/kiri/main/docs/assets/editor.png"
+  "icon": "https://raw.githubusercontent.com/Moltenship/kiri/05adbf82277b78ff565d65425ffab09b35785625/src/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/Moltenship/kiri/05adbf82277b78ff565d65425ffab09b35785625/docs/assets/editor.png"
 }

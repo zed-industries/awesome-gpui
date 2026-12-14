@@ -3,6 +3,6 @@
   "description": "A practical app framework for GPUI providing React style macros for rust aiming for high DX speed, low boilerplate.",
   "category": "Libraries",
   "repo_url": "https://github.com/ppmpreetham/zopra",
-  "icon": "https://github.com/ppmpreetham/zopra/blob/main/readme/Zopra.svg?raw=true",
-  "screenshot": "https://raw.githubusercontent.com/ppmpreetham/zopra/main/readme/start_page.png"
+  "icon": "https://raw.githubusercontent.com/ppmpreetham/zopra/f20de26ef6f84c67584c2d491fe08ab3c52e02fa/readme/Zopra.svg",
+  "screenshot": "https://raw.githubusercontent.com/ppmpreetham/zopra/f20de26ef6f84c67584c2d491fe08ab3c52e02fa/readme/start_page.png"
 }
