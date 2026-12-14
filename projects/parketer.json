@@ -1,0 +1,10 @@
+{
+  "name": "Parketer",
+  "description": "A fast native viewer for Parquet files of any size: browse, filter and export tens of millions of rows to CSV, Excel or JSON with low memory use.",
+  "category": "Apps",
+  "tags": ["Data", "Developer Tools", "Files"],
+  "repo_url": "https://github.com/orenvadi/parketer",
+  "website_url": "https://orenvadi.github.io/parketer/",
+  "icon": "https://raw.githubusercontent.com/orenvadi/parketer/e34c36458006add557c89891b1f9831692447730/assets/icons/parketer-256.png",
+  "screenshot": "https://raw.githubusercontent.com/orenvadi/parketer/e34c36458006add557c89891b1f9831692447730/docs/images/10gb-file-overview.png"
+}
