@@ -1,35 +1,31 @@
 # Add your GPUI project
 
-Each project has its own JSON file in [`projects/`](projects/). If you're updating a listing, edit that file. If you're adding a project, copy [Zed's listing](projects/zed.json) and rename it after your project. Use lowercase letters, numbers, and hyphens, like `my-app.json`.
+Create a file in [`projects/`](projects/) named after your project, like `my-app.json`. Use lowercase letters and numbers, with single hyphens between words.
 
-Keep fields in this order, skipping any you don't need: `name`, `description`, `category`, `tags`, `repo_url`, `website_url`, `icon`, `screenshot`.
+Copy this example and keep the fields in the order shown. Omit unused fields instead of leaving them empty.
 
-Fill in your project's `name` and write a short `description` of what it does. For `category`, pick `Apps`, `Libraries`, `Tooling`, or `Resources`.
+```json
+{
+  "name": "My App",
+  "description": "A Markdown editor built with GPUI.",
+  "category": "Apps",
+  "tags": ["Text Editors", "Writing"],
+  "repo_url": "https://github.com/your-name/my-app",
+  "website_url": "https://example.com/"
+}
+```
 
-For `Apps`, include one to three distinct `tags` from the [schema](projects.schema.json). Match the casing in the schema and list tags alphabetically, for example `"tags": ["Developer Tools", "Text Editors"]`. Omit `tags` for all other categories.
-
-Use `Text Editors` for apps built around editing plain text, Markdown, or source code. An embedded editor alone doesn't qualify. Likewise, add `Terminals` if the app is a terminal, not just because it has a terminal panel.
-
-## Where can people find it?
-
-Include at least one of these links, or both if you have them:
-
-- `repo_url`: Where the code lives. If your project shares a repo with others, link to its folder.
-- `website_url`: Your project's homepage or the page you want people to visit.
-
-The project name links to the repo if you include one. Otherwise, it links to the website. We use the GitHub repo to look up stars and recent activity.
-
-Use `https://` for all links and leave out any fields you don't need.
+- **Category:** Choose `Apps`, `Libraries`, `Tooling`, or `Resources`.
+- **Tags:** Only `Apps` need `tags`. Pick 1–3 distinct [tags](projects.schema.json) that describe the app's main purpose. Match the capitalization shown and list them alphabetically. Omit `tags` for other categories.
+- **Links:** Include `repo_url`, `website_url`, or both. Use HTTPS and list each URL only once across the catalog. Hostname capitalization and trailing slashes don't make URLs distinct. In a shared repo, link to your project's folder.
 
 ## Optional images
 
-You can include an `icon` (a square logo) and a `screenshot` showing your project in use. Use either a public GitHub attachment or a raw image pinned to a full commit ID.
+After the links, add a square `icon`, a `screenshot`, or both in that order. Use a public GitHub attachment or a raw image pinned to a commit.
 
-**GitHub attachments:** Upload the image to an issue, PR, or comment in a public repository. Copy the `https://github.com/user-attachments/assets/<UUIDv4>` URL from the Markdown, not the comment link or the temporary download URL.
+**GitHub attachments:** Upload the image to an issue, pull request, or comment in a public repository. Copy the `https://github.com/user-attachments/assets/<UUIDv4>` URL from the Markdown, not the comment link or temporary download URL. The UUID must be lowercase.
 
-**Repository images:** On GitHub, open the image file, press `y` to select a permanent link, then copy the raw image URL. See [Zed's listing](projects/zed.json) for an example.
-
-Use one of these formats, replacing `SHA` with the full lowercase commit ID (40 hex characters, or 64 for GitLab SHA-256 repositories):
+**Raw images:** Use one of these formats. Replace `SHA` with the full lowercase commit ID (40 hexadecimal characters, or 64 for GitLab SHA-256 repositories). Branches, tags, and personal websites aren't accepted.
 
 ```text
 https://raw.githubusercontent.com/owner/repo/SHA/path/image.png
@@ -39,23 +35,12 @@ https://bitbucket.org/owner/repo/raw/SHA/path/image.png
 https://tangled.org/owner/repo/raw/SHA/path/image.png
 ```
 
-Use simple filenames without spaces, URL escapes, query strings or fragments. Branches, tags and personal websites aren't accepted. To update an image later, submit a new URL for review.
+File and folder names can contain only ASCII letters, digits, and `-`, `_`, `.`, `+`, `@`, `~`. No spaces, URL escapes, query strings, fragments, or empty, `.` or `..` path segments.
 
-The local build and PR checks validate image URL formats offline. They don't verify that the file exists or what it shows. To check the data without building the site, run `uv run scripts/validate_projects.py`.
+On GitHub, open the image file, press `y` to pin it to a commit, then copy the raw URL. See [Zed's listing](projects/zed.json) for examples.
 
-## Preview your listing
+## Before you submit
 
-From the root of this repo, run these commands with [uv](https://docs.astral.sh/uv/):
+Run `uv run scripts/validate_projects.py` from the repo root. Validation checks URL formats offline. Open the links and images directly or in the [local preview](site/README.md) to make sure they work.
 
-```sh
-uv run scripts/build_site.py
-uv run python -m http.server --bind 127.0.0.1 --directory dist 8000
-```
-
-Open the [local preview](http://127.0.0.1:8000/?category=) and search for your project. Check that the description looks right, the links work, and any images load. You won't see stars or activity in this preview, so you don't need a GitHub token.
-
-## Send us your change
-
-Open a pull request with just your project's JSON file. We update the [catalog](https://zed-industries.github.io/awesome-gpui/) twice a day, so it may take a few hours for your change to show up after we merge it.
-
-If your open PR still edits the old `projects.json`, you don't need to resolve the conflict yourself. A maintainer will move the entry into its own file during review.
+Open a pull request with just your project's JSON file.
