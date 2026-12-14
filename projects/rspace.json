@@ -1,0 +1,9 @@
+{
+  "name": "rspace",
+  "description": "A fast, native desktop app to manage and sync all your cloud storage. Powered by rclone.",
+  "category": "Apps",
+  "tags": ["Files", "Utilities"],
+  "repo_url": "https://github.com/viperadnan-git/rspace",
+  "icon": "https://raw.githubusercontent.com/viperadnan-git/rspace/e1b4aac7996706065e776bc0d1e493bddd660a7a/crates/app/resources/app-icon.png",
+  "screenshot": "https://github.com/user-attachments/assets/f8bb78fb-c618-42c3-ad50-4e3b9a50e16a"
+}
