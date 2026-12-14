@@ -1,0 +1,9 @@
+{
+  "name": "Maud",
+  "description": "A native, minimalist Markdown reader for the Linux desktop: it reloads as you write in your editor, and renders Mermaid diagrams, math, code highlighting and GitHub alerts.",
+  "category": "Apps",
+  "tags": ["Reading"],
+  "repo_url": "https://github.com/ikarius/maud",
+  "icon": "https://raw.githubusercontent.com/ikarius/maud/main/assets/icons/hicolor/256x256/apps/maud.png",
+  "screenshot": "https://raw.githubusercontent.com/ikarius/maud/main/docs/images/minimal.png"
+}
