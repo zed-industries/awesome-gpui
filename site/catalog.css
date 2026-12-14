@@ -161,7 +161,6 @@ kbd { border: 1px solid var(--line); padding: 0 .32rem; border-radius: .25rem; f
 @media (prefers-color-scheme: dark) {
   .media::after { background: linear-gradient(140deg, #0c142736, #080e2359); }
 }
-.card .media { content-visibility: auto; }
 .card .media .screenshot {
   position: absolute; max-width: 85%; max-height: 84%; width: auto; height: auto;
   border-radius: 1.55cqw; box-shadow: 0 1px 3px #0003, 0 3cqw 6cqw -1cqw #10142b66;
