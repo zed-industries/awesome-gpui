@@ -1,0 +1,9 @@
+{
+  "name": "Breve",
+  "description": "A free, open-source take on Droppy for Windows: a glass island at the top of the screen that holds files, shows what is playing, and keeps clipboard history.",
+  "category": "Apps",
+  "tags": ["Files", "Productivity", "Utilities"],
+  "repo_url": "https://github.com/Squidys-Tools/breve",
+  "icon": "https://raw.githubusercontent.com/Squidys-Tools/breve/5b96cedc1535496020b7bab05d432d98acc9c1eb/assets/app-icon/dark.png",
+  "screenshot": "https://raw.githubusercontent.com/Squidys-Tools/breve/5b96cedc1535496020b7bab05d432d98acc9c1eb/assets/screenshot.png"
+}
