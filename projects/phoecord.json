@@ -1,0 +1,7 @@
+{
+  "name": "PhoeCord",
+  "description": "Mod loader with Vencord-style plugins for Discord Phoenix, Discord's new native Rust/GPUI client, with a built-in MITM proxy.",
+  "category": "Tooling",
+  "repo_url": "https://github.com/Nanda070/phoecord",
+  "website_url": "https://phoecord.dev/"
+}
