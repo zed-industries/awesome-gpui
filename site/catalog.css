@@ -60,7 +60,10 @@ code, kbd, .count, #status, .stars, .activity { font-family: var(--mono); }
 header, #categories, #filters, .identity, .facts, .metadata, .project-links {
   display: flex; align-items: center; gap: .65rem;
 }
-header { padding: 1.875rem 0 1.25rem; }
+header { flex-wrap: wrap; padding: 1.875rem 0 1.25rem; }
+header p { flex-basis: 100%; color: var(--muted); font-size: .9rem; text-wrap: pretty; }
+header p a { color: var(--text); text-decoration: underline; }
+header p a:hover { color: var(--accent); }
 h1 {
   margin-right: auto; white-space: nowrap;
   font: 500 clamp(1.65rem, 2.5vw, 2.45rem)/1.1 var(--serif); letter-spacing: -.055em;
@@ -312,7 +315,7 @@ dialog::backdrop { background: #060a13aa; backdrop-filter: blur(5px); }
   #status { font-size: .72rem; }
 }
 @media (max-width: 38rem) {
-  header { flex-wrap: wrap; gap: .5rem; }
+  header { gap: .5rem; }
   h1 { font-size: 1.48rem; }
   .search { width: 100%; order: 1; font-size: 1rem; }
   #categories button { padding: .45rem 0 .75rem; font-size: .76rem; }
