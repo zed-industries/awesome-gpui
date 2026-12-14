@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/wsp-labs/wsp",
-  "icon": "https://raw.githubusercontent.com/wsp-labs/wsp/main/apps/www/public/logo.png",
-  "screenshot": "https://raw.githubusercontent.com/wsp-labs/wsp/main/docs/readme-assets/features/tungsten/hero.webp"
+  "icon": "https://raw.githubusercontent.com/wsp-labs/wsp/3745b8da2df0c724d3c25c435c18b40753e9f7db/apps/www/public/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/wsp-labs/wsp/3745b8da2df0c724d3c25c435c18b40753e9f7db/docs/readme-assets/features/tungsten/hero.webp"
 }

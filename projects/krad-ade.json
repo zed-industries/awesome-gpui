@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/joordih/krad-ade",
-  "icon": "https://raw.githubusercontent.com/joordih/krad-ade/main/packaging/icon/png/krad-ade-256.png",
-  "screenshot": "https://raw.githubusercontent.com/joordih/krad-ade/main/assets/screenshots/code-viewer-0.3.0.png"
+  "icon": "https://raw.githubusercontent.com/joordih/krad-ade/e848e54bec8325672dfbc4d391df91138012c8fb/packaging/icon/png/krad-ade-256.png",
+  "screenshot": "https://raw.githubusercontent.com/joordih/krad-ade/e848e54bec8325672dfbc4d391df91138012c8fb/assets/screenshots/code-viewer-0.3.0.png"
 }

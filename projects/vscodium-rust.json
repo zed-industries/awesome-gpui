@@ -4,5 +4,5 @@
   "category": "Apps",
   "tags": ["Developer Tools", "Text Editors"],
   "repo_url": "https://github.com/H4D3ZS/vscodium-rust",
-  "icon": "https://raw.githubusercontent.com/H4D3ZS/vscodium-rust/main/src-native/app_icon.png"
+  "icon": "https://raw.githubusercontent.com/H4D3ZS/vscodium-rust/5f53e43c911dd7dc6d665c35ae2b270913d38e14/src-native/app_icon.png"
 }

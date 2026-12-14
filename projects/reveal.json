@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/knst0/reveal",
-  "icon": "https://raw.githubusercontent.com/knst0/reveal/main/resource/reveal.svg",
+  "icon": "https://raw.githubusercontent.com/knst0/reveal/e2cbe7e12521ea3e8d1a5418c41bc7675f8f5d4b/resource/reveal.svg",
   "screenshot": "https://github.com/user-attachments/assets/ea0da908-6125-49d7-a696-8f5bc254118c"
 }

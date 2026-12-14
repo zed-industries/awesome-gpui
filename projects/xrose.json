@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/zuoxinyu/xrose",
-  "icon": "https://raw.githubusercontent.com/zuoxinyu/xrose/main/crates/xrose-app/assets/app-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/zuoxinyu/xrose/main/docs/screenshots/nodes.webp"
+  "icon": "https://raw.githubusercontent.com/zuoxinyu/xrose/d11dd6dfede90555b7db46e37279558d696eac00/crates/xrose-app/assets/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/zuoxinyu/xrose/d11dd6dfede90555b7db46e37279558d696eac00/docs/screenshots/nodes.webp"
 }

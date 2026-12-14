@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/hivepaas/packwing",
-  "icon": "https://raw.githubusercontent.com/hivepaas/packwing/main/packaging/icons/packwing.svg",
-  "screenshot": "https://raw.githubusercontent.com/hivepaas/packwing/main/docs/images/archive.webp"
+  "icon": "https://raw.githubusercontent.com/hivepaas/packwing/707ec0bd23ca120a5aad02d20a0ed33f7911b566/packaging/icons/packwing.svg",
+  "screenshot": "https://raw.githubusercontent.com/hivepaas/packwing/707ec0bd23ca120a5aad02d20a0ed33f7911b566/docs/images/archive.webp"
 }

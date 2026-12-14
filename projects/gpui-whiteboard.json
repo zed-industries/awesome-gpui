@@ -3,5 +3,5 @@
   "description": "An infinite, pan-and-zoom whiteboard canvas with shapes, arrows, freehand ink, text, and images, plus a built-in toolbar, templates, and undo/redo.",
   "category": "Libraries",
   "repo_url": "https://github.com/packetThrower/gpui-whiteboard",
-  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/main/docs/public/screenshots/zorite-whiteboard-light.png"
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/54f10e2684e8a1673ee6741e00f15bbc6b5742a0/docs/public/screenshots/zorite-whiteboard-light.png"
 }

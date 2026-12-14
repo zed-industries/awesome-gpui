@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Utilities"],
   "repo_url": "https://github.com/lawkitt/mdoc",
-  "icon": "https://raw.githubusercontent.com/lawkitt/mdoc/main/build/appicon.svg",
-  "screenshot": "https://raw.githubusercontent.com/lawkitt/mdoc/HEAD/docs/images/hero-light.webp"
+  "icon": "https://raw.githubusercontent.com/lawkitt/mdoc/fa141cc954c17348e9a3d16fb937a6a2ed2c6aed/build/appicon.svg",
+  "screenshot": "https://raw.githubusercontent.com/lawkitt/mdoc/fa141cc954c17348e9a3d16fb937a6a2ed2c6aed/docs/images/hero-light.webp"
 }

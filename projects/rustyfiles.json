@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files"],
   "repo_url": "https://github.com/gelenmedya/rustyfiles",
-  "icon": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/crates/rf-app/assets/rustyfiles.png",
-  "screenshot": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/HEAD/docs/readme/projects-light.png"
+  "icon": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/5c697ea79b6e64c0be0b9eb4cf26ca122c5a6c60/crates/rf-app/assets/rustyfiles.png",
+  "screenshot": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/5c697ea79b6e64c0be0b9eb4cf26ca122c5a6c60/docs/readme/projects-light.png"
 }

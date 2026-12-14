@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/hummingbird-player/hummingbird",
-  "icon": "https://raw.githubusercontent.com/hummingbird-player/hummingbird/master/res/macos-icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/hummingbird-player/hummingbird/master/docs/screenshot.png"
+  "icon": "https://raw.githubusercontent.com/hummingbird-player/hummingbird/28ff3216e59ae9c97f0d4b843d13f04f205ee015/res/macos-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/hummingbird-player/hummingbird/28ff3216e59ae9c97f0d4b843d13f04f205ee015/docs/screenshot.png"
 }

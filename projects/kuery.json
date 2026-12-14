@@ -5,6 +5,6 @@
   "tags": ["Data"],
   "repo_url": "https://github.com/Binaretech/kuery",
   "website_url": "https://binaretech.github.io/kuery/",
-  "icon": "https://raw.githubusercontent.com/Binaretech/kuery/main/crates/app/assets/branding/kuery.png",
-  "screenshot": "https://raw.githubusercontent.com/Binaretech/kuery/main/docs/screenshots/database-browser.jpg"
+  "icon": "https://raw.githubusercontent.com/Binaretech/kuery/4debfd0d220eb8b9c3c18725103fa88a3d6240a3/crates/app/assets/branding/kuery.png",
+  "screenshot": "https://raw.githubusercontent.com/Binaretech/kuery/4debfd0d220eb8b9c3c18725103fa88a3d6240a3/docs/screenshots/database-browser.jpg"
 }

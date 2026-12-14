@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Gaming"],
   "repo_url": "https://github.com/mttzzz/poe2-oracle",
-  "icon": "https://raw.githubusercontent.com/mttzzz/poe2-oracle/main/crates/poe2-oracle/assets/icon/poe2-oracle-256.png",
-  "screenshot": "https://raw.githubusercontent.com/mttzzz/poe2-oracle/main/docs/guide/src/images/en/hero.webp"
+  "icon": "https://raw.githubusercontent.com/mttzzz/poe2-oracle/052ebf9521102bbdae251abbb2925ffe160e4655/crates/poe2-oracle/assets/icon/poe2-oracle-256.png",
+  "screenshot": "https://raw.githubusercontent.com/mttzzz/poe2-oracle/052ebf9521102bbdae251abbb2925ffe160e4655/docs/guide/src/images/en/hero.webp"
 }

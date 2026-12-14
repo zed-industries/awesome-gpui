@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://github.com/adramelech/MyXterm",
-  "icon": "https://raw.githubusercontent.com/adramelech/MyXterm/main/packaging/icon/png/tile-256.png",
-  "screenshot": "https://raw.githubusercontent.com/adramelech/MyXterm/main/docs/screenshots/hosts-dark.png"
+  "icon": "https://raw.githubusercontent.com/adramelech/MyXterm/c7fd3709ad63e99a29b3e908b84d620ecafa14c1/packaging/icon/png/tile-256.png",
+  "screenshot": "https://raw.githubusercontent.com/adramelech/MyXterm/c7fd3709ad63e99a29b3e908b84d620ecafa14c1/docs/screenshots/hosts-dark.png"
 }

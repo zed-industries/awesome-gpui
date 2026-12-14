@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/vibex-ai/vibex",
-  "icon": "https://raw.githubusercontent.com/vibex-ai/vibex/main/apps/desktop/assets/app-icons/icon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/vibex-ai/vibex/main/docs/assets/features/terminal-browser-en.webp"
+  "icon": "https://raw.githubusercontent.com/vibex-ai/vibex/d7c839f1a154e82330df6b692193554a8316a223/apps/desktop/assets/app-icons/icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/vibex-ai/vibex/d7c839f1a154e82330df6b692193554a8316a223/docs/assets/features/terminal-browser-en.webp"
 }

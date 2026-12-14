@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Remote Access", "Terminals"],
   "repo_url": "https://github.com/noverwork/noverterm",
-  "icon": "https://raw.githubusercontent.com/noverwork/noverterm/main/packages/desktop/icons/128x128@2x.png",
-  "screenshot": "https://raw.githubusercontent.com/noverwork/noverterm/main/docs/assets/shots/hero.webp"
+  "icon": "https://raw.githubusercontent.com/noverwork/noverterm/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/packages/desktop/icons/128x128@2x.png",
+  "screenshot": "https://raw.githubusercontent.com/noverwork/noverterm/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/docs/assets/shots/hero.webp"
 }

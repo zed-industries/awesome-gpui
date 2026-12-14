@@ -3,5 +3,5 @@
   "description": "React Scan-style overlay for GPUI: re-render outlines, a live FPS readout, and a gpui-devtools element inspector in one floating widget.",
   "category": "Tooling",
   "repo_url": "https://github.com/encryptedbusiness/gpui-scan",
-  "screenshot": "https://raw.githubusercontent.com/encryptedbusiness/gpui-scan/master/assets/screenshots/inspector.png"
+  "screenshot": "https://raw.githubusercontent.com/encryptedbusiness/gpui-scan/e28ed3475f43f36c1a89c9c96c8836a47b845043/assets/screenshots/inspector.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/minodisk/handpic",
-  "icon": "https://raw.githubusercontent.com/minodisk/handpic/main/crates/app/icons/128x128@2x.png",
-  "screenshot": "https://raw.githubusercontent.com/minodisk/handpic/main/docs/plans/_archived/20261127-strip-marks-outline/after.png"
+  "icon": "https://raw.githubusercontent.com/minodisk/handpic/89788c677ef7b9abba03eb3bb2ef9d3654d68e0d/crates/app/icons/128x128@2x.png",
+  "screenshot": "https://raw.githubusercontent.com/minodisk/handpic/89788c677ef7b9abba03eb3bb2ef9d3654d68e0d/docs/plans/_archived/20261127-strip-marks-outline/after.png"
 }

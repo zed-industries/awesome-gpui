@@ -7,6 +7,11 @@ from urllib.parse import urlsplit
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+if __package__:
+    from .validate_images import image_errors
+else:
+    from validate_images import image_errors
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -24,6 +29,7 @@ def load_catalog(directory=ROOT / "projects"):
         raise ValueError(f"No project JSON files found in {directory}")
 
     projects = []
+    invalid_images = []
     urls = {}
     for path in paths:
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", path.stem):
@@ -54,8 +60,15 @@ def load_catalog(directory=ROOT / "projects"):
         if list(entry) != fields:
             raise ValueError(f"{path}: expected field order: {', '.join(fields)}")
 
+        invalid_images.extend(image_errors(path, entry))
         projects.append(entry)
 
+    if invalid_images:
+        raise ValueError(
+            "Use raw image URLs pinned to full commit IDs or direct GitHub attachment URLs "
+            "(see CONTRIBUTING.md):\n"
+            + "\n".join(invalid_images)
+        )
     categories = properties["category"]["enum"]
     return {"categories": categories, "projects": projects}
 

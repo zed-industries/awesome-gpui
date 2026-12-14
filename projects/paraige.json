@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Productivity"],
   "repo_url": "https://github.com/paraige/paraige",
-  "icon": "https://raw.githubusercontent.com/paraige/paraige/main/crates/app/assets/icon/icon.png",
-  "screenshot": "https://paraige.github.io/assets/img/home-en.webp"
+  "icon": "https://raw.githubusercontent.com/paraige/paraige/8fff2b9de27914c64862507c78eb35d28af481e2/crates/app/assets/icon/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/paraige/paraige.github.io/f89f0e95110d86f489aa2f4bb2684bd4f50920c3/assets/img/docs/home-en.webp"
 }

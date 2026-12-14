@@ -4,5 +4,5 @@
   "category": "Apps",
   "tags": ["AI", "Remote Access", "Terminals"],
   "repo_url": "https://github.com/hivepaas/shellwing",
-  "icon": "https://raw.githubusercontent.com/hivepaas/shellwing/main/packaging/icons/shellwing.svg"
+  "icon": "https://raw.githubusercontent.com/hivepaas/shellwing/bffc95534ddc2809cf548800f74732d986f92217/packaging/icons/shellwing.svg"
 }

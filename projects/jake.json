@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data", "Developer Tools"],
   "repo_url": "https://github.com/fdncred/jake",
-  "icon": "https://raw.githubusercontent.com/fdncred/jake/main/assets/icon/jake-256.png",
-  "screenshot": "https://raw.githubusercontent.com/fdncred/jake/main/docs/images/window.png"
+  "icon": "https://raw.githubusercontent.com/fdncred/jake/5a26e15c13b87c6e7d7a7e6827bdfb466df991df/assets/icon/jake-256.png",
+  "screenshot": "https://raw.githubusercontent.com/fdncred/jake/5a26e15c13b87c6e7d7a7e6827bdfb466df991df/docs/images/window.png"
 }

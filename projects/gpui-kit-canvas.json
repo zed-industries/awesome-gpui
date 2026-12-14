@@ -3,6 +3,6 @@
   "description": "A browser-based visual canvas for designing gpui-kit desktop windows and generating implementation prompts.",
   "category": "Tooling",
   "repo_url": "https://github.com/JetSquirrel/gpui-kit-canvas",
-  "icon": "https://raw.githubusercontent.com/JetSquirrel/gpui-kit-canvas/main/app/icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/JetSquirrel/gpui-kit-canvas/main/docs/editor.png"
+  "icon": "https://raw.githubusercontent.com/JetSquirrel/gpui-kit-canvas/8272e75972dc29e8d24f7d5a37fe6367e94b0671/app/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/JetSquirrel/gpui-kit-canvas/8272e75972dc29e8d24f7d5a37fe6367e94b0671/docs/editor.png"
 }

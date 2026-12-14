@@ -11,7 +11,7 @@ For each project:
 - The catalog links project names to `repo_url` when present and falls back to `website_url` otherwise.
 - Pages fetches stars and activity from GitHub `repo_url` values. The default local build skips this step. Missing metadata is not displayed.
 - Choose a schema-defined `category`.
-- `icon` and `screenshot` are optional and must be HTTPS URLs. Prefer a stable repository-hosted square logo for `icon` and a still image showing the project in use for `screenshot`.
+- `icon` and `screenshot` are optional. Use public GitHub attachment URLs or raw HTTPS URLs pinned to full commit IDs as described in the contribution guide. Prefer a square logo for `icon` and a still image showing the project in use for `screenshot`.
 - Keep descriptions concise and preserve existing style.
 
 Follow the [contribution guide](../../../CONTRIBUTING.md). Run `uv run scripts/build_site.py` to validate projects and build the site. Check the project card in the local preview with Category set to All. If GitHub redirects a project URL, use the canonical URL. Never commit `.env`, `dist/`, or generated Python bytecode.

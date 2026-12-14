@@ -3,5 +3,5 @@
   "description": "A declarative ui! macro with Tailwind-style tokens, real Rust control flow, and zero runtime overhead.",
   "category": "Libraries",
   "repo_url": "https://github.com/DevPlus31/declarative-gpui",
-  "screenshot": "https://raw.githubusercontent.com/DevPlus31/declarative-gpui/main/examples/screenshots/card.png"
+  "screenshot": "https://raw.githubusercontent.com/DevPlus31/declarative-gpui/26ea53441e45936663f5fcb7df09f92580f5303a/examples/screenshots/card.png"
 }

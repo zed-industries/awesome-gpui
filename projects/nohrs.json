@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Files", "Utilities"],
   "repo_url": "https://github.com/noh-rs/nohrs",
-  "icon": "https://raw.githubusercontent.com/noh-rs/nohrs/develop/assets/doc/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/noh-rs/nohrs/develop/web/public/shots/matches.png"
+  "icon": "https://raw.githubusercontent.com/noh-rs/nohrs/42b90fff69a3a1cc1954a626b94c1d6bd11cc236/assets/doc/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/noh-rs/nohrs/42b90fff69a3a1cc1954a626b94c1d6bd11cc236/web/public/shots/matches.png"
 }

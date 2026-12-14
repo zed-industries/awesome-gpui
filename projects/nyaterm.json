@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://github.com/nyakang/nyaterm",
-  "icon": "https://raw.githubusercontent.com/nyakang/nyaterm/main/docs-site/static/img/nyaterm.svg",
-  "screenshot": "https://raw.githubusercontent.com/nyakang/nyaterm/HEAD/docs-site/static/img/home/product-light.png"
+  "icon": "https://raw.githubusercontent.com/nyakang/nyaterm/104c51eaf406b70f0a020cd2423569e1804ff6c3/docs-site/static/img/nyaterm.svg",
+  "screenshot": "https://raw.githubusercontent.com/nyakang/nyaterm/104c51eaf406b70f0a020cd2423569e1804ff6c3/docs-site/static/img/home/product-light.png"
 }

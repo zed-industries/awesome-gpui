@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/zeronsh/zeron",
-  "icon": "https://raw.githubusercontent.com/zeronsh/zeron/main/dist/macos/icon-1024.png",
-  "screenshot": "https://raw.githubusercontent.com/zeronsh/zeron/main/docs/media/readme/app-screenshot.jpg"
+  "icon": "https://raw.githubusercontent.com/zeronsh/zeron/fd793847abd5cc1c1565ffe9341f931add9ca5ea/dist/macos/icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/zeronsh/zeron/fd793847abd5cc1c1565ffe9341f931add9ca5ea/docs/media/readme/app-screenshot.jpg"
 }

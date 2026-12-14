@@ -5,6 +5,6 @@
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/Niach/exponential",
   "website_url": "https://exponential.at/",
-  "icon": "https://raw.githubusercontent.com/Niach/exponential/master/apps/site/public/icon-512.png",
-  "screenshot": "https://exponential.at/shots/app/desktop.webp"
+  "icon": "https://raw.githubusercontent.com/Niach/exponential/deddfa45e5c6841fd9b6283d545073e8ad7776da/apps/site/public/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/Niach/exponential/fb8babdbad226030d61108913e7af40148b81ed1/shots/app/desktop.webp"
 }

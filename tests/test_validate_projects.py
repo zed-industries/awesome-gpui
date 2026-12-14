@@ -85,14 +85,23 @@ def test_catalog_enforces_uri_format(tmp_path, field):
         load_catalog(tmp_path)
 
 
-def test_catalog_accepts_optional_https_screenshot(tmp_path):
-    url = "https://example.com/preview.webp"
+@pytest.mark.parametrize("url", [
+    f"https://raw.githubusercontent.com/owner/repo/{'a' * 40}/preview.webp",
+    "https://github.com/user-attachments/assets/99063140-6b80-4a3d-913e-2b14f424cfb7",
+])
+def test_catalog_accepts_supported_screenshot(tmp_path, url):
     write_project(tmp_path, "preview", website_url="https://example.com", screenshot=url)
     assert load_catalog(tmp_path)["projects"][0]["screenshot"] == url
 
-    write_project(tmp_path, "preview", website_url="https://example.com", screenshot="http://example.com/preview.webp")
-    with pytest.raises(ValueError, match=r"\$\.screenshot"):
+
+def test_catalog_reports_all_unsupported_images(tmp_path):
+    write_project(tmp_path, "one", website_url="https://example.com", icon="https://example.com/icon.png")
+    write_project(tmp_path, "two", website_url="https://example.org",
+                  screenshot="https://raw.githubusercontent.com/owner/repo/main/preview.webp")
+    with pytest.raises(ValueError, match="full commit") as error:
         load_catalog(tmp_path)
+    assert "one.json: $.icon:" in str(error.value)
+    assert "two.json: $.screenshot:" in str(error.value)
 
 
 def test_catalog_rejects_duplicate_urls(tmp_path):

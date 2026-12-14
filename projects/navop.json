@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Data", "Remote Access"],
   "repo_url": "https://github.com/feigeCode/navop",
-  "icon": "https://raw.githubusercontent.com/feigeCode/navop/dev/resources/navop-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/feigeCode/navop/main/database.png"
+  "icon": "https://raw.githubusercontent.com/feigeCode/navop/13a555d4d4a5f5a6c0aba3a18acc740a781cca41/resources/navop-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/feigeCode/navop/cc7f72f2dbac971c95947a683d18498b90f1545f/database.png"
 }

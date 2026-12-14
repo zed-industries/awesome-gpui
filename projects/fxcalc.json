@@ -5,6 +5,6 @@
   "tags": ["Productivity", "Utilities"],
   "repo_url": "https://github.com/El3ubid/fxcalc",
   "website_url": "https://el3ubid.github.io/fxcalc/",
-  "icon": "https://raw.githubusercontent.com/El3ubid/fxcalc/main/crates/app/assets/fxcalc.png",
-  "screenshot": "https://raw.githubusercontent.com/El3ubid/fxcalc/main/assets/shot-converter.png"
+  "icon": "https://raw.githubusercontent.com/El3ubid/fxcalc/190ee149d24a1bfa4a4a7cf67904b4910b383272/crates/app/assets/fxcalc.png",
+  "screenshot": "https://raw.githubusercontent.com/El3ubid/fxcalc/190ee149d24a1bfa4a4a7cf67904b4910b383272/assets/shot-converter.png"
 }

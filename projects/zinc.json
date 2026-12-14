@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Productivity", "Reading"],
   "repo_url": "https://github.com/ABorakati/zinc",
-  "icon": "https://raw.githubusercontent.com/ABorakati/zinc/main/gpui-rs/assets/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/ABorakati/zinc/main/docs/screenshots/library-cards-light.png"
+  "icon": "https://raw.githubusercontent.com/ABorakati/zinc/889afe0bde2d6dae1dde98ffccf9844da487981d/gpui-rs/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ABorakati/zinc/889afe0bde2d6dae1dde98ffccf9844da487981d/docs/screenshots/library-cards-light.png"
 }

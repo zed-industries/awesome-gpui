@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Media"],
   "repo_url": "https://github.com/TerrorSquad/mezzotint",
-  "icon": "https://raw.githubusercontent.com/TerrorSquad/mezzotint/main/crates/mezzotint-app/assets/icon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/TerrorSquad/mezzotint/main/docs/screenshots/galleries-dark.png"
+  "icon": "https://raw.githubusercontent.com/TerrorSquad/mezzotint/fb51fb10e0ef5fb9412d403786eae0490f546ee9/crates/mezzotint-app/assets/icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/TerrorSquad/mezzotint/fb51fb10e0ef5fb9412d403786eae0490f546ee9/docs/screenshots/galleries-dark.png"
 }

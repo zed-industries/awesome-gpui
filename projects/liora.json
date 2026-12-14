@@ -3,5 +3,5 @@
   "description": "Pure Rust + GPUI native enterprise UI component library for desktop apps — Element Plus-inspired components, charts, docs, tray integration, and installer packaging.",
   "category": "Libraries",
   "repo_url": "https://github.com/yhyzgn/liora",
-  "icon": "https://raw.githubusercontent.com/yhyzgn/liora/main/assets/liora-logo.svg"
+  "icon": "https://raw.githubusercontent.com/yhyzgn/liora/03ba6b44b55c56a434697bf2007e65980ac2a167/assets/liora-logo.svg"
 }

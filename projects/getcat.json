@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["APIs"],
   "repo_url": "https://github.com/finch-xu/GetCat",
-  "icon": "https://raw.githubusercontent.com/finch-xu/GetCat/main/crates/getcat-app/assets/logo/getcat.png",
-  "screenshot": "https://raw.githubusercontent.com/finch-xu/GetCat/main/assets/screenshot.webp"
+  "icon": "https://raw.githubusercontent.com/finch-xu/GetCat/f2a547710a22e66ab962d8d1f7ca022839f7589a/crates/getcat-app/assets/logo/getcat.png",
+  "screenshot": "https://raw.githubusercontent.com/finch-xu/GetCat/f2a547710a22e66ab962d8d1f7ca022839f7589a/assets/screenshot.webp"
 }

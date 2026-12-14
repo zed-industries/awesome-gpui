@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Infrastructure"],
   "repo_url": "https://github.com/yoogoc/beacon",
-  "icon": "https://raw.githubusercontent.com/yoogoc/beacon/main/assets/app-icon/icon-256.png",
-  "screenshot": "https://raw.githubusercontent.com/yoogoc/beacon/main/docs/images/workspace-light.jpg"
+  "icon": "https://raw.githubusercontent.com/yoogoc/beacon/1a49cb68e85a886607e807e7805cbc29330a3e0f/assets/app-icon/icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/yoogoc/beacon/1a49cb68e85a886607e807e7805cbc29330a3e0f/docs/images/workspace-light.jpg"
 }

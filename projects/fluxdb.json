@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Data"],
   "repo_url": "https://github.com/fluxdb-alt/fluxDB",
-  "icon": "https://raw.githubusercontent.com/fluxdb-alt/fluxDB/main/apps/fluxdb-desktop/assets/app-icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/fluxdb-alt/fluxDB/main/docs/screenshots/readme-data-grid-dark.png"
+  "icon": "https://raw.githubusercontent.com/fluxdb-alt/fluxDB/1818521b9a76bf451386f561a6d1a1aca6caff11/apps/fluxdb-desktop/assets/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/fluxdb-alt/fluxDB/1818521b9a76bf451386f561a6d1a1aca6caff11/docs/screenshots/readme-data-grid-dark.png"
 }

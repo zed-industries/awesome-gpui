@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Infrastructure"],
   "repo_url": "https://github.com/scarletkc/colab-playground",
-  "icon": "https://raw.githubusercontent.com/scarletkc/colab-playground/main/assets/icon/png/icon-512.png",
-  "screenshot": "https://raw.githubusercontent.com/scarletkc/colab-playground/main/docs/images/overview.png"
+  "icon": "https://raw.githubusercontent.com/scarletkc/colab-playground/fbb0032955ad3ba5fe1ae4526f33037b355631e3/assets/icon/png/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/scarletkc/colab-playground/fbb0032955ad3ba5fe1ae4526f33037b355631e3/docs/images/overview.png"
 }

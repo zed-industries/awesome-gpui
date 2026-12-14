@@ -19,7 +19,29 @@ Include at least one of these links, or both if you have them:
 
 The project name links to the repo if you include one. Otherwise, it links to the website. We use the GitHub repo to look up stars and recent activity.
 
-You can also include an `icon` (a square logo) and a `screenshot` showing your project in use. Link directly to the image files somewhere they'll stay available. Use `https://` for all links and leave out any fields you don't need.
+Use `https://` for all links and leave out any fields you don't need.
+
+## Optional images
+
+You can include an `icon` (a square logo) and a `screenshot` showing your project in use. Use either a public GitHub attachment or a raw image pinned to a full commit ID.
+
+**GitHub attachments:** Upload the image to an issue, PR, or comment in a public repository. Copy the `https://github.com/user-attachments/assets/<UUIDv4>` URL from the Markdown, not the comment link or the temporary download URL.
+
+**Repository images:** On GitHub, open the image file, press `y` to select a permanent link, then copy the raw image URL. See [Zed's listing](projects/zed.json) for an example.
+
+Use one of these formats, replacing `SHA` with the full lowercase commit ID (40 hex characters, or 64 for GitLab SHA-256 repositories):
+
+```text
+https://raw.githubusercontent.com/owner/repo/SHA/path/image.png
+https://gitlab.com/group/repo/-/raw/SHA/path/image.png
+https://codeberg.org/owner/repo/raw/commit/SHA/path/image.png
+https://bitbucket.org/owner/repo/raw/SHA/path/image.png
+https://tangled.org/owner/repo/raw/SHA/path/image.png
+```
+
+Use simple filenames without spaces, URL escapes, query strings or fragments. Branches, tags and personal websites aren't accepted. To update an image later, submit a new URL for review.
+
+The local build and PR checks validate image URL formats offline. They don't verify that the file exists or what it shows. To check the data without building the site, run `uv run scripts/validate_projects.py`.
 
 ## Preview your listing
 

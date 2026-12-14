@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Reading"],
   "repo_url": "https://github.com/bryaneaton13/markdown-viewer",
-  "icon": "https://raw.githubusercontent.com/bryaneaton13/markdown-viewer/main/assets/logo.png",
-  "screenshot": "https://raw.githubusercontent.com/bryaneaton13/markdown-viewer/HEAD/docs/screenshots/light.png"
+  "icon": "https://raw.githubusercontent.com/bryaneaton13/markdown-viewer/91f8ddc36f89d164fc8d79a5e9d449d2968362eb/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/bryaneaton13/markdown-viewer/91f8ddc36f89d164fc8d79a5e9d449d2968362eb/docs/screenshots/light.png"
 }

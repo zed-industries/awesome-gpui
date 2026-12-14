@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Communication"],
   "repo_url": "https://github.com/karyalabs/matty",
-  "icon": "https://raw.githubusercontent.com/karyalabs/matty/master/packaging/icons/matty-icon.svg",
-  "screenshot": "https://raw.githubusercontent.com/karyalabs/assets/main/matty/readme/thread-light.png"
+  "icon": "https://raw.githubusercontent.com/karyalabs/matty/a319572b3a16011acb24d871be18509eabb7a35a/packaging/icons/matty-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/karyalabs/assets/687863b2aaccfc22d023feeaec21c4248dc8089a/matty/readme/thread-light.png"
 }

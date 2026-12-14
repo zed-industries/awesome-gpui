@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/bytesbay/pi-gpui",
-  "icon": "https://raw.githubusercontent.com/bytesbay/pi-gpui/main/site/img/icon-512.png",
-  "screenshot": "https://raw.githubusercontent.com/bytesbay/pi-gpui/main/site/img/demo-poster.webp"
+  "icon": "https://raw.githubusercontent.com/bytesbay/pi-gpui/12c96e7448a857cd26e141f6d2a1e810daf57851/site/img/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/bytesbay/pi-gpui/12c96e7448a857cd26e141f6d2a1e810daf57851/site/img/demo-poster.webp"
 }

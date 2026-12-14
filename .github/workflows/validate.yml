@@ -11,6 +11,7 @@ on:
       - pyproject.toml
       - uv.lock
       - scripts/validate_projects.py
+      - scripts/validate_images.py
       - scripts/fetch_github_metadata.py
       - scripts/build_site.py
       - site/**

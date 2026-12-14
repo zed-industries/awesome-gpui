@@ -5,6 +5,6 @@
   "tags": ["Communication"],
   "repo_url": "https://gitlab.com/encenillo/tephro",
   "website_url": "https://tephro.chat/",
-  "icon": "https://gitlab.com/encenillo/tephro/-/raw/main/desktop/assets/logo.png",
-  "screenshot": "https://tephro.chat/img/client-server.png"
+  "icon": "https://gitlab.com/encenillo/tephro/-/raw/63cc0db2ec16e16a9e0ac758d1e869686a8f89f9db3bd742bb2812a5acc6527d/desktop/assets/logo.png",
+  "screenshot": "https://gitlab.com/encenillo/tephro/-/raw/63cc0db2ec16e16a9e0ac758d1e869686a8f89f9db3bd742bb2812a5acc6527d/landing/img/client-server.png"
 }

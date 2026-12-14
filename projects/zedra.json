@@ -5,6 +5,6 @@
   "tags": ["AI", "Developer Tools", "Remote Access"],
   "repo_url": "https://github.com/deltaqdev/zedra",
   "website_url": "https://zedra.dev/",
-  "icon": "https://raw.githubusercontent.com/deltaqdev/zedra/main/ios/Zedra/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-  "screenshot": "https://raw.githubusercontent.com/deltaqdev/zedra/main/assets/screenshots/s3.png"
+  "icon": "https://raw.githubusercontent.com/deltaqdev/zedra/809a12dee561175af93379d34599e2511a1ccf64/ios/Zedra/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/deltaqdev/zedra/809a12dee561175af93379d34599e2511a1ccf64/assets/screenshots/s3.png"
 }

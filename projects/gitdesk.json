@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Version Control"],
   "repo_url": "https://github.com/Jarvis095/GitDesk",
-  "icon": "https://raw.githubusercontent.com/Jarvis095/GitDesk/main/packaging/gitdesk.png",
-  "screenshot": "https://raw.githubusercontent.com/Jarvis095/GitDesk/main/docs/changes-dark.png"
+  "icon": "https://raw.githubusercontent.com/Jarvis095/GitDesk/7db79202ea6b749e26e107a82fc4436c4974965e/packaging/gitdesk.png",
+  "screenshot": "https://raw.githubusercontent.com/Jarvis095/GitDesk/7db79202ea6b749e26e107a82fc4436c4974965e/docs/changes-dark.png"
 }

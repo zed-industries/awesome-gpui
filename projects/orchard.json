@@ -5,6 +5,6 @@
   "tags": ["Utilities"],
   "repo_url": "https://github.com/Letdown2491/orchard",
   "website_url": "https://apps.orchard.rocks/apps",
-  "icon": "https://raw.githubusercontent.com/Letdown2491/orchard/main/assets/orchard-512.png",
-  "screenshot": "https://raw.githubusercontent.com/Letdown2491/orchard/main/docs/orchard-main.png"
+  "icon": "https://raw.githubusercontent.com/Letdown2491/orchard/b6a97aa7751970de05c068075c0cd33344240429/assets/orchard-512.png",
+  "screenshot": "https://raw.githubusercontent.com/Letdown2491/orchard/b6a97aa7751970de05c068075c0cd33344240429/docs/orchard-main.png"
 }

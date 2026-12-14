@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Browsers"],
   "repo_url": "https://github.com/niklabh/oxide",
-  "icon": "https://raw.githubusercontent.com/niklabh/oxide/main/oxide-landing/logo.png",
-  "screenshot": "https://raw.githubusercontent.com/niklabh/oxide/main/screens/oxide.png"
+  "icon": "https://raw.githubusercontent.com/niklabh/oxide/2cdd80981ff7cc25f2ff7c476ae6e0194d99e5d5/oxide-landing/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/niklabh/oxide/2cdd80981ff7cc25f2ff7c476ae6e0194d99e5d5/screens/oxide.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Writing"],
   "repo_url": "https://github.com/packetThrower/zorite",
-  "icon": "https://raw.githubusercontent.com/packetThrower/zorite/main/resources/icons/icon.png",
-  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/main/docs/public/screenshots/zorite-macos-dark.png"
+  "icon": "https://raw.githubusercontent.com/packetThrower/zorite/54f10e2684e8a1673ee6741e00f15bbc6b5742a0/resources/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/packetThrower/zorite/54f10e2684e8a1673ee6741e00f15bbc6b5742a0/docs/public/screenshots/zorite-macos-dark.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["APIs"],
   "repo_url": "https://github.com/gregor-tokarev/request-eagle",
-  "icon": "https://raw.githubusercontent.com/gregor-tokarev/request-eagle/main/.github/icon-eagle-v2.png",
-  "screenshot": "https://raw.githubusercontent.com/gregor-tokarev/request-eagle/main/landing/src/assets/shots/hero-dark.webp"
+  "icon": "https://raw.githubusercontent.com/gregor-tokarev/request-eagle/bf61dfbd576e12e75d2d4eb00f1f5d395ee33e31/.github/icon-eagle-v2.png",
+  "screenshot": "https://raw.githubusercontent.com/gregor-tokarev/request-eagle/bf61dfbd576e12e75d2d4eb00f1f5d395ee33e31/landing/src/assets/shots/hero-dark.webp"
 }

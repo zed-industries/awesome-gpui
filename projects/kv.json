@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/DFanso/key-vault-for-llm",
-  "icon": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/logo.svg",
-  "screenshot": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/main/docs/images/tray-approvals.png"
+  "icon": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/d4c893d89c771dbfa0ac62cacbd34cdccc819bcb/docs/images/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/DFanso/key-vault-for-llm/d4c893d89c771dbfa0ac62cacbd34cdccc819bcb/docs/images/tray-approvals.png"
 }

@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Audio"],
   "repo_url": "https://github.com/M0Rf30/aulos",
-  "icon": "https://raw.githubusercontent.com/M0Rf30/aulos/main/resources/icons/hicolor/scalable/apps/io.github.m0rf30.aulos.svg",
-  "screenshot": "https://raw.githubusercontent.com/M0Rf30/aulos/main/resources/screenshots/albums.png"
+  "icon": "https://raw.githubusercontent.com/M0Rf30/aulos/603b82b3ac8ffa78d2cc388e7fe08eb077b48ff2/resources/icons/hicolor/scalable/apps/io.github.m0rf30.aulos.svg",
+  "screenshot": "https://raw.githubusercontent.com/M0Rf30/aulos/603b82b3ac8ffa78d2cc388e7fe08eb077b48ff2/resources/screenshots/albums.png"
 }
