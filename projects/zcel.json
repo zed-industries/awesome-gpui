@@ -1,0 +1,10 @@
+{
+  "name": "zcel",
+  "description": "A desktop spreadsheet that opens Excel xlsx and xlsm workbooks, computes 514 worksheet functions the way Excel does, and saves into the file it read, so what it does not model is kept.",
+  "category": "Apps",
+  "tags": ["Data", "Productivity"],
+  "repo_url": "https://github.com/RAGTUX-COM/ZCEL",
+  "website_url": "https://zcel.org/",
+  "icon": "https://raw.githubusercontent.com/RAGTUX-COM/ZCEL/2e94ba2d71a53bc191a3b0c38851197855e9aaf1/assets/icon/hicolor/512.png",
+  "screenshot": "https://raw.githubusercontent.com/RAGTUX-COM/ZCEL/2e94ba2d71a53bc191a3b0c38851197855e9aaf1/assets/screenshots/light.png"
+}
