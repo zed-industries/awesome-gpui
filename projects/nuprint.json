@@ -1,0 +1,10 @@
+{
+  "name": "NuPrint",
+  "description": "Prints notes, pictures and PDF pages to pocket Bluetooth thermal printers, with an exact dot-for-dot paper preview.",
+  "category": "Apps",
+  "tags": ["Productivity", "Utilities"],
+  "repo_url": "https://github.com/wapenshaw/nuprint",
+  "website_url": "https://nuprint.app/",
+  "icon": "https://raw.githubusercontent.com/wapenshaw/nuprint/c30cf7706ee3066c11ed455f93bfb8aab19627bd/apps/desktop/icons/128x128@2x.png",
+  "screenshot": "https://raw.githubusercontent.com/wapenshaw/nuprint/c30cf7706ee3066c11ed455f93bfb8aab19627bd/docs/images/app-text.png"
+}
