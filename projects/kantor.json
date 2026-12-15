@@ -4,6 +4,7 @@
   "category": "Apps",
   "tags": ["Data", "Productivity", "Writing"],
   "repo_url": "https://github.com/dzulfikar08/kantor",
+  "website_url": "https://kantor.paparanai.id/",
   "icon": "https://raw.githubusercontent.com/dzulfikar08/kantor/6cb643f218304ea9afd0dfb838260ce1bc9893a6/assets/icons/kantor.svg",
   "screenshot": "https://raw.githubusercontent.com/dzulfikar08/kantor/6cb643f218304ea9afd0dfb838260ce1bc9893a6/docs/images/sheets-formula-dark.webp"
 }
