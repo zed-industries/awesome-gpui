@@ -1,0 +1,10 @@
+{
+  "name": "Tools3000",
+  "description": "Native all-in-one Windows productivity suite with instant NTFS search, QuickLook, To Do, clipboard history, offline OCR, gestures, and SnapZones.",
+  "category": "Apps",
+  "tags": ["Files", "Productivity", "Utilities"],
+  "repo_url": "https://github.com/yuan278501381/Tools3000",
+  "website_url": "https://tools3000.org/",
+  "icon": "https://raw.githubusercontent.com/yuan278501381/Tools3000/76d188498a2fd99495012ef1046dfc2c646201e2/docs/images/brand-mark-squircle-512.png",
+  "screenshot": "https://raw.githubusercontent.com/yuan278501381/Tools3000/76d188498a2fd99495012ef1046dfc2c646201e2/docs/images/en-US/gpui_showcase.png"
+}
