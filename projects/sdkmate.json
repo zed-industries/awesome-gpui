@@ -1,0 +1,9 @@
+{
+  "name": "sdkmate",
+  "description": "A cross-platform SDK version manager with a native GPUI desktop app and a portable single-binary CLI. Install and switch 40+ dev toolchains (Java, Node.js, Python, Go, ...) with one command.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Utilities"],
+  "repo_url": "https://github.com/borenchan/sdkmate",
+  "icon": "https://raw.githubusercontent.com/borenchan/sdkmate/baffda3cac21931641af1e45cce75fc003d3d594/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/borenchan/sdkmate/baffda3cac21931641af1e45cce75fc003d3d594/assets/example-images/en/home_p1.jpg"
+}
