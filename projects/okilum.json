@@ -1,0 +1,10 @@
+{
+  "name": "Okilum",
+  "description": "A local-first Markdown editor with live preview, backlinks, and note history.",
+  "category": "Apps",
+  "tags": ["Productivity", "Text Editors", "Writing"],
+  "repo_url": "https://github.com/BeFeast/okilum",
+  "website_url": "https://okilum.app/",
+  "icon": "https://raw.githubusercontent.com/BeFeast/okilum/220dde2d10543e7fa89bed24322a32eb4ad16b15/crates/okilum-shell/assets/brand/app-icon-light.svg",
+  "screenshot": "https://raw.githubusercontent.com/kossoy/awesome-gpui/ae882ea46896b95e8f893e9c70af7e3d3a640594/assets/okilum-gallery.png"
+}
