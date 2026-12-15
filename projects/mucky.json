@@ -3,5 +3,6 @@
   "description": "A native macOS music player for Navidrome built around record labels, with a page for each label and its releases in catalogue order.",
   "category": "Apps",
   "tags": ["Audio", "Media"],
-  "website_url": "https://app.jackmucky.uk/"
+  "website_url": "https://app.jackmucky.uk/",
+  "screenshot": "https://github.com/user-attachments/assets/6b3b95e7-551e-4144-a2b3-ce02ad99f20b"
 }
