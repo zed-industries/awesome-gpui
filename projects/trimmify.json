@@ -1,0 +1,8 @@
+{
+  "name": "Trimmify",
+  "description": "A Windows video trimmer for game clips: cut, crop and export for Discord, WhatsApp, TikTok or Shorts in one click.",
+  "category": "Apps",
+  "tags": ["Gaming", "Media", "Utilities"],
+  "repo_url": "https://github.com/WrainWriggrams/Trimmify",
+  "screenshot": "https://raw.githubusercontent.com/WrainWriggrams/Trimmify/af31905feb9644e56b9dc14e86a1015cf825cee5/docs/editor.webp"
+}
