@@ -1,0 +1,10 @@
+{
+  "name": "taqueria",
+  "description": "A native Instagram client for Windows, built with Rust and GPUI.",
+  "category": "Apps",
+  "tags": ["Communication", "Media"],
+  "repo_url": "https://github.com/3otxe/taqueria",
+  "website_url": "https://taqueria.fly.dev/",
+  "icon": "https://raw.githubusercontent.com/3otxe/taqueria/ab7c6e846b05f4179acefe12cb2f2f85f7622c1e/.github/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/3otxe/taqueria/ab7c6e846b05f4179acefe12cb2f2f85f7622c1e/.github/assets/home.png"
+}
