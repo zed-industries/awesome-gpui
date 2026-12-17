@@ -1,0 +1,10 @@
+{
+  "name": "TableMinus",
+  "description": "A native, keyboard-driven database client for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, Redis and over a dozen more engines, with spreadsheet-style editing, structure compare, ER diagrams, an AI assistant and an MCP server for agents.",
+  "category": "Apps",
+  "tags": ["Data", "Developer Tools"],
+  "repo_url": "https://github.com/Mujhtech/tableminus",
+  "website_url": "https://mujhtech.fyi/apps/tableminus/",
+  "icon": "https://raw.githubusercontent.com/Mujhtech/tableminus/f472af99ed9f72593a7b761e1bda6b04a6bafb76/assets/icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/Mujhtech/tableminus/f472af99ed9f72593a7b761e1bda6b04a6bafb76/docs/screenshots/shoreline-light.webp"
+}
