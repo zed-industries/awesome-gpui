@@ -4,7 +4,6 @@
   "category": "Apps",
   "tags": ["AI", "Reading", "Text Editors"],
   "repo_url": "https://github.com/eigenfold/marklore",
-  "website_url": "https://github.com/eigenfold/marklore/releases",
   "icon": "https://raw.githubusercontent.com/eigenfold/marklore/e53c26342c1490fa9f9d15182897378702272935/docs/media/logo.svg",
   "screenshot": "https://raw.githubusercontent.com/eigenfold/marklore/f57dd64489d92651dac27884711aa57db6451990/docs/media/main-window-en.png"
 }
