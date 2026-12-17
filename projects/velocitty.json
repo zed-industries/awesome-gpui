@@ -1,0 +1,9 @@
+{
+  "name": "Velocitty",
+  "description": "A native Rust and GPUI fork of Linux Mint's new terminal emulator, built for simplicity with built-in color palettes, customizable tabs, and live tab overview across macOS, Linux, and Windows.",
+  "category": "Apps",
+  "tags": ["Terminals"],
+  "repo_url": "https://github.com/carlosxfelipe/velocitty",
+  "icon": "https://raw.githubusercontent.com/carlosxfelipe/velocitty/4d46d0bdbd675789e15030948535feb22e10cfbf/data/velocitty.svg",
+  "screenshot": "https://raw.githubusercontent.com/carlosxfelipe/velocitty/4d46d0bdbd675789e15030948535feb22e10cfbf/preview/dark.png"
+}
