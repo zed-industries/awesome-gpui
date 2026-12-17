@@ -1,6 +1,6 @@
 {
   "name": "GPUI Kit",
-  "description": "A Rust framework for desktop apps that includes gpui-component for data tables, charts, dockable panels, and code editors.",
+  "description": "A Rust framework for building cross-platform desktop apps with 75+ UI components, including data tables, charts, dockable panels, and code editors.",
   "category": "Libraries",
   "repo_url": "https://github.com/longbridge/gpui-kit",
   "website_url": "https://gpui-kit.com/",
