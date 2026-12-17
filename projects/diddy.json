@@ -5,6 +5,6 @@
   "tags": ["Communication"],
   "repo_url": "https://github.com/DiddyDevs/diddy",
   "website_url": "https://diddy.zip",
-  "icon": "https://raw.githubusercontent.com/DiddyDevs/diddy/main/assets/app-icons/pink.png",
-  "screenshot": "https://raw.githubusercontent.com/DiddyDevs/diddy/main/docs/reference/diddy/shell-room-light.png"
+  "icon": "https://raw.githubusercontent.com/DiddyDevs/diddy/0be5bb80c48e3795717389139f01a72c7b9ca60a/assets/app-icons/pink.png",
+  "screenshot": "https://raw.githubusercontent.com/DiddyDevs/diddy/0be5bb80c48e3795717389139f01a72c7b9ca60a/docs/reference/diddy/shell-room-light.png"
 }
