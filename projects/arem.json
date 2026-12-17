@@ -1,0 +1,10 @@
+{
+  "name": "Arem",
+  "description": "A lightweight, customizable Windows 11 File Explorer context menu with a visual GPUI Studio editor, live preview, and zero-GPU resident runtime.",
+  "category": "Apps",
+  "tags": ["Files", "Productivity", "Utilities"],
+  "repo_url": "https://github.com/xmtlzzz/Arem",
+  "website_url": "https://xmtlzzz.github.io/Arem/",
+  "icon": "https://raw.githubusercontent.com/xmtlzzz/Arem/05a3c0035f5ff07c4dd5793c136f69433c44a481/assets/arem-icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/xmtlzzz/Arem/05a3c0035f5ff07c4dd5793c136f69433c44a481/docs/images/arem-studio-en.png"
+}
