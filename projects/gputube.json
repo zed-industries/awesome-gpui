@@ -1,0 +1,9 @@
+{
+  "name": "GPUTube",
+  "description": "A configurable desktop YouTube client with an embedded mpv player.",
+  "category": "Apps",
+  "tags": ["Media"],
+  "repo_url": "https://github.com/antlis/gputube",
+  "icon": "https://raw.githubusercontent.com/antlis/gputube/42e506359c178b6c15f14561522fb8cddd1abeea/assets/branding/png/gputube-icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/antlis/gputube/42e506359c178b6c15f14561522fb8cddd1abeea/docs/screenshot.png"
+}
