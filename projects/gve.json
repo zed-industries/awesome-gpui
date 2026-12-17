@@ -1,0 +1,9 @@
+{
+  "name": "GVE",
+  "description": "Videos as code in one TSX and Tailwind file, rendered to MP4 on the GPU with no browser or Node. Ships a live-reloading Studio preview with a timeline, built for AI agents.",
+  "category": "Apps",
+  "tags": ["AI", "Media"],
+  "repo_url": "https://github.com/ahmed-besic/gpui-videoeditor",
+  "icon": "https://raw.githubusercontent.com/ahmed-besic/gpui-videoeditor/7c29971bf1d2f08b3b3aac0625dd6d07bda2d97b/assets/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/ahmed-besic/gpui-videoeditor/7c29971bf1d2f08b3b3aac0625dd6d07bda2d97b/docs/media/studio.webp"
+}
