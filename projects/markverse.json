@@ -1,0 +1,10 @@
+{
+  "name": "MarkVerse",
+  "description": "A local-first native Markdown editor built in pure Rust and GPUI with block-level source fidelity, native Mermaid/LaTeX rendering, and optional BYOK AI assistance.",
+  "category": "Apps",
+  "tags": ["Productivity", "Text Editors", "Writing"],
+  "repo_url": "https://github.com/markverse-app/markverse",
+  "website_url": "https://markverse.cc/",
+  "icon": "https://raw.githubusercontent.com/markverse-app/markverse/c8b17f5f2521f98efdbdc3f64837c4ff92d2ca60/assets/brand-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/markverse-app/markverse/c8b17f5f2521f98efdbdc3f64837c4ff92d2ca60/docs/design/images/showcase/markverse-light.png"
+}
