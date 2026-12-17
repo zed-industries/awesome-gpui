@@ -1,9 +1,10 @@
 {
   "name": "CresoEdit",
-  "description": "A native macOS code editor built with Rust and GPUI, with split editing, Git, an integrated terminal, and chat for coding agents.",
+  "description": "A native Linux and macOS code editor built with Rust and GPUI, with split editing, Git, an integrated terminal, and chat for coding agents.",
   "category": "Apps",
   "tags": ["AI", "Developer Tools", "Text Editors"],
   "repo_url": "https://github.com/cresohq/cresoedit",
-  "icon": "https://raw.githubusercontent.com/cresohq/cresoedit/5254dae3e7a570483da176ec822ab53c8fadfc92/crates/creso-remote/web/icon-192.png",
-  "screenshot": "https://raw.githubusercontent.com/cresohq/cresoedit/5254dae3e7a570483da176ec822ab53c8fadfc92/docs/media/workspace.webp"
+  "website_url": "https://edit.creso.dev/",
+  "icon": "https://raw.githubusercontent.com/cresohq/cresoedit/76f96c345139e8025b36241988ea7d8caa770124/docs/media/cresoedit-paper.webp",
+  "screenshot": "https://raw.githubusercontent.com/cresohq/cresoedit/76f96c345139e8025b36241988ea7d8caa770124/docs/media/linux/agent-chat.png"
 }
