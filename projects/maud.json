@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Reading"],
   "repo_url": "https://github.com/ikarius/maud",
-  "icon": "https://raw.githubusercontent.com/ikarius/maud/main/assets/icons/hicolor/256x256/apps/maud.png",
-  "screenshot": "https://raw.githubusercontent.com/ikarius/maud/main/docs/images/minimal.png"
+  "icon": "https://raw.githubusercontent.com/ikarius/maud/af9f9d589b37a1544eb972fb95735ec11936b7da/assets/icons/hicolor/256x256/apps/maud.png",
+  "screenshot": "https://raw.githubusercontent.com/ikarius/maud/af9f9d589b37a1544eb972fb95735ec11936b7da/docs/images/minimal.png"
 }
