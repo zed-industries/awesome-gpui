@@ -1,0 +1,10 @@
+{
+  "name": "Stwdiu",
+  "description": "A Markdown editor for drafting manuscripts, outlining chapters, and keeping a wiki alongside your draft in local files.",
+  "category": "Apps",
+  "tags": ["Text Editors", "Writing"],
+  "repo_url": "https://github.com/twdoor/stwdiu",
+  "website_url": "https://twdoor.github.io/stwdiu/",
+  "icon": "https://raw.githubusercontent.com/twdoor/stwdiu/e05287638f3a59a3b975db2fc30cdead24b4d335/stwdiu_colored.svg",
+  "screenshot": "https://raw.githubusercontent.com/twdoor/stwdiu/e05287638f3a59a3b975db2fc30cdead24b4d335/docs/assets/split.webp"
+}
