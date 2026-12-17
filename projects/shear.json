@@ -1,0 +1,9 @@
+{
+  "name": "Shear",
+  "description": "Fast, native Windows 11 video and audio cutter, merger, and GPU transcoder built with Rust and GPUI.",
+  "category": "Apps",
+  "tags": ["Audio", "Media"],
+  "repo_url": "https://github.com/coreyyy/Shear",
+  "icon": "https://raw.githubusercontent.com/coreyyy/Shear/8728de9494420a06aaad09f4e05d8d3d30bce46d/docs/assets/shear-logo.webp",
+  "screenshot": "https://raw.githubusercontent.com/coreyyy/Shear/8728de9494420a06aaad09f4e05d8d3d30bce46d/docs/screenshots/shear-demo-preview.webp"
+}
