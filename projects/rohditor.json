@@ -1,0 +1,9 @@
+{
+  "name": "Rohditor",
+  "description": "A fast, distraction-free, non-destructive RAW photo editor with GPU-accelerated previews, local adjustments, lens corrections, and HDR export.",
+  "category": "Apps",
+  "tags": ["AI", "Media"],
+  "repo_url": "https://github.com/KevinMenden/rohditor",
+  "icon": "https://raw.githubusercontent.com/KevinMenden/rohditor/7e76ec47e3d067fe1d0b3f50db3e154f6ce22d0d/assets/app-icons/violet.svg",
+  "screenshot": "https://raw.githubusercontent.com/KevinMenden/rohditor/7e76ec47e3d067fe1d0b3f50db3e154f6ce22d0d/assets/rohditor_general.png"
+}
