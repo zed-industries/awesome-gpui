@@ -1,0 +1,10 @@
+{
+  "name": "Condr",
+  "description": "A workspace for coding agents on macOS, Windows, and Linux, with a background server that keeps them running after the window closes, remote access, and a mobile app.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Terminals"],
+  "repo_url": "https://github.com/condrdev/condr",
+  "website_url": "https://condr.dev/",
+  "icon": "https://raw.githubusercontent.com/condrdev/condr/35ad94265ec6f8b20f58d69519a3b87d21679dc3/assets/brand/condr.iconset/icon_256x256.png",
+  "screenshot": "https://raw.githubusercontent.com/condrdev/condr/35ad94265ec6f8b20f58d69519a3b87d21679dc3/assets/screenshots/hero.png"
+}
