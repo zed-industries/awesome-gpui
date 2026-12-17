@@ -304,7 +304,15 @@ async function start() {
     }
   }
 
+  let searchFrame;
+  let searchTimer;
+  function cancelPendingSearch() {
+    cancelAnimationFrame(searchFrame);
+    clearTimeout(searchTimer);
+  }
+
   function render() {
+    cancelPendingSearch();
     tagToggle.hidden = !tagNames.length || (category !== "" && category !== "Apps");
     if (tagToggle.hidden) selectedTag = "";
     const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -375,7 +383,15 @@ async function start() {
   }
   clear.addEventListener("click", reset);
   empty.querySelector("button").addEventListener("click", reset);
-  for (const field of [search, sort, archived]) field.addEventListener("input", update);
+  search.addEventListener("input", () => {
+    cancelPendingSearch();
+    // Animation callbacks run before paint. Queue the grid update as a separate
+    // task so the browser can paint the typed character first.
+    searchFrame = requestAnimationFrame(() => {
+      searchTimer = setTimeout(update, 0);
+    });
+  });
+  for (const field of [sort, archived]) field.addEventListener("input", update);
   window.addEventListener("popstate", restore);
   restore();
 }
