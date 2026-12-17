@@ -4,5 +4,6 @@
   "category": "Apps",
   "tags": ["APIs"],
   "repo_url": "https://github.com/847850277/postman-gpui",
-  "icon": "https://raw.githubusercontent.com/847850277/postman-gpui/fbfd68817064de33368eeaeb3fb854b5b5f6bd17/image.png"
+  "icon": "https://raw.githubusercontent.com/847850277/postman-gpui/fbfd68817064de33368eeaeb3fb854b5b5f6bd17/image.png",
+  "screenshot": "https://raw.githubusercontent.com/847850277/postman-gpui/ed2a465373fcd2d40a22ed82dee0d9d1dc1a37d0/assets/readme/screenshot.png"
 }
