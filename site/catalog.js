@@ -280,7 +280,30 @@ async function start() {
     findTags();
   });
 
+  const byName = projects.toSorted((a, b) => collator.compare(a.name, b.name));
+  // Stable sort keeps equal star counts in name order.
+  const byStars = byName.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
   const cards = new Map();
+
+  function renderCards(matches) {
+    const order = sort.value === "stars" ? byStars : byName;
+    let next = results.firstElementChild;
+    for (const project of order) {
+      const hidden = !matches.has(project);
+      let article = cards.get(project);
+      if (!article) {
+        if (hidden) continue;
+        article = card(project, selectTag);
+        cards.set(project, article);
+      }
+      if (article.hidden !== hidden) article.hidden = hidden;
+
+      // Leave cards in place unless they're new or the sort order changed.
+      if (article === next) next = next.nextElementSibling;
+      else results.insertBefore(article, next);
+    }
+  }
+
   function render() {
     tagToggle.hidden = !tagNames.length || (category !== "" && category !== "Apps");
     if (tagToggle.hidden) selectedTag = "";
@@ -309,20 +332,10 @@ async function start() {
     clear.hidden = !(archived.checked || selectedTag || search.value);
     document.querySelector("#star-note").hidden = sort.value !== "stars" || hasStars;
 
-    const matches = selectedTag ? inCategory.filter(p => p.tags?.includes(selectedTag)) : inCategory;
-    matches.sort((a, b) => {
-      if (sort.value === "stars") {
-        const byStars = (b.stars ?? -1) - (a.stars ?? -1);
-        if (byStars) return byStars;
-      }
-      return collator.compare(a.name, b.name);
-    });
-    results.replaceChildren(...matches.map(project => {
-      if (!cards.has(project)) cards.set(project, card(project, selectTag));
-      return cards.get(project);
-    }));
-    empty.hidden = matches.length !== 0;
-    status.textContent = `${matches.length} of ${projects.length} projects`;
+    const matches = new Set(selectedTag ? inCategory.filter(p => p.tags?.includes(selectedTag)) : inCategory);
+    renderCards(matches);
+    empty.hidden = matches.size !== 0;
+    status.textContent = `${matches.size} of ${projects.length} projects`;
   }
 
   function restore() {
