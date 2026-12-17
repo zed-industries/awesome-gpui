@@ -1,0 +1,10 @@
+{
+  "name": "Glint",
+  "description": "A fast file explorer for Windows: folders in milliseconds, every folder's size in the list, instant search from the NTFS master file table, one search box for names and contents, and Quick Look.",
+  "category": "Apps",
+  "tags": ["Files"],
+  "repo_url": "https://github.com/shadijhade/glint",
+  "website_url": "https://glint.rafd.tech/",
+  "icon": "https://raw.githubusercontent.com/shadijhade/glint/022c1bac362c1c7f7948460fb1d90dc8da14a74b/crates/glint/installer/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/shadijhade/glint/022c1bac362c1c7f7948460fb1d90dc8da14a74b/screenshots/hero.png"
+}
