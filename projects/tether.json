@@ -1,0 +1,8 @@
+{
+  "name": "tether",
+  "description": "A self-hosted remote desktop and RustDesk alternative, with a web console, user accounts and single sign-on.",
+  "category": "Apps",
+  "tags": ["Remote Access"],
+  "repo_url": "https://github.com/p1e2r/tether",
+  "screenshot": "https://raw.githubusercontent.com/p1e2r/tether/1e150801ccabdb1499387ebb251263cc4161d659/docs/screenshots/tour.gif"
+}
