@@ -1,0 +1,9 @@
+{
+  "name": "gpui-empty-states",
+  "description": "Empty states with animated isometric illustrations for GPUI apps.",
+  "category": "Libraries",
+  "repo_url": "https://github.com/remcostoeten/gpui-empty-states",
+  "website_url": "https://www.remcostoeten.nl/packages/gpui-empty-states",
+  "icon": "https://raw.githubusercontent.com/remcostoeten/gpui-empty-states/e733d0fef8f66ceeb7da225fa7281a65bda5cae9/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/remcostoeten/gpui-empty-states/e733d0fef8f66ceeb7da225fa7281a65bda5cae9/docs/catalog-themes.png"
+}
