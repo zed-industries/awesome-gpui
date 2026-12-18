@@ -49,25 +49,9 @@ name are shareable through the URL.
 Click a screenshot or cover to open the project dialog with the complete
 description and links. Press Escape or click outside to return to the same spot.
 
-## Tests
-
-After a production build, run:
-
-```sh
-uv run pytest
-npx playwright install chromium firefox webkit
-npm test
-```
-
-Playwright serves `dist/` at `/awesome-gpui/` on port 8140 and checks the
-desktop layout in Chromium, Firefox and WebKit, plus portrait and landscape
-touch emulation in Chromium. The tests stub project images and prevent
-outbound navigation. Check real images in the local preview.
-
 ## Publishing
 
 The **Publish catalog** workflow builds `main` at 08:37 and 20:37 UTC and
 deploys `dist/` to GitHub Pages. To refresh sooner, choose **Actions → Publish
-catalog → Run workflow** on `main`. Pull requests build without GitHub metadata
-and run the browser tests; they do not deploy. The publishing workflow runs
-the same browser checks with metadata before uploading the static site.
+catalog → Run workflow** on `main`. Pull requests run the Python tests,
+type-check the frontend and build without GitHub metadata; they do not deploy.

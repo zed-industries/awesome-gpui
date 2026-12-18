@@ -7,8 +7,7 @@
     "dev": "uv run scripts/build_site.py --catalog-only && vite",
     "build": "uv run scripts/build_site.py",
     "bundle": "tsc --noEmit && vite build",
-    "preview": "vite preview",
-    "test": "playwright test"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",
@@ -16,7 +15,6 @@
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.0",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",

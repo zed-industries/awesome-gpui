@@ -4,4 +4,3 @@ __pycache__/
 /dist/
 /node_modules/
 /site/public/catalog.json
-/test-results/
