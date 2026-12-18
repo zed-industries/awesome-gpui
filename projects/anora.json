@@ -1,0 +1,10 @@
+{
+  "name": "Anora",
+  "description": "A Windows music player for YouTube Music, Spotify playlists and local files, with word-by-word synced lyrics, gapless playback, crossfade and an equalizer.",
+  "category": "Apps",
+  "tags": ["Audio", "Media"],
+  "repo_url": "https://github.com/skidium/Anora",
+  "website_url": "https://skidium.github.io/Anora/",
+  "icon": "https://raw.githubusercontent.com/skidium/Anora/cafc31497cd370bc9b58a4a1c778d20c74cfe56f/.github/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/skidium/Anora/cafc31497cd370bc9b58a4a1c778d20c74cfe56f/.github/assets/player.png"
+}
