@@ -38,14 +38,15 @@ def load_catalog(directory=ROOT / "projects"):
             entry = json.loads(path.read_text(encoding="utf-8"))
         except ValueError as error:
             raise ValueError(f"{path}: {error}") from error
-        error = next(validator.iter_errors(entry), None)
-        if error is not None:
+        for error in validator.iter_errors(entry):
             raise ValueError(f"{path}: {error.json_path}: {error.message}")
 
         tags = entry.get("tags", [])
         expected = sorted(tags, key=str.casefold)
         if tags != expected:
-            raise ValueError(f"{path}: $.tags: expected alphabetical order: {json.dumps(expected)}")
+            raise ValueError(
+                f"{path}: $.tags: expected alphabetical order: {json.dumps(expected)}"
+            )
 
         for field in ("repo_url", "website_url"):
             if field not in entry:
@@ -53,7 +54,9 @@ def load_catalog(directory=ROOT / "projects"):
             url = entry[field]
             key = url_key(url)
             if key in urls:
-                raise ValueError(f"{path}: duplicate project URL {url} (also in {urls[key]})")
+                raise ValueError(
+                    f"{path}: duplicate project URL {url} (also in {urls[key]})"
+                )
             urls[key] = path
 
         fields = [field for field in properties if field in entry]
@@ -66,8 +69,7 @@ def load_catalog(directory=ROOT / "projects"):
     if invalid_images:
         raise ValueError(
             "Use raw image URLs pinned to full commit IDs or direct GitHub attachment URLs "
-            "(see CONTRIBUTING.md):\n"
-            + "\n".join(invalid_images)
+            "(see CONTRIBUTING.md):\n" + "\n".join(invalid_images)
         )
     categories = properties["category"]["enum"]
     return {"categories": categories, "projects": projects}

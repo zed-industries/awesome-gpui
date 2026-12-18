@@ -7,17 +7,23 @@ import shutil
 import subprocess
 
 from dotenv import load_dotenv
-
-from fetch_github_metadata import add_metadata, restore_metadata
+from metadata import refresh_metadata
+from metadata.github import GitHubProvider
 from validate_projects import ROOT, load_catalog
 
 
-def main():
+def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--github-metadata", action="store_true",
-                        help="Fetch GitHub repository stars and activity")
-    parser.add_argument("--catalog-only", action="store_true",
-                        help="Generate catalog.json for the Vite development server")
+    parser.add_argument(
+        "--github-metadata",
+        action="store_true",
+        help="Fetch GitHub repository stars and activity",
+    )
+    parser.add_argument(
+        "--catalog-only",
+        action="store_true",
+        help="Generate catalog.json for the Vite development server",
+    )
     args = parser.parse_args()
     try:
         catalog = load_catalog()
@@ -28,9 +34,10 @@ def main():
         load_dotenv(ROOT / ".env")
         token = os.environ.get("GITHUB_TOKEN")
         if not token:
-            parser.error("--github-metadata requires GITHUB_TOKEN to avoid GitHub's anonymous rate limit")
-        restore_metadata(projects)
-        add_metadata(projects, token)
+            parser.error(
+                "--github-metadata requires GITHUB_TOKEN to avoid GitHub's anonymous rate limit"
+            )
+        refresh_metadata(projects, github=GitHubProvider(token))
     # Vite serves public/ in development and copies it unchanged into dist/.
     output = ROOT / "site" / "public" / "catalog.json"
     output.write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
@@ -38,7 +45,9 @@ def main():
         return
     npm = shutil.which("npm")
     if not npm or not (ROOT / "node_modules" / "vite").is_dir():
-        parser.error("Install Node.js 22.12+ and run `npm ci` from the repository root first")
+        parser.error(
+            "Install Node.js 22.12+ and run `npm ci` from the repository root first"
+        )
     env = os.environ.copy()
     env.pop("GITHUB_TOKEN", None)
     subprocess.run([npm, "run", "bundle"], cwd=ROOT, env=env, check=True)

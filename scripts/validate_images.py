@@ -26,7 +26,9 @@ def is_allowed_image(url):
     # the path. Don't let browser path normalization change the selected ref.
     if any(part in ("", ".", "..") for part in url.removeprefix("https://").split("/")):
         return False
-    return any(re.fullmatch(rf"https://{route}/[A-Za-z0-9_./+@~-]+", url) for route in ROUTES)
+    return any(
+        re.fullmatch(rf"https://{route}/[A-Za-z0-9_./+@~-]+", url) for route in ROUTES
+    )
 
 
 def image_errors(path, entry):
