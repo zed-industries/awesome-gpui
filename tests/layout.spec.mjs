@@ -171,9 +171,13 @@ test("hover, press, and focus do not move targets or clip details", async ({ pag
     if (event.target.closest("a")) event.preventDefault();
   }));
   async function check(target, press = true) {
-    await target.scrollIntoViewIfNeeded();
+    // Center distant links before measuring. Locator.hover() can scroll WebKit
+    // again, which changes viewport coordinates even when the layout is stable.
+    await target.evaluate(element => element.scrollIntoView({ block: "center", inline: "nearest" }));
+    await expect(target).toBeInViewport();
     const before = await target.boundingBox();
-    await target.hover();
+    await page.mouse.move(before.x + before.width / 2, before.y + before.height / 2);
+    await expect.poll(() => target.evaluate(element => element.matches(":hover"))).toBe(true);
     expect(await target.boundingBox()).toEqual(before);
     if (await target.evaluate(e => e.matches("a"))) {
       await activate(target, isMobile);

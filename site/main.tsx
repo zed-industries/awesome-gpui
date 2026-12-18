@@ -106,7 +106,7 @@ function App({ projects, categories, names }: Catalog & { names: string[] }) {
     <nav ref={nav} id="categories" aria-label="Project category">
       {categories.map(name => <button key={name} aria-pressed={category === name} onClick={() => update({ category: name })}>
         <span className="category-label">
-          {name || "All"}
+          <span>{name || "All"}</span>
           <span aria-hidden="true">{name || "All"}</span>
         </span>
         <span className="count">{counts.get(name) ?? 0}</span>

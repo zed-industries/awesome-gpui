@@ -96,10 +96,12 @@ kbd { border: var(--panel-border); padding: 0 .32rem; border-radius: .25rem; fon
 }
 #categories button:hover, #categories button[aria-pressed="true"] { color: var(--text); }
 #categories button[aria-pressed="true"] { border-color: light-dark(var(--text), var(--accent)); }
-/* Reserve the bold label's width without adding a second line. */
-.category-label { white-space: nowrap; }
-.category-label [aria-hidden] { display: block; height: 0; visibility: hidden; }
-.category-label [aria-hidden], [aria-pressed="true"] .category-label { font-weight: var(--active-weight); }
+/* Measure both weights: fallback fonts can be wider at the regular weight. */
+.category-label { display: grid; white-space: nowrap; }
+.category-label > span { grid-area: 1 / 1; }
+.category-label [aria-hidden] { visibility: hidden; }
+[aria-pressed="false"] .category-label [aria-hidden],
+[aria-pressed="true"] .category-label :first-child { font-weight: var(--active-weight); }
 .count { font-size: .72rem; border-radius: .3rem; padding: .08rem .38rem; background: var(--soft); }
 #categories .count { width: calc(3ch + .76rem); }
 [aria-pressed="true"] .count { color: light-dark(#fff, #bdd3ff); background: light-dark(var(--text), var(--chip)); }
