@@ -1,0 +1,9 @@
+{
+  "name": "Alacrterm",
+  "description": "A cross-platform desktop terminal and SSH client built with Rust, GPUI, GPUI Kit, and Alacritty, featuring tabs, split panes, SFTP file management with a preview editor, real-time Linux host monitoring, and bundled X11 forwarding.",
+  "category": "Apps",
+  "tags": ["Files", "Remote Access", "Terminals"],
+  "repo_url": "https://github.com/zephyraluco/alacrterm",
+  "icon": "https://raw.githubusercontent.com/zephyraluco/alacrterm/3ae1cff6d1c031563cc60dd02144d4b8b24de15f/assets/app-icon-256.png",
+  "screenshot": "https://raw.githubusercontent.com/zephyraluco/alacrterm/3ae1cff6d1c031563cc60dd02144d4b8b24de15f/docs/screenshots/ssh-terminal.jpg"
+}
