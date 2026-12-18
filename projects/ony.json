@@ -1,0 +1,9 @@
+{
+  "name": "Ony",
+  "description": "A security-first remote connection manager that keeps SSH, SFTP, RDP and VNC sessions, SQL databases and web consoles in one window, with connections stored in an encrypted, signed file.",
+  "category": "Apps",
+  "tags": ["Data", "Remote Access", "Terminals"],
+  "repo_url": "https://github.com/Sceptive/Ony",
+  "icon": "https://raw.githubusercontent.com/Sceptive/Ony/8f5bb9bc33adf1b57a61fd7355142fed42984846/packaging/linux/icons/512x512/app.ony.Ony.png",
+  "screenshot": "https://raw.githubusercontent.com/Sceptive/Ony/8f5bb9bc33adf1b57a61fd7355142fed42984846/docs/media/hero-ssh.png"
+}
