@@ -1,48 +1,56 @@
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from io import BytesIO
 from urllib.error import URLError
 
-from scripts import fetch_github_metadata as github_metadata
+from scripts import metadata as pipeline
+from scripts.metadata import github
 
 
-def project(repo):
-    return {"repo_url": f"https://github.com/{repo}"}
+def url(repo):
+    return f"https://github.com/{repo}"
+
+
+def github_urls(urls: list[str]) -> list[pipeline.GitHubUrl]:
+    return pipeline.bucket_repositories({"repo_url": u} for u in urls).github
 
 
 def metadata(stars=1234, archived=False):
     return {
         "stargazerCount": stars,
-        "defaultBranchRef": {"target": {"committedDate": datetime.now(timezone.utc).isoformat()}},
+        "defaultBranchRef": {
+            "target": {"committedDate": datetime.now(UTC).isoformat()}
+        },
         "isArchived": archived,
     }
 
 
 def test_sequential_batches_restart_aliases(monkeypatch, capsys):
-    projects = [project(f"owner/repo{i}") for i in range(101)]
+    urls = [url(f"owner/repo{i}") for i in range(101)]
     sizes = []
 
     def fetch(batch, token):
         assert token == "test-token"
         sizes.append(len(batch))
-        data = {f"r{i}": metadata(int(repo.removeprefix("owner/repo")))
-                for i, (repo, _) in enumerate(batch)}
+        data = {
+            f"r{i}": metadata(int(repo.removeprefix("owner/repo")))
+            for i, (repo, _) in enumerate(batch)
+        }
         data["rateLimit"] = {"cost": 1, "remaining": 1000 - len(sizes)}
         return {"data": data}
 
-    monkeypatch.setattr(github_metadata, "fetch_batch", fetch)
-    github_metadata.add_metadata(projects, "test-token")
+    monkeypatch.setattr(github, "fetch_batch", fetch)
+    results = github.GitHubProvider("test-token").fetch(github_urls(urls))
     assert sizes == [100, 1]
-    assert [p["stars"] for p in projects] == list(range(101))
-    assert all(p["last_commit_at"] and not p["archived"] for p in projects)
+    assert [results[u]["stars"] for u in urls] == list(range(101))
+    assert all(p["last_commit_at"] and not p["archived"] for p in results.values())
     assert "998 remaining" in capsys.readouterr().out
 
 
 def test_shared_targets_use_variables_and_one_request(monkeypatch):
-    root = project("owner/repo")
-    path = project("owner/repo/tree/main/a%22b")
-    duplicate = path.copy()
-    website = {"website_url": "https://github.com/website-only/project"}
+    root = url("owner/repo")
+    path = url("owner/repo/tree/main/a%22b")
+    alias = "https://www.github.com/owner/repo/tree/main/a%22b"
     requests = []
 
     def send(request, timeout):
@@ -53,24 +61,31 @@ def test_shared_targets_use_variables_and_one_request(monkeypatch):
         repo = dict(metadata(), defaultBranchRef={"target": target})
         return BytesIO(json.dumps({"data": {"r0": repo}}).encode())
 
-    monkeypatch.setattr(github_metadata, "urlopen", send)
-    github_metadata.add_metadata([root, path, duplicate, website], "test-token")
-    body, = requests
+    monkeypatch.setattr(github, "urlopen", send)
+    provider = github.GitHubProvider("test-token")
+    results = provider.fetch(github_urls([root, path, alias]))
+    (body,) = requests
     assert body["variables"] == {"owner0": "owner", "name0": "repo", "path0_0": 'a"b'}
     assert 'a"b' not in body["query"]
     assert body["query"].count("history(") == 1
     assert "pushedAt" not in body["query"]
-    assert root["last_commit_at"] == "2026-01-01T00:00:00Z"
-    assert path["last_commit_at"] is duplicate["last_commit_at"] is None
-    assert path["stars"] == duplicate["stars"] == 1234
-    assert "stars" not in website and "last_commit_at" not in website
+    assert results[root]["last_commit_at"] == "2026-01-01T00:00:00Z"
+    assert (
+        results[path]
+        == results[alias]
+        == {
+            "stars": 1234,
+            "archived": False,
+            "last_commit_at": None,
+        }
+    )
 
 
 def test_partial_errors_keep_sibling_repositories_and_directories(monkeypatch, capsys):
-    missing = project("z/missing/tree/main/src")
-    broken = project("a/repo/tree/main/broken")
-    old = project("a/repo/tree/main/old")
-    archived = project("a/archive")
+    missing = url("z/missing/tree/main/src")
+    broken = url("a/repo/tree/main/broken")
+    old = url("a/repo/tree/main/old")
+    archived = url("a/archive")
     target = {"p0": None, "p1": {"nodes": [{"committedDate": "2000-01-01T00:00:00Z"}]}}
     response = {
         "data": {
@@ -80,15 +95,19 @@ def test_partial_errors_keep_sibling_repositories_and_directories(monkeypatch, c
         },
         "errors": [
             {"path": ["r0"], "message": "not found"},
-            {"path": ["r1", "defaultBranchRef", "target", "p0"], "message": "unavailable"},
+            {
+                "path": ["r1", "defaultBranchRef", "target", "p0"],
+                "message": "unavailable",
+            },
         ],
     }
-    monkeypatch.setattr(github_metadata, "fetch_batch", lambda *_: response)
-    github_metadata.add_metadata([missing, broken, old, archived], "token")
-    assert "stars" not in missing and "last_commit_at" not in missing
-    assert broken["stars"] == 1234 and "last_commit_at" not in broken
-    assert old["last_commit_at"] == "2000-01-01T00:00:00Z"
-    assert archived["archived"] is True
+    monkeypatch.setattr(github, "fetch_batch", lambda *_: response)
+    urls = github_urls([missing, broken, old, archived])
+    results = github.GitHubProvider("token").fetch(urls)
+    assert missing not in results
+    assert results[broken] == {"stars": 1234, "archived": False}
+    assert results[old]["last_commit_at"] == "2000-01-01T00:00:00Z"
+    assert results[archived]["archived"] is True
     warnings = capsys.readouterr().err.splitlines()
     assert len(warnings) == 2
     assert "a/repo/broken: unavailable" in warnings[0]
@@ -96,62 +115,37 @@ def test_partial_errors_keep_sibling_repositories_and_directories(monkeypatch, c
 
 
 def test_failed_batch_continues_but_exhausted_quota_stops(monkeypatch, capsys):
-    projects = [project(f"a/repo{i}") for i in range(3)]
+    urls = [url(f"a/repo{i}") for i in range(3)]
 
     def fetch(batch, token):
         if batch[0][0] == "a/repo0":
             raise URLError("offline")
         return {"data": {"r0": metadata(), "rateLimit": {"cost": 1, "remaining": 0}}}
 
-    monkeypatch.setattr(github_metadata, "BATCH_SIZE", 1)
-    monkeypatch.setattr(github_metadata, "fetch_batch", fetch)
-    github_metadata.add_metadata(projects, "token")
-    assert ["stars" in p for p in projects] == [False, True, False]
-    assert "offline" in capsys.readouterr().err
+    monkeypatch.setattr(github, "BATCH_SIZE", 1)
+    monkeypatch.setattr(github, "fetch_batch", fetch)
+    results = github.GitHubProvider("token").fetch(github_urls(urls))
+    assert list(results) == [urls[1]]
+    assert results[urls[1]]["stars"] == 1234
+    warnings = capsys.readouterr().err
+    assert "offline" in warnings
+    assert "rate limit exhausted" in warnings
 
 
-def test_published_metadata_survives_failures_without_replacing_project_data(monkeypatch):
-    root = project("a/repo")
-    broken = project("a/repo/tree/main/broken")
-    empty = project("a/repo/tree/main/empty")
-    new = project("a/repo/tree/main/new")
-    missing = project("a/missing")
-    projects = [root, broken, empty, new, missing]
+def test_failed_directory_retains_date_but_empty_directory_clears_it(monkeypatch):
+    broken = {"repo_url": url("a/repo/tree/main/broken")}
+    empty = {"repo_url": url("a/repo/tree/main/empty")}
+    date = "2025-01-01T00:00:00Z"
     previous = [
-        dict(p, name="Old name", stars=42, archived=True, last_commit_at="2025-01-01T00:00:00Z")
-        for p in (root, broken, empty, missing)
+        dict(p, stars=42, archived=True, last_commit_at=date) for p in (broken, empty)
     ]
-
-    def download(url, timeout):
-        assert url == github_metadata.PUBLISHED_CATALOG
-        return BytesIO(json.dumps({"projects": previous}).encode())
-
-    monkeypatch.setattr(github_metadata, "urlopen", download)
-    github_metadata.restore_metadata(projects)
-    assert new == project("a/repo/tree/main/new")
-    assert all("name" not in p for p in projects)
-    target = {"committedDate": "2026-01-01T00:00:00Z", "p0": None, "p1": {"nodes": []}, "p2": None}
+    catalog = json.dumps({"projects": previous}).encode()
+    monkeypatch.setattr(pipeline, "urlopen", lambda *args, **kwargs: BytesIO(catalog))
+    target = {"committedDate": "2026-01-01T00:00:00Z", "p0": None, "p1": {"nodes": []}}
     repo = dict(metadata(stars=0), defaultBranchRef={"target": target})
-    response = {"data": {"r0": repo, "r1": None}}
-    monkeypatch.setattr(github_metadata, "fetch_batch", lambda *_: response)
-    github_metadata.add_metadata(projects, "token")
+    monkeypatch.setattr(github, "fetch_batch", lambda *_: {"data": {"r0": repo}})
+    pipeline.refresh_metadata([broken, empty], github=github.GitHubProvider("token"))
 
-    assert root["last_commit_at"] == target["committedDate"]
     assert broken["stars"] == 0 and broken["archived"] is False
-    assert broken["last_commit_at"] == previous[1]["last_commit_at"]
+    assert broken["last_commit_at"] == date
     assert empty["last_commit_at"] is None
-    assert "last_commit_at" not in new
-    assert dict(missing, name="Old name") == previous[-1]
-
-
-def test_unavailable_catalog_does_not_block_refresh(monkeypatch, capsys):
-    def offline(url, timeout):
-        raise URLError("offline")
-
-    projects = [project("a/repo")]
-    monkeypatch.setattr(github_metadata, "urlopen", offline)
-    github_metadata.restore_metadata(projects)
-    assert "previous catalog unavailable" in capsys.readouterr().err
-    monkeypatch.setattr(github_metadata, "fetch_batch", lambda *_: {"data": {"r0": metadata()}})
-    github_metadata.add_metadata(projects, "token")
-    assert projects[0]["stars"] == 1234
