@@ -21,10 +21,19 @@ jobs:
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
       - name: Build catalog with GitHub stars and activity
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: uv run --locked scripts/build_site.py --github-metadata
+      - name: Install browser test dependencies
+        run: npx playwright install --with-deps chromium firefox webkit
+      - name: Check the Pages build
+        run: npm test
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist

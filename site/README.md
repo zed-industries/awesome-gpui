@@ -1,15 +1,30 @@
 # Catalog website
 
-From the repository root:
+The site uses React, Base UI, TypeScript and Vite. Install `uv` and Node.js
+22.12 or newer (CI uses Node 24). From the repository root:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. The dev command validates the project
+files and generates `site/public/catalog.json` before starting Vite. Frontend
+edits hot reload. After changing project data, regenerate the catalog with
+`uv run scripts/build_site.py --catalog-only` and refresh the page.
+
+## Production build
 
 ```sh
 uv run scripts/build_site.py
-uv run python -m http.server --bind 127.0.0.1 --directory dist 8000
+npm run preview
 ```
 
-Open http://localhost:8000. Build again after changing project data or site files.
-`dist/` is disposable and not checked in. No GitHub login, metadata fetch, or
-deployment is required.
+`npm run build` runs the same Python command. Python validates the data and
+writes the catalog, then runs `npm run bundle` to type-check and build `dist/`.
+Vite fingerprints the JS and CSS, uses relative asset paths and copies
+`site/public/` unchanged. `dist/` and the generated catalog are disposable.
+No GitHub login, metadata fetch or deployment is required.
 
 To try **Stars** with live counts, supply `GITHUB_TOKEN` through your
 environment or local `.env`, then run `uv run scripts/build_site.py --github-metadata`.
@@ -34,9 +49,25 @@ name are shareable through the URL.
 Click a screenshot or cover to open the project dialog with the complete
 description and links. Press Escape or click outside to return to the same spot.
 
+## Tests
+
+After a production build, run:
+
+```sh
+uv run pytest
+npx playwright install chromium firefox webkit
+npm test
+```
+
+Playwright serves `dist/` at `/awesome-gpui/` on port 8140 and checks the
+desktop layout in Chromium, Firefox and WebKit, plus portrait and landscape
+touch emulation in Chromium. The tests stub project images and prevent
+outbound navigation. Check real images in the local preview.
+
 ## Publishing
 
 The **Publish catalog** workflow builds `main` at 08:37 and 20:37 UTC and
 deploys `dist/` to GitHub Pages. To refresh sooner, choose **Actions → Publish
 catalog → Run workflow** on `main`. Pull requests build without GitHub metadata
-and check JavaScript syntax; they do not deploy.
+and run the browser tests; they do not deploy. The publishing workflow runs
+the same browser checks with metadata before uploading the static site.
