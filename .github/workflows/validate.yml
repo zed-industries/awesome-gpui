@@ -10,6 +10,10 @@ on:
       - projects.schema.json
       - pyproject.toml
       - uv.lock
+      - package.json
+      - package-lock.json
+      - tsconfig.json
+      - vite.config.ts
       - scripts/validate_projects.py
       - scripts/validate_images.py
       - scripts/fetch_github_metadata.py
@@ -35,8 +39,11 @@ jobs:
       - name: Test catalog validation and GitHub metadata
         run: uv run pytest
 
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
       - name: Validate project data and build static catalog
         run: uv run --locked scripts/build_site.py
-
-      - name: Check JavaScript syntax
-        run: node --check dist/catalog.js

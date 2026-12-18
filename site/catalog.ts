@@ -1,0 +1,88 @@
+export interface Project {
+  name: string;
+  description: string;
+  category: string;
+  tags?: string[];
+  repo_url?: string;
+  website_url?: string;
+  icon?: string;
+  screenshot?: string;
+  stars?: number;
+  archived?: boolean;
+  last_commit_at?: string | null;
+}
+
+export interface Catalog {
+  categories: string[];
+  projects: Project[];
+}
+
+export const sorts = { stars: "Stars", az: "Name" };
+export type Sort = keyof typeof sorts;
+
+export interface Filters {
+  category: string;
+  query: string;
+  tag: string;
+  archived: boolean;
+  sort: Sort;
+}
+
+export function supportsTags(category: string) {
+  return !category || category === "Apps";
+}
+
+export function readFilters(categories: string[], names: string[], defaultCategory: string): Filters {
+  const params = new URLSearchParams(location.search);
+  const request = params.get("category");
+  const category = request !== null && categories.includes(request) ? request : defaultCategory;
+  const tag = params.get("tag") ?? "";
+  return {
+    category,
+    tag: supportsTags(category) && names.includes(tag) ? tag : "",
+    query: params.get("q") ?? "",
+    archived: params.get("archived") === "1",
+    sort: params.get("sort") === "az" ? "az" : "stars",
+  };
+}
+
+export function writeFilters(filters: Filters, defaultCategory: string) {
+  const url = new URL(location.href);
+  const params = url.searchParams;
+  for (const key of ["view", "type", "category", "tag", "q", "sort", "archived"]) params.delete(key);
+  if (filters.category !== defaultCategory) params.set("category", filters.category);
+  if (filters.tag) params.set("tag", filters.tag);
+  if (filters.query) params.set("q", filters.query);
+  if (filters.sort !== "stars") params.set("sort", filters.sort);
+  if (filters.archived) params.set("archived", "1");
+  history.replaceState(null, "", url);
+}
+
+export const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
+
+export function projectOrders(projects: Project[]) {
+  const az = projects.toSorted((a, b) => collator.compare(a.name, b.name));
+  // Stable sort preserves name order for ties, including missing counts.
+  const stars = az.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+  return { az, stars };
+}
+
+export function filterProjects(projects: Project[], names: string[], filters: Filters) {
+  const { category, query, tag, archived } = filters;
+  const words = query.trim().toLowerCase().split(/\s+/);
+  const categories = new Map<string, number>();
+  const tags = new Map<string, number>([["", 0], ...names.map(name => [name, 0] as const)]);
+  const matches = new Set<Project>();
+  for (const project of projects) {
+    if (!archived && project.archived) continue;
+    const text = `${project.name} ${project.description}`.toLowerCase();
+    if (!words.every(word => text.includes(word))) continue;
+
+    // Each facet counts matches before applying its own selection.
+    for (const key of ["", project.category]) categories.set(key, (categories.get(key) ?? 0) + 1);
+    if (category && project.category !== category) continue;
+    for (const key of ["", ...(project.tags ?? [])]) tags.set(key, (tags.get(key) ?? 0) + 1);
+    if (!tag || project.tags?.includes(tag)) matches.add(project);
+  }
+  return { categories, tags, matches };
+}
