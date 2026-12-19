@@ -1,0 +1,9 @@
+{
+  "name": "RunItBack",
+  "description": "Instant replay, recording, streaming and screenshots for Windows games, with an Alt+Z overlay that opens over the game, encoded on NVIDIA, AMD or Intel graphics cards.",
+  "category": "Apps",
+  "tags": ["Gaming", "Media"],
+  "repo_url": "https://github.com/skidium/runitback",
+  "icon": "https://raw.githubusercontent.com/skidium/runitback/dbfc6b38622284b8da3da9e0c20263bb51e63a4f/.github/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/skidium/runitback/dbfc6b38622284b8da3da9e0c20263bb51e63a4f/.github/assets/menu.png"
+}
