@@ -1,0 +1,9 @@
+{
+  "name": "BoltTorrent",
+  "description": "A BitTorrent client for Windows and macOS with a Rust engine, RSS, search and a qBittorrent-compatible Web API.",
+  "category": "Apps",
+  "tags": ["Files"],
+  "repo_url": "https://github.com/Piwqust/BoltTorrent",
+  "icon": "https://raw.githubusercontent.com/Piwqust/BoltTorrent/b2e0d012946c06a7d0f0fad839cb50f916aec5b8/crates/bolttorrent_services/icons/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/Piwqust/BoltTorrent/b2e0d012946c06a7d0f0fad839cb50f916aec5b8/docs/media/details-dark.png"
+}
