@@ -1,0 +1,10 @@
+{
+  "name": "NekoDrop",
+  "description": "Native Apple AirDrop (AWDL), Android Quick Share, Xiaomi Interconnectivity, and LocalSend on Windows over your laptop's built-in Wi-Fi card, without dropping offline.",
+  "category": "Apps",
+  "tags": ["Communication", "Files", "Utilities"],
+  "repo_url": "https://github.com/zheznanohana/nekodrop",
+  "website_url": "https://nekodrop.studiozhe.com/",
+  "icon": "https://raw.githubusercontent.com/zheznanohana/nekodrop/d677c2be949d9ba9deb02642dcdd61a553aa11d7/app/assets/nekodrop.png",
+  "screenshot": "https://raw.githubusercontent.com/zheznanohana/nekodrop/d677c2be949d9ba9deb02642dcdd61a553aa11d7/docs/screenshots/gpui-home-en.png"
+}
