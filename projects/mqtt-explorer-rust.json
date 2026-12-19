@@ -1,0 +1,7 @@
+{
+  "name": "MQTT Explorer Rust",
+  "description": "A cross-platform MQTT desktop client built with Rust and GPUI, with topic browsing, message inspection, publishing, subscribing, charts, local history, and optional local CLI/MCP integration.",
+  "category": "Apps",
+  "tags": ["Data", "Developer Tools", "Utilities"],
+  "repo_url": "https://github.com/HanHan666666/MQTT-Explorer-Rust"
+}
