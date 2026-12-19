@@ -1,0 +1,9 @@
+{
+  "name": "GPUI-RSX",
+  "description": "A Rust procedural macro that compiles JSX-like markup and Rust expressions into native GPUI calls.",
+  "category": "Libraries",
+  "repo_url": "https://github.com/wsafight/gpui-rsx",
+  "website_url": "https://wsafight.github.io/gpui-rsx/",
+  "icon": "https://raw.githubusercontent.com/wsafight/gpui-rsx/09326d22894bc8f073422570770a02293062f0f8/docs/public/favicon.svg",
+  "screenshot": "https://raw.githubusercontent.com/wsafight/gpui-rsx/09326d22894bc8f073422570770a02293062f0f8/docs/public/incident-console.webp"
+}
