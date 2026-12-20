@@ -1,0 +1,9 @@
+{
+  "name": "SkillsMate",
+  "description": "A desktop app for managing the skills.sh skills of Claude Code, Codex, Cursor and 70+ other coding agents.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/homielab/skillsmate",
+  "icon": "https://raw.githubusercontent.com/homielab/skillsmate/0bdae4843ce90e50a43a6d2a5a90934c53eb1266/packaging/icons/skillsmate-512.png",
+  "screenshot": "https://raw.githubusercontent.com/homielab/skillsmate/0bdae4843ce90e50a43a6d2a5a90934c53eb1266/docs/screenshots/overview.png"
+}
