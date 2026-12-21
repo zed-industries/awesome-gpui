@@ -1,0 +1,9 @@
+{
+  "name": "Coris",
+  "description": "An agent development environment: run Claude Code, Codex and other ACP agents side by side, each in its own worktree, and review what they changed with an editor, terminal and Git graph.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/corisdev/coris",
+  "icon": "https://raw.githubusercontent.com/corisdev/coris/0d95868e870e0b13464c0e26475e9941e6a27206/assets/brand/coris-app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/corisdev/coris/0d95868e870e0b13464c0e26475e9941e6a27206/assets/readme/screenshot.png"
+}
