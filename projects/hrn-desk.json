@@ -1,0 +1,9 @@
+{
+  "name": "hrn-desk",
+  "description": "Native GPUI desktop client for the hrn coding-agent daemon with a fleet inbox, live transcripts, in-place approvals, and raw PTY access.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Terminals"],
+  "repo_url": "https://github.com/hrn-rs/hrn-desk",
+  "icon": "https://raw.githubusercontent.com/hrn-rs/hrn-desk/79d00dd7461f160ca0dddb1d10d7a6e2b66bff46/assets/hrn-desk-256.png",
+  "screenshot": "https://raw.githubusercontent.com/hrn-rs/hrn-desk/79d00dd7461f160ca0dddb1d10d7a6e2b66bff46/docs/assets/hrn_01_transcript_framed.png"
+}
