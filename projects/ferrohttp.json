@@ -1,0 +1,8 @@
+{
+  "name": "ferrohttp",
+  "description": "A native Rust and GPUI API client with Git-tracked .http collections, a headless CLI test runner, and a built-in stdio MCP server.",
+  "category": "Apps",
+  "tags": ["APIs", "Developer Tools"],
+  "repo_url": "https://github.com/joe-shenouda/ferrohttp",
+  "website_url": "https://www.shenouda.nl/coding/"
+}
