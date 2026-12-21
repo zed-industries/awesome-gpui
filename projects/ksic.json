@@ -1,6 +1,6 @@
 {
   "name": "ksic",
-  "description": "A fast, light desktop workspace for Markdown notes, a plain .ics calendar and SVG drawings.",
+  "description": "An ultra lightweight desktop workspace for Markdown notes, a plain .ics calendar and SVG drawings.",
   "category": "Apps",
   "tags": ["Productivity", "Text Editors", "Writing"],
   "repo_url": "https://github.com/quesadx/ksic-notes",
