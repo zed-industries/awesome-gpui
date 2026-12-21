@@ -4,6 +4,6 @@
   "category": "Apps",
   "tags": ["Utilities"],
   "repo_url": "https://github.com/weihyo/ropy",
-  "icon": "https://raw.githubusercontent.com/weihyo/ropy/668cd20985840917dc4769c2770a913a05826432/assets/logo.png",
-  "screenshot": "https://raw.githubusercontent.com/weihyo/ropy-images/11e29a7a91bbda15cae6a58f756f7657832cf1ef/screenshots/2026-10-09/ropy-themes.png"
+  "icon": "https://raw.githubusercontent.com/weihyo/ropy/b2d1114097cc5b813b6207a86e959017684d0ecf/assets/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/weihyo/images/34ff2e79f84ff7b15919cb0fa9c404fdae1c59dd/ropy/hero.png"
 }
