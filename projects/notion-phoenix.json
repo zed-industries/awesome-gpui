@@ -1,0 +1,9 @@
+{
+  "name": "Notion Phoenix",
+  "description": "Unofficial, local-first Notion desktop client built in Rust and GPUI.",
+  "category": "Apps",
+  "tags": ["Productivity", "Writing"],
+  "repo_url": "https://github.com/yashjitpal/notion-phoenix",
+  "icon": "https://raw.githubusercontent.com/yashjitpal/notion-phoenix/67ab594552e9497df17434e8d367d60630d3ac1c/assets/phoenix-96.png",
+  "screenshot": "https://raw.githubusercontent.com/yashjitpal/notion-phoenix/67ab594552e9497df17434e8d367d60630d3ac1c/assets/showcase.png"
+}
