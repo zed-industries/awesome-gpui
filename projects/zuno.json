@@ -1,0 +1,9 @@
+{
+  "name": "Zuno",
+  "description": "A ridiculously fast, keyboard-driven, local-first API client for HTTP, GraphQL, WebSocket, SSE and gRPC, with requests stored as files you can commit to git.",
+  "category": "Apps",
+  "tags": ["APIs", "Developer Tools"],
+  "repo_url": "https://github.com/aryanjha256/zuno",
+  "icon": "https://raw.githubusercontent.com/aryanjha256/zuno/f1a7299778daa2bf0fc7882819f9f311ae9a9841/assets/icons/zuno.svg",
+  "screenshot": "https://raw.githubusercontent.com/aryanjha256/zuno/f1a7299778daa2bf0fc7882819f9f311ae9a9841/docs/demo.gif"
+}
