@@ -1,0 +1,10 @@
+{
+  "name": "Waftmail",
+  "description": "A fast, quiet email client for macOS, Windows and Linux. Works with Gmail, Outlook, IMAP and POP3, searches mail locally, warns about suspicious links and tracking pixels, and translates or drafts replies with the services you configure.",
+  "category": "Apps",
+  "tags": ["Communication", "Productivity"],
+  "repo_url": "https://github.com/peng2132/WaftMail",
+  "website_url": "https://waftmail.app/",
+  "icon": "https://raw.githubusercontent.com/peng2132/WaftMail/bbbaff3e0733903ae81499d8abdaa06e8ce7fee3/web/public/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/peng2132/WaftMail/bbbaff3e0733903ae81499d8abdaa06e8ce7fee3/docs/assets/waftmail-screenshot-en.png"
+}
