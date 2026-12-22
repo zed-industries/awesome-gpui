@@ -1,0 +1,10 @@
+{
+  "name": "Tape",
+  "description": "A music player for people who own their music. Sync your local library over Wi-Fi across desktop, iOS, and Android, with remote playback control, Elo track ranking, full-text search, and library care.",
+  "category": "Apps",
+  "tags": ["Audio"],
+  "repo_url": "https://github.com/timeteos/tape",
+  "website_url": "https://tapeplayer.app/",
+  "icon": "https://raw.githubusercontent.com/timeteos/tape/5baa569f2931d0a85b740e09861eee0eb2c5acef/assets/brand/tape-macos.png",
+  "screenshot": "https://raw.githubusercontent.com/timeteos/tape/5baa569f2931d0a85b740e09861eee0eb2c5acef/website/screenshots/desktop-and-mobile.png"
+}
