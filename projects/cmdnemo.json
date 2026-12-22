@@ -1,0 +1,9 @@
+{
+  "name": "CmdNemo",
+  "description": "A Linux terminal with a searchable library of saved commands, fill-in fields, per-project sessions, and tiled layouts.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Terminals"],
+  "repo_url": "https://github.com/drnocam/CmdNemo",
+  "icon": "https://raw.githubusercontent.com/drnocam/CmdNemo/52a8de179a6420a1b01580e78197cda57e1227b9/assets/icon/512.png",
+  "screenshot": "https://raw.githubusercontent.com/drnocam/CmdNemo/52a8de179a6420a1b01580e78197cda57e1227b9/docs/screenshots/main-en.png"
+}
