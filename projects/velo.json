@@ -1,0 +1,9 @@
+{
+  "name": "Velo",
+  "description": "An unofficial native WhatsApp desktop client for Windows, Linux, and Apple Silicon built with Rust, GPUI, and whatsapp-rust.",
+  "category": "Apps",
+  "tags": ["Communication"],
+  "repo_url": "https://github.com/Ruchin-Audichya/velo",
+  "icon": "https://raw.githubusercontent.com/Ruchin-Audichya/velo/2be283e0585811b6218ae5b587a6f2d56aa389c6/assets/velo-logo-256.png",
+  "screenshot": "https://raw.githubusercontent.com/Ruchin-Audichya/velo/2be283e0585811b6218ae5b587a6f2d56aa389c6/assets/readme/gallery-170.png"
+}
