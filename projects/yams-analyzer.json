@@ -1,0 +1,10 @@
+{
+  "name": "YAMS Analyzer",
+  "description": "Inspect media files and live streams. Trace a pixel to its reference frame, check timestamps and locate codec fields in the original bytes.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Media"],
+  "repo_url": "https://github.com/Leonezz/media-server/tree/master/analyzer/gpui",
+  "website_url": "https://yams.zhuwenq.cc/en/analyzer/",
+  "icon": "https://raw.githubusercontent.com/Leonezz/media-server/173c876ae284dd552a58e6eda2358f27f92cc645/analyzer/gpui/assets/analyzer.svg",
+  "screenshot": "https://raw.githubusercontent.com/Leonezz/media-server/de9b6ca96c5779d23fd5c84947f2192f98e8f9e0/landing/media/analyzer/en/reference.webp"
+}
