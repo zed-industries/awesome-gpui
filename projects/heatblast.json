@@ -1,0 +1,9 @@
+{
+  "name": "Heatblast",
+  "description": "A 🔥 ADE built on Git worktrees: run any number of coding agents in parallel. Stays bare bones on purpose: terminals, a small editor and the diff, each in its own tab. Free & Open Source (MIT).",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/biraj21/heatblast",
+  "icon": "https://raw.githubusercontent.com/biraj21/heatblast/01161e59cafbd242f66c66217a74436fdaa331a7/assets/logo/heatblast-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/biraj21/heatblast/01161e59cafbd242f66c66217a74436fdaa331a7/docs/heatblast-ss.png"
+}
