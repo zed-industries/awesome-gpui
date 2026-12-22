@@ -1,0 +1,10 @@
+{
+  "name": "Playhead",
+  "description": "A local music player with waveform seeking, per-device parametric EQ, and hot cues for DJ set prep.",
+  "category": "Apps",
+  "tags": ["Audio", "Media"],
+  "repo_url": "https://github.com/edinabazi/playhead",
+  "website_url": "https://playheadapp.com/",
+  "icon": "https://raw.githubusercontent.com/edinabazi/playhead/c87de505b509d0eb022794da5b0f5f5f2a644ae7/resources/playhead-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/edinabazi/playhead/c87de505b509d0eb022794da5b0f5f5f2a644ae7/docs/assets/playhead-dark.png"
+}
