@@ -1,0 +1,12 @@
+{
+  "name": "Tarbin",
+  "description": "A desktop app for installing and managing Linux applications from compressed archives. Written in Rust with GPUI.",
+  "category": "Apps",
+  "tags": [
+    "Files",
+    "Utilities"
+  ],
+  "repo_url": "https://github.com/Ijon6k/tarbin",
+  "icon": "https://raw.githubusercontent.com/Ijon6k/tarbin/1d5f8f8e7d5b317fabb3da368b1ec8b1c3e69963/assets/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/Ijon6k/tarbin/1d5f8f8e7d5b317fabb3da368b1ec8b1c3e69963/assets/screenshots/install-preview.jpg"
+}
