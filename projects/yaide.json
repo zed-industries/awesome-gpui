@@ -1,0 +1,9 @@
+{
+  "name": "yAIde",
+  "description": "A native IDE for directing the AI agents that write the code: Claude Code sessions, project status built from evidence, workflows with a person at each decision, and team approvals signed in git.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "website_url": "https://yaide.d9t.dev/",
+  "icon": "https://raw.githubusercontent.com/gatolgaj/homebrew-tap/4bd9baf00170c3d3ff8f4ee8970860f7eaee7d4d/assets/yaide-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/gatolgaj/homebrew-tap/4bd9baf00170c3d3ff8f4ee8970860f7eaee7d4d/assets/yaide-screenshot.png"
+}
