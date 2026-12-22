@@ -1,0 +1,10 @@
+{
+  "name": "Timbre",
+  "description": "Native GPUI desktop client for Timbre, a self-hosted multi-provider music server with local library mirroring, gapless playback, synced lyrics, and post-quantum TLS.",
+  "category": "Apps",
+  "tags": ["Audio", "Media"],
+  "repo_url": "https://github.com/gettimbre/timbre-client",
+  "website_url": "https://timbre.page",
+  "icon": "https://raw.githubusercontent.com/gettimbre/timbre-client/d1f97d33f1c8a97f58282e6889a5590fc6e87184/apps/timbre-desktop/assets/timbre.png",
+  "screenshot": "https://raw.githubusercontent.com/gettimbre/timbre-client/d1f97d33f1c8a97f58282e6889a5590fc6e87184/docs/assets/timbre_01_albums_framed.png"
+}
