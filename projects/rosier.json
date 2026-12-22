@@ -1,0 +1,10 @@
+{
+  "name": "Rosier",
+  "description": "A fast viewer for pictures, videos and comics on Windows, macOS and Linux. It opens a folder of 20,000 photos in about 0.3 s and shows up to four files side by side.",
+  "category": "Apps",
+  "tags": ["Media", "Reading"],
+  "repo_url": "https://github.com/nao1215/rosier",
+  "website_url": "https://nao1215.github.io/rosier/",
+  "icon": "https://raw.githubusercontent.com/nao1215/rosier/83cfea7ae28781a25a4e72634fe1ef01ce5cbc08/assets/rosier-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/nao1215/rosier/6178abe9f89662793c4e8a8f0819e6f81255a605/awesome-gpui/library.png"
+}
