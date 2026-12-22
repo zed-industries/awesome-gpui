@@ -1,0 +1,8 @@
+{
+  "name": "DeepL Rust",
+  "description": "An unofficial desktop client for DeepL on Windows, macOS (beta) and Linux that translates selected text, documents and screenshots with your own free or Pro DeepL account.",
+  "category": "Apps",
+  "tags": ["Productivity", "Utilities"],
+  "repo_url": "https://github.com/Piwqust/deepl-rust",
+  "screenshot": "https://raw.githubusercontent.com/Piwqust/deepl-rust/d78ededad940242df3261ec40afdceba32b5bed9/docs/screenshots/main-translate-dark.png"
+}
