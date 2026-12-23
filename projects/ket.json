@@ -1,0 +1,10 @@
+{
+  "name": "ket",
+  "description": "A native Mac app for running coding agents side by side, each in its own Git worktree, with an iPhone and iPad app for answering them.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/ketapp/ket",
+  "website_url": "https://ketapp.dev/",
+  "icon": "https://raw.githubusercontent.com/ketapp/ket/4e90c045e814ba216565cf4ca934f9efac073708/assets/ket.png",
+  "screenshot": "https://raw.githubusercontent.com/ketapp/ket/4e90c045e814ba216565cf4ca934f9efac073708/docs/images/ket.png"
+}
