@@ -1,0 +1,14 @@
+{
+  "name": "OmniPTY",
+  "description": "Opinionated terminal emulator for macOS and Linux: splits, workspaces, file tree and sessions built in. GPU-rendered, written in Rust and GPUI.",
+  "category": "Apps",
+  "tags": [
+    "Developer Tools",
+    "Files",
+    "Terminals"
+  ],
+  "repo_url": "https://github.com/omnipty-terminal/omnipty",
+  "website_url": "https://omnipty.com/",
+  "icon": "https://raw.githubusercontent.com/omnipty-terminal/omnipty/428acc60c7b6c90188e5219f29aa52d50479d383/assets/icon_1024.png",
+  "screenshot": "https://raw.githubusercontent.com/omnipty-terminal/omnipty/c0b24cbccf7fecbbfd943fc9d35ce6c21fc56244/assets/screenshots/main.webp"
+}
