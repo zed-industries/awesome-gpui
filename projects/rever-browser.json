@@ -1,0 +1,9 @@
+{
+  "name": "Rever Browser",
+  "description": "A desktop browser built with Servo and GPUI that records and maps the APIs a website calls.",
+  "category": "Apps",
+  "tags": ["APIs", "Browsers", "Developer Tools"],
+  "repo_url": "https://github.com/greekr4/rever-browser",
+  "icon": "https://raw.githubusercontent.com/greekr4/rever-browser/072bc21d4975fa691663608a33dac94288fd6e8c/resources/icon-macos.png",
+  "screenshot": "https://raw.githubusercontent.com/greekr4/rever-browser/072bc21d4975fa691663608a33dac94288fd6e8c/docs/media/readme/hero.png"
+}
