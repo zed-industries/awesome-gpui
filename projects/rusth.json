@@ -4,6 +4,7 @@
   "category": "Apps",
   "tags": ["Remote Access", "Terminals"],
   "repo_url": "https://github.com/jyungit/Rusth",
-  "icon": "https://raw.githubusercontent.com/jyungit/Rusth/c77341ef469daba57a89bb8f54e865321ed2d20b/assets/rusth.svg",
-  "screenshot": "https://raw.githubusercontent.com/jyungit/Rusth/c77341ef469daba57a89bb8f54e865321ed2d20b/docs/images/bash.png"
+  "website_url": "https://rusth.cc",
+  "icon": "https://raw.githubusercontent.com/jyungit/Rusth/d6d76c956553919e94291ac429bc5c08cc0537ab/assets/rusth.svg",
+  "screenshot": "https://raw.githubusercontent.com/jyungit/Rusth/d6d76c956553919e94291ac429bc5c08cc0537ab/docs/images/bash.png"
 }
