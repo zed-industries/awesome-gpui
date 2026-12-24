@@ -1,0 +1,10 @@
+{
+  "name": "Lucerna Presenter",
+  "description": "Free presentation software for churches and live events, with song lyrics, slides, video, timers and stage screens on multiple displays.",
+  "category": "Apps",
+  "tags": ["Media"],
+  "repo_url": "https://github.com/nilber79/lucerna-presenter",
+  "website_url": "https://nilber79.github.io/lucerna-presenter/",
+  "icon": "https://raw.githubusercontent.com/nilber79/lucerna-presenter/714261ec10601bcfe737e1d343b908bd848fbf9c/brand/logos/lucerna-app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/nilber79/lucerna-presenter/714261ec10601bcfe737e1d343b908bd848fbf9c/docs/img/present.webp"
+}
