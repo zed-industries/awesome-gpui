@@ -1,0 +1,10 @@
+{
+  "name": "Facet",
+  "description": "A screenshot and screen recording app for Windows 11 with Snipping Tool's keys, markup and text recognition. GPUI draws its Home and Settings windows; captures use its own Direct2D renderer.",
+  "category": "Apps",
+  "tags": ["Media", "Utilities"],
+  "repo_url": "https://github.com/candygoogy/facet",
+  "website_url": "https://facet.candygoogy.dev/",
+  "icon": "https://raw.githubusercontent.com/candygoogy/facet/0e11739ebba141d01c088add3941236b188e4dc7/site/public/media/facet.png",
+  "screenshot": "https://raw.githubusercontent.com/candygoogy/facet/0e11739ebba141d01c088add3941236b188e4dc7/docs/images/settings.gif"
+}
