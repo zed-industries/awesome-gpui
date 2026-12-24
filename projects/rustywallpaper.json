@@ -1,0 +1,12 @@
+{
+  "name": "RustyWallpaper",
+  "description": "A live wallpaper engine for Windows: video, images, GIFs, web pages and scene wallpapers, with a studio window and a tray resident.",
+  "category": "Apps",
+  "tags": [
+    "Media",
+    "Utilities"
+  ],
+  "repo_url": "https://github.com/pham-noah/rustywallpaper",
+  "icon": "https://raw.githubusercontent.com/pham-noah/rustywallpaper/bd6c9d313b439df21217edcb4404ae81d04951ff/assets-logo/png/mark-256.png",
+  "screenshot": "https://raw.githubusercontent.com/pham-noah/rustywallpaper/bd6c9d313b439df21217edcb4404ae81d04951ff/docs/screenshots/studio-installed.png"
+}
