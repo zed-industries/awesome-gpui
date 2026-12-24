@@ -4,5 +4,6 @@
   "category": "Apps",
   "tags": ["Audio", "Media"],
   "repo_url": "https://github.com/minittupoyo/aburio",
-  "icon": "https://raw.githubusercontent.com/minittupoyo/aburio/36a674725510a40cabf7c5203f501555464c9b66/assets/app/aburio.png"
+  "icon": "https://raw.githubusercontent.com/minittupoyo/aburio/36a674725510a40cabf7c5203f501555464c9b66/assets/app/aburio.png",
+  "screenshot": "https://raw.githubusercontent.com/minittupoyo/aburio/de60d1d7d03e9312166e729e48eb4930de74650e/docs/screenshot.png"
 }
