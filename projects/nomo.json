@@ -1,0 +1,10 @@
+{
+  "name": "Nomo",
+  "description": "A Typora-style Markdown editor rebuilt in Rust with GPUI. Edit the source and formatted text side by side with a shared undo history.",
+  "category": "Apps",
+  "tags": ["Text Editors", "Writing"],
+  "repo_url": "https://github.com/nomo-md/nomo",
+  "website_url": "https://nomo-md.pages.dev/en/",
+  "icon": "https://raw.githubusercontent.com/nomo-md/nomo/a48fd9b1be4506fe8db826c8e0b7be237a737f55/assets/128x128.png",
+  "screenshot": "https://raw.githubusercontent.com/nomo-md/nomo/a48fd9b1be4506fe8db826c8e0b7be237a737f55/assets/nomo-editor-en.gif"
+}
