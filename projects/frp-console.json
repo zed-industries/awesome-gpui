@@ -1,0 +1,9 @@
+{
+  "name": "FRP Console",
+  "description": "A cross-platform GPUI desktop console for managing multiple frpc tunnels, health checks, and frps server deployment.",
+  "category": "Apps",
+  "tags": ["Infrastructure", "Remote Access"],
+  "repo_url": "https://github.com/THEysh/FRP-Console",
+  "icon": "https://raw.githubusercontent.com/THEysh/FRP-Console/727707e682e31cd933010127f3574035ef0bb399/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/THEysh/FRP-Console/727707e682e31cd933010127f3574035ef0bb399/docs/screenshots/proxies-dark.png"
+}
