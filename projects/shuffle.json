@@ -1,0 +1,10 @@
+{
+  "name": "Shuffle",
+  "description": "A file manager for macOS with tabs, split panes, a fuzzy command palette, file previews, SFTP servers and custom themes.",
+  "category": "Apps",
+  "tags": ["Files"],
+  "repo_url": "https://github.com/WizenPainter/shuffle",
+  "website_url": "https://www.shuffleapp.co/",
+  "icon": "https://raw.githubusercontent.com/WizenPainter/shuffle/5279363f5b3dada0b1c9e08d73ef67c80234242a/icon_base.png",
+  "screenshot": "https://raw.githubusercontent.com/WizenPainter/shuffle/5279363f5b3dada0b1c9e08d73ef67c80234242a/docs/screenshot.png"
+}
