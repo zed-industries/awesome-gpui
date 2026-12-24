@@ -1,9 +1,10 @@
 {
   "name": "tablex",
-  "description": "A native database client for macOS covering PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis and ClickHouse, with schema-aware SQL completion, results streamed as Apache Arrow into a virtualized grid, an AI assistant and an MCP server.",
+  "description": "A fast, native, cross-platform database client for macOS, Linux and Windows, covering PostgreSQL, MySQL, SQL Server, Oracle, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Cassandra, Elasticsearch and more, with results streamed as Apache Arrow into a virtualized grid, dashboards, data compare, an AI assistant and an MCP server.",
   "category": "Apps",
-  "tags": ["Data"],
+  "tags": ["Data", "Developer Tools"],
   "repo_url": "https://github.com/tablex-org/tablex",
+  "website_url": "https://tablex-org.github.io/",
   "icon": "https://raw.githubusercontent.com/tablex-org/tablex-org.github.io/1513efd36c31324e7aff9dc72e9e7180e3f975fd/assets/apple-touch-icon.png",
-  "screenshot": "https://raw.githubusercontent.com/tablex-org/tablex/6460f3664816b1d35e24f011168e9a8f120a0fe2/.github/screenshots/sql-results.png"
+  "screenshot": "https://raw.githubusercontent.com/tablex-org/tablex/37e4068a291a3cf0c31c1497ed4ac059eb7af393/.github/screenshots/hero.png"
 }
