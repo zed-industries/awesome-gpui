@@ -1,0 +1,10 @@
+{
+  "name": "Kestrel",
+  "description": "A native desktop client for PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins with an optional read-only AI Copilot.",
+  "category": "Apps",
+  "tags": ["Data", "Developer Tools", "Infrastructure"],
+  "repo_url": "https://github.com/sequester0/kestrel",
+  "website_url": "https://usekestrel.dev/",
+  "icon": "https://raw.githubusercontent.com/sequester0/kestrel/b73e52656ca64a3c7b6d0163a6a799daa3f96c78/crates/app/assets/kestrel-icon-64.png",
+  "screenshot": "https://raw.githubusercontent.com/sequester0/kestrel/b73e52656ca64a3c7b6d0163a6a799daa3f96c78/docs/screenshots/kestrel-dark.png"
+}
