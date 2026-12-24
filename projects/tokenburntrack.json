@@ -1,0 +1,9 @@
+{
+  "name": "TokenBurnTrack",
+  "description": "A local-first desktop app that tracks token usage and cost across AI coding agents such as Claude Code, Codex, OpenCode and Gemini CLI.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/VagueMotion/TokenBurnTrack",
+  "icon": "https://raw.githubusercontent.com/VagueMotion/TokenBurnTrack/9ac74c763999886150d8e184ccde8a0263398ae9/packaging/icons/io.VagueMotion.TokenBurnTrack.png",
+  "screenshot": "https://raw.githubusercontent.com/VagueMotion/TokenBurnTrack/9ac74c763999886150d8e184ccde8a0263398ae9/docs/images/dashboard.png"
+}
