@@ -1,0 +1,10 @@
+{
+  "name": "Kagi",
+  "description": "A fast, lightweight database client for SQL, NoSQL, object storage and message brokers, with a SQL editor, spreadsheet-style editing, schema diagrams, charts and maps.",
+  "category": "Apps",
+  "tags": ["Data"],
+  "repo_url": "https://github.com/apitamr/kagi",
+  "website_url": "https://kagidb.com/",
+  "icon": "https://raw.githubusercontent.com/apitamr/kagi/dbb3c915e8e80a3c4b4d1d492e8ca006c7f60bd3/brand/icon/kagi.svg",
+  "screenshot": "https://raw.githubusercontent.com/apitamr/kagi/dbb3c915e8e80a3c4b4d1d492e8ca006c7f60bd3/docs/screenshots/table-dark.png"
+}
