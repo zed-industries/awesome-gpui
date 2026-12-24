@@ -1,0 +1,8 @@
+{
+  "name": "Mansio",
+  "description": "A native macOS workspace built with Rust and GPUI for Claude Code, Codex, Antigravity and pi. Search sessions across agents, review diffs by prompt and restore code from local Git checkpoints.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Terminals"],
+  "repo_url": "https://github.com/Char1esOrz/Mansio",
+  "screenshot": "https://raw.githubusercontent.com/Char1esOrz/Mansio/591a945d539eee27d41d0dee0c66ccec04346bb3/docs/images/main-dark.png"
+}
