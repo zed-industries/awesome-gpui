@@ -1,0 +1,8 @@
+{
+  "name": "Herdr",
+  "description": "A desktop app for running terminals and coding agents, with spaces and JavaScript mods.",
+  "category": "Apps",
+  "tags": ["AI", "Terminals"],
+  "repo_url": "https://github.com/herdrdev/herdr-app",
+  "website_url": "https://herdr.dev/"
+}
