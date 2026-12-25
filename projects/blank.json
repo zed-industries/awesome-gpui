@@ -1,0 +1,10 @@
+{
+  "name": "Blank",
+  "description": "An open-source, local-first desktop workspace for small businesses on macOS, Windows and Linux, backed by a private PostgreSQL database with built-in Excel, Word and PDF editors and Claude Code or OpenAI Codex.",
+  "category": "Apps",
+  "tags": ["AI", "Data", "Productivity"],
+  "repo_url": "https://github.com/runblank/blank",
+  "website_url": "https://runblank.com/",
+  "icon": "https://raw.githubusercontent.com/runblank/blank/1fac133cf8c502fa488db4c49ba4be08d3502518/crates/blank/assets/brand/icon_512x512.png",
+  "screenshot": "https://raw.githubusercontent.com/runblank/blank/1fac133cf8c502fa488db4c49ba4be08d3502518/.github/assets/blank-window.png"
+}
