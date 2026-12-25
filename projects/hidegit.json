@@ -1,0 +1,10 @@
+{
+  "name": "hideGit",
+  "description": "A native Git client for macOS, Windows, and Linux, with multi-repository workspaces, interactive rebase, a conflict resolver, and GitHub pull request alerts.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/youhide/hideGit",
+  "website_url": "https://youhide.github.io/hideGit/",
+  "icon": "https://raw.githubusercontent.com/youhide/hideGit/9993a8ea579b9b2075f27fef3945dac320ca62fa/assets/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/youhide/hideGit/9993a8ea579b9b2075f27fef3945dac320ca62fa/site/assets/window.png"
+}
