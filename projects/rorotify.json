@@ -1,0 +1,12 @@
+{
+  "name": "Rorotify",
+  "description": "A native Spotify desktop client built with Rust and GPUI, with TOML configuration, Vim-like keybindings, and end-to-end encrypted P2P group listening.",
+  "category": "Apps",
+  "tags": [
+    "Audio",
+    "Media"
+  ],
+  "repo_url": "https://github.com/gymynnym/rorotify",
+  "icon": "https://raw.githubusercontent.com/gymynnym/rorotify/e6a1fba8bdb59e3ac105beb8f1814bbaee50f7f3/assets/brand/rorotify.svg",
+  "screenshot": "https://raw.githubusercontent.com/gymynnym/rorotify/e6a1fba8bdb59e3ac105beb8f1814bbaee50f7f3/docs/screenshots/client-1.png"
+}
