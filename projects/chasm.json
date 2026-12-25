@@ -1,0 +1,10 @@
+{
+  "name": "Chasm",
+  "description": "A native coding agent workspace with a built-in terminal multiplexer, git worktrees and persistent sessions.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Terminals"],
+  "repo_url": "https://github.com/raine/chasm",
+  "website_url": "https://chasm.build/",
+  "icon": "https://raw.githubusercontent.com/raine/chasm/8556748ef0c8bbc193bad194e2d48e0ed8039ead/assets/icon/chasm-512.png",
+  "screenshot": "https://raw.githubusercontent.com/raine/chasm/8556748ef0c8bbc193bad194e2d48e0ed8039ead/assets/screenshot-2026-12-25.webp"
+}
