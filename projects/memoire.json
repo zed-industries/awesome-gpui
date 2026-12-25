@@ -1,0 +1,10 @@
+{
+  "name": "Memoire",
+  "description": "A writing app for novels, screenplays and other long-form work, with binders, version history and a codex that tracks characters and places. Manuscripts stay as plain Markdown files on your own disk.",
+  "category": "Apps",
+  "tags": ["Text Editors", "Writing"],
+  "repo_url": "https://github.com/Riley1101/memoire",
+  "website_url": "https://www.memoirewriter.app/",
+  "icon": "https://raw.githubusercontent.com/Riley1101/memoire/36c2e17ec8343f0cb7b3ece9678100e80b1737bf/crates/memoire-gpui/icons/128x128@2x.png",
+  "screenshot": "https://raw.githubusercontent.com/Riley1101/memoire/36c2e17ec8343f0cb7b3ece9678100e80b1737bf/.github/shots/style-paper-light.webp"
+}
