@@ -1,0 +1,8 @@
+{
+  "name": "KLineGP",
+  "description": "A Rust-native GPU K-line charting engine for GPUI with built-in technical indicators, drawing tools, and host-supplied market data.",
+  "category": "Libraries",
+  "repo_url": "https://github.com/pengwow/KLineGP",
+  "website_url": "https://pengwow.github.io/KLineGP/",
+  "screenshot": "https://github.com/user-attachments/assets/f5056383-22f3-4368-bab0-4d2a30e5e8b5"
+}
