@@ -1,0 +1,13 @@
+{
+  "name": "Jellium",
+  "description": "A native Jellyfin media client for Linux",
+  "category": "Apps",
+  "tags": [
+    "Video",
+    "Player"
+  ],
+  "repo_url": "https://git.jelius.dev/jelius-sama/jellium",
+  "website_url": "https://git.jelius.dev/jelius-sama/jellium.wiki.git",
+  "icon": "https://git.jelius.dev/jelius-sama/jellium/raw/branch/main/assets/branding/icon.svg",
+  "screenshot": "https://git.jelius.dev/jelius-sama/jellium/media/branch/main/assets/screenshots/v0.1.0/home.png"
+}
