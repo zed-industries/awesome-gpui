@@ -1,0 +1,8 @@
+{
+  "name": "Saga",
+  "description": "A window that shows each step a coding agent works on, and the check it must pass before the next one.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/whaaaley/saga",
+  "screenshot": "https://raw.githubusercontent.com/whaaaley/saga/59cd120f49b94ed4acac0ffd57b38429e5770a0e/assets/window.png"
+}
