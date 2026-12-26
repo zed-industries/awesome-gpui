@@ -1,0 +1,10 @@
+{
+  "name": "GitXium",
+  "description": "A Git client that snapshots the repository before every change, so merges, rebases, resets and AI agents' commits can be undone.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/wangwanjie/GitXium",
+  "website_url": "https://gitxium.vanjay.cn/en/",
+  "icon": "https://raw.githubusercontent.com/wangwanjie/GitXium/775a41f56da54ab8af71d9c95ad0837baa3eab90/assets/icon/png/512.png",
+  "screenshot": "https://raw.githubusercontent.com/wangwanjie/GitXium/775a41f56da54ab8af71d9c95ad0837baa3eab90/website/assets/shots/en/history-0-light.webp"
+}
