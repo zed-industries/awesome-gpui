@@ -1,0 +1,10 @@
+{
+  "name": "hideTerm",
+  "description": "A fast terminal for macOS, Windows, and Linux, with tabs, splits, themes, command blocks, instant replay, and native tmux integration.",
+  "category": "Apps",
+  "tags": ["Terminals"],
+  "repo_url": "https://github.com/youhide/hideTerm",
+  "website_url": "https://youhide.github.io/hideTerm/",
+  "icon": "https://raw.githubusercontent.com/youhide/hideTerm/b222e22bb888ee7000644e0a2e663acc011587ff/assets/icons/hideterm.svg",
+  "screenshot": "https://raw.githubusercontent.com/youhide/hideTerm/b222e22bb888ee7000644e0a2e663acc011587ff/docs/assets/screenshot.webp"
+}
