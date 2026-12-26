@@ -1,0 +1,9 @@
+{
+  "name": "Atonacht",
+  "description": "A native notes app for macOS, Windows, Linux and Android, built with Rust and GPUI: real folders, Markdown that formats itself, and a whiteboard inside your notes.",
+  "category": "Apps",
+  "tags": ["Productivity", "Writing"],
+  "repo_url": "https://github.com/pham-noah/atonacht-revival",
+  "icon": "https://raw.githubusercontent.com/pham-noah/atonacht-revival/02e8663c567e43db4f6648d1d2810ac2c4200e69/assets/branding/app-icon-352.png",
+  "screenshot": "https://raw.githubusercontent.com/pham-noah/atonacht-revival/02e8663c567e43db4f6648d1d2810ac2c4200e69/docs/images/readme-home.webp"
+}
