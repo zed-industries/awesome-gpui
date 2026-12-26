@@ -1,0 +1,10 @@
+{
+  "name": "Delupad",
+  "description": "A thinking and writing app that connects ideas and sharpens arguments. Notes are Markdown files in your own folders. Available on macOS, Linux, and Android.",
+  "category": "Apps",
+  "tags": ["AI", "Productivity", "Writing"],
+  "repo_url": "https://github.com/zyizmoi/delupad",
+  "website_url": "https://delupad.app/",
+  "icon": "https://raw.githubusercontent.com/zyizmoi/delupad/fcce7c072aee0da28c025e5d8ee629acc8a046bf/design/logo/png/delu-pad-symbol-color-512.png",
+  "screenshot": "https://raw.githubusercontent.com/zyizmoi/delupad/0182cd0a67cf966dbb6754cab4045cc84813c430/docs/screenshots/gallery/delupad.png"
+}
