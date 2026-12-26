@@ -1,6 +1,6 @@
 {
   "name": "FolderPainter",
-  "description": "Free, native Windows folder customization app built with Rust and GPUI. Color-code folders, design layered icons, browse icon collections, and apply changes directly from File Explorer.",
+  "description": "A free, open-source Windows folder customization app built with Rust and GPUI. Design layered icons, browse thousands of community-made folder icons, use 8,000+ offline symbols, and customize folders directly from File Explorer.",
   "category": "Apps",
   "tags": [
     "Design",
