@@ -1,0 +1,10 @@
+{
+  "name": "hideCore",
+  "description": "A native app for running Docker containers and Linux machines on macOS, Linux, and Windows.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Infrastructure"],
+  "repo_url": "https://github.com/youhide/hideCore",
+  "website_url": "https://hidecore.app/",
+  "icon": "https://raw.githubusercontent.com/youhide/hideCore/f7f7adc9394dbbfeb5067552bc310c7facf33785/assets/icons/hidecore.svg",
+  "screenshot": "https://raw.githubusercontent.com/youhide/hideCore/f7f7adc9394dbbfeb5067552bc310c7facf33785/site/assets/projects.webp"
+}
