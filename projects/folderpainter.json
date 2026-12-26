@@ -1,0 +1,14 @@
+{
+  "name": "FolderPainter",
+  "description": "Free, native Windows folder customization app built with Rust and GPUI. Color-code folders, design layered icons, browse icon collections, and apply changes directly from File Explorer.",
+  "category": "Apps",
+  "tags": [
+    "Design",
+    "Files",
+    "Utilities"
+  ],
+  "repo_url": "https://github.com/sizwinz/FolderPainter",
+  "website_url": "https://sizwinz.github.io/FolderPainter/",
+  "icon": "https://raw.githubusercontent.com/sizwinz/FolderPainter/4b7859bdf8d04df96f688bd77d3702d6730eefeb/docs/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/sizwinz/FolderPainter/4b7859bdf8d04df96f688bd77d3702d6730eefeb/docs/screenshots/designer-dark.jpg"
+}
