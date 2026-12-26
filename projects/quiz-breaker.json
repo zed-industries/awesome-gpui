@@ -1,6 +1,6 @@
 {
   "name": "QuizBreaker",
-  "description": "A fast macOS trivia assistant with 60 FPS screen/webcam capture, native Apple Vision OCR, and multi-provider AI streaming.",
+  "description": "Real-time AI quiz solver for your screen or camera.",
   "category": "Apps",
   "tags": ["AI", "Utilities"],
   "repo_url": "https://github.com/shiyanalex/quiz-breaker",
