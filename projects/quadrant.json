@@ -1,0 +1,10 @@
+{
+  "name": "Quadrant",
+  "description": "A Minecraft: Java Edition mod and modpack manager for Linux, macOS and Windows that installs mods, resource packs and shaders from Modrinth and CurseForge, and shares and syncs modpacks.",
+  "category": "Apps",
+  "tags": ["Gaming"],
+  "repo_url": "https://github.com/QuadrantMC/quadrant",
+  "website_url": "https://usequadrant.dev/",
+  "icon": "https://raw.githubusercontent.com/QuadrantMC/quadrant/07fa09623ce330989d35b2aaba781225925c8b4b/packaging/icons/512x512.png",
+  "screenshot": "https://raw.githubusercontent.com/QuadrantMC/quadrant/07fa09623ce330989d35b2aaba781225925c8b4b/Screenshots/1.png"
+}
