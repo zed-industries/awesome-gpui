@@ -1,0 +1,8 @@
+{
+  "name": "gpui-flow (alexnguyen03)",
+  "description": "Node-based editors for GPUI, a port of React Flow.",
+  "category": "Libraries",
+  "repo_url": "https://github.com/alexnguyen03/gpui-flow",
+  "website_url": "https://alexnguyen03.github.io/gpui-flow/",
+  "screenshot": "https://raw.githubusercontent.com/alexnguyen03/gpui-flow/cfcb73f9f26053687a1a6da9165d05a58e8bbeb0/docs/workflow.png"
+}
