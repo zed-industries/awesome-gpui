@@ -3,8 +3,7 @@
   "description": "A native Jellyfin media client for Linux",
   "category": "Apps",
   "tags": [
-    "Video",
-    "Player"
+    "Media"
   ],
   "repo_url": "https://git.jelius.dev/jelius-sama/jellium",
   "website_url": "https://git.jelius.dev/jelius-sama/jellium.wiki.git",
