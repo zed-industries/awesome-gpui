@@ -1,0 +1,9 @@
+{
+  "name": "Spotty",
+  "description": "A file search app for Windows and macOS that finds any file or folder on your drives by name as you type.",
+  "category": "Apps",
+  "tags": ["Files", "Utilities"],
+  "repo_url": "https://github.com/wonkyungup/spotty",
+  "icon": "https://raw.githubusercontent.com/wonkyungup/spotty/099bacd92196037b0764e83fe54fa681ebbf61f0/crates/spotty-app/assets/spotty.svg",
+  "screenshot": "https://raw.githubusercontent.com/wonkyungup/spotty/099bacd92196037b0764e83fe54fa681ebbf61f0/docs/demo-macos.gif"
+}
