@@ -1,6 +1,6 @@
 {
   "name": "Note",
-  "description": "A native Markdown editor that lets you edit rendered text, switch to Markdown source, and embed editable whiteboard sketches.",
+  "description": "A native Markdown editor with Vim mode and Agent Review. Edit the rendered document or its Markdown source and embed Excalidraw sketches.",
   "category": "Apps",
   "tags": ["Text Editors", "Writing"],
   "repo_url": "https://github.com/feeiyu/note",
