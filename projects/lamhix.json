@@ -1,0 +1,10 @@
+{
+  "name": "Lamhix",
+  "description": "A keyboard launcher for Linux, macOS, and Windows: apps, files, maths, clipboard history, snippets, window layouts, and sandboxed JavaScript extensions in one box.",
+  "category": "Apps",
+  "tags": ["Productivity", "Utilities"],
+  "repo_url": "https://github.com/lamhix/lamhix",
+  "website_url": "https://lamhix.com/",
+  "icon": "https://raw.githubusercontent.com/lamhix/lamhix/e649b93b9dcc7ea7e2f0ff4c9b5553557b9b980e/assets/lamhix-512.png",
+  "screenshot": "https://raw.githubusercontent.com/JameelSawafta/awesome-gpui/0b87c96d71d8e2708a895e4ef7a9313c07d0380f/lamhix.webp"
+}
