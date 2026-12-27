@@ -1,0 +1,10 @@
+{
+  "name": "Talune",
+  "description": "A desktop TIDAL client in Rust and GPUI, with device-code login, lyrics and Last.fm scrobbling.",
+  "category": "Apps",
+  "tags": [
+    "Audio",
+    "Media"
+  ],
+  "repo_url": "https://github.com/Velora-Audio/talune-app"
+}
