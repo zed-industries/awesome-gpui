@@ -1,0 +1,10 @@
+{
+  "name": "Unabridged",
+  "description": "An Audible client for macOS, Windows and Linux, with offline downloads, a chapter-first player, on-device read along and a floating mini player.",
+  "category": "Apps",
+  "tags": ["Audio"],
+  "repo_url": "https://github.com/hk-vk/unabridged",
+  "website_url": "https://unabridged.hari.works/",
+  "icon": "https://raw.githubusercontent.com/hk-vk/unabridged/9673d725b2845a11c7ccbf246d58ec4fc85a5952/docs/media/icon-light.png",
+  "screenshot": "https://raw.githubusercontent.com/hk-vk/unabridged/9673d725b2845a11c7ccbf246d58ec4fc85a5952/docs/media/library.jpg"
+}
