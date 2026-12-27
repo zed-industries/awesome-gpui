@@ -56,7 +56,7 @@ svg {
   stroke: currentColor; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round;
 }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-code, kbd, .count, #status, .stars, .activity { font-family: var(--mono); }
+code, kbd, .count, #status, .stars, .activity, .added { font-family: var(--mono); }
 .contribute, #empty button {
   background: var(--primary); color: var(--bg); border: 1px solid transparent;
   &:hover { background: var(--accent); }
@@ -114,7 +114,7 @@ kbd { border: var(--panel-border); padding: 0 .32rem; border-radius: .25rem; fon
   --tag-width: 8rem;
   display: grid; align-items: center; grid-auto-rows: minmax(var(--filter-height), auto);
   grid-template-areas: "tags archive clear status sort";
-  grid-template-columns: var(--tag-width) max-content 1fr max-content var(--sort-width, 9rem);
+  grid-template-columns: var(--tag-width) max-content 1fr max-content var(--sort-width, 10rem);
 }
 #tag-toggle { grid-area: tags; }
 #tag-toggle::after { flex: none; }
@@ -287,12 +287,12 @@ kbd { border: var(--panel-border); padding: 0 .32rem; border-radius: .25rem; fon
 .repository { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m9 6-6 6 6 6m6-12 6 6-6 6' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E"); }
 .website { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M22 12a10 10 0 1 0-20 0 10 10 0 0 0 20 0ZM2 12h20M12 2c5 5 5 15 0 20-5-5-5-15 0-20Z' fill='none' stroke='black' stroke-width='1.7'/%3E%3C/svg%3E"); }
 .facts { justify-content: space-between; align-items: start; gap: .5rem; }
-.facts, .category, .activity { color: var(--muted); }
+.facts, .category, .activity, .added { color: var(--muted); }
 .category { font-size: .8rem; line-height: 1.55; }
 .tag-entry { display: inline-block; }
 .tag-entry:first-child::before { content: "/"; margin-inline: .48rem; opacity: .65; }
 .tag-entry + .tag-entry::before { content: "·"; margin-inline: .32rem; }
-.activity, .stars {
+.activity, .stars, .added {
   display: inline-flex; flex: none; align-items: center; gap: .35rem;
   white-space: nowrap; font-size: .78rem; line-height: 1.55;
 }

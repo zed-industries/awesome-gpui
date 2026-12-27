@@ -123,7 +123,7 @@ function App({ projects, categories, names }: Catalog & { names: string[] }) {
       <SortPicker value={sort} onChange={sort => update({ sort })} />
     </div>
     {!projects.some(p => Number.isInteger(p.stars)) &&
-      <p id="star-note">No star counts in this build. Rebuild with <code>--github-metadata</code> to fetch them.</p>}
+      <p id="star-note">No GitHub metadata in this build. Rebuild with <code>--github-metadata</code> to fetch stars and commit dates.</p>}
     {!matches.size && <div id="empty">
       <h2>No projects match</h2>
       <p>Try a different search or filter.</p>

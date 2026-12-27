@@ -94,6 +94,15 @@ function Activity({ project }: ProjectProps) {
   return <span className={`activity ${level}`} title={title} aria-label={title}>{commitAge(days)}</span>;
 }
 
+function Added({ project }: ProjectProps) {
+  if (!project.added_at) return null;
+  const date = new Date(project.added_at);
+  if (!Number.isFinite(date.getTime())) return null;
+  const formatted = date.toLocaleDateString("en", { year: "numeric", month: "short", day: "numeric" });
+  const title = `Added to catalog: ${date.toLocaleDateString()}`;
+  return <span className="added" title={title} aria-label={title}>Added {formatted}</span>;
+}
+
 const Card = memo(function Card({ project, onTag, hidden }: ProjectProps & { onTag: SelectTag; hidden: boolean }) {
   // Mount on first match, then keep the same images in the DOM across filters.
   const [seen, setSeen] = useState(!hidden);
@@ -133,7 +142,7 @@ function Preview({ project }: ProjectProps) {
           </Dialog.Close>
           <div className="facts">
             <Category project={project} />
-            <div className="metadata"><Stars project={project} /><Activity project={project} /></div>
+            <div className="metadata"><Stars project={project} /><Activity project={project} /><Added project={project} /></div>
           </div>
           <Dialog.Description className="description">{project.description}</Dialog.Description>
           <Links project={project} />

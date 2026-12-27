@@ -8,8 +8,9 @@ import subprocess
 
 from dotenv import load_dotenv
 from metadata import refresh_metadata
+from metadata.git import populate_added_dates
 from metadata.github import GitHubProvider
-from validate_projects import ROOT, load_catalog
+from validate_projects import ROOT, load_projects_with_paths
 
 
 def main() -> None:
@@ -26,10 +27,12 @@ def main() -> None:
     )
     args = parser.parse_args()
     try:
-        catalog = load_catalog()
+        categories, entries = load_projects_with_paths()
     except ValueError as error:
         raise SystemExit(str(error)) from error
-    projects = catalog["projects"]
+    projects = [entry for _, entry in entries]
+    catalog = {"categories": categories, "projects": projects}
+    populate_added_dates(entries, repo_root=ROOT)
     if args.github_metadata:
         load_dotenv(ROOT / ".env")
         token = os.environ.get("GITHUB_TOKEN")
