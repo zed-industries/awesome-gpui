@@ -1,0 +1,9 @@
+{
+  "name": "Ensemblr",
+  "description": "A desktop app for running Claude Code, Codex and Pi side by side, with each workspace on its own git worktree and branch. Review diffs, open pull requests and track the work on a board, or let one agent hand tasks to others.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/ensemblr-hq/ensemblr",
+  "icon": "https://raw.githubusercontent.com/ensemblr-hq/ensemblr/2f8b8d885e7d00b91554f49e958ae09a81ce973d/packaging/linux/ensemblr-icons/512.png",
+  "screenshot": "https://raw.githubusercontent.com/ensemblr-hq/ensemblr/2f8b8d885e7d00b91554f49e958ae09a81ce973d/docs/guide/ensemblr/images/workspaces-board.png"
+}
