@@ -1,0 +1,9 @@
+{
+  "name": "Lean",
+  "description": "A code editor you write yourself: one JSON file says which blocks are in the window and how it looks, and every save changes the window live.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Text Editors"],
+  "repo_url": "https://github.com/YOGESH256/lean-ide",
+  "icon": "https://raw.githubusercontent.com/YOGESH256/lean-ide/b18ca41b405459fd00b10d8b01c26defe1180e31/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/YOGESH256/lean-ide/b18ca41b405459fd00b10d8b01c26defe1180e31/assets/screenshot.png"
+}
