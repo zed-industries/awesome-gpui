@@ -1,0 +1,9 @@
+{
+  "name": "SSH Tool",
+  "description": "Cross-platform SSH, SFTP, Telnet, Serial, and RDP desktop client for macOS and Windows with agentless monitoring, port forwarding, AI ops assistant, and optional self-hosted E2EE sync.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Remote Access", "Terminals"],
+  "repo_url": "https://github.com/CNVioletTech/ssh-tool",
+  "icon": "https://raw.githubusercontent.com/CNVioletTech/ssh-tool/56de71b59273ffebcc8a0541ccbd6f30f4766c01/assets/images/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/CNVioletTech/ssh-tool/56de71b59273ffebcc8a0541ccbd6f30f4766c01/docs/screenshots/home.png"
+}
