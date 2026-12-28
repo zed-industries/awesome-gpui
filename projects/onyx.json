@@ -1,0 +1,9 @@
+{
+  "name": "Onyx",
+  "description": "A macOS menu bar app that shows the GitHub Actions of all your repositories at a glance, with live job progress and notifications.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Utilities"],
+  "repo_url": "https://github.com/NicolaSpadari/onyx",
+  "icon": "https://raw.githubusercontent.com/NicolaSpadari/onyx/9d6c1a26007bb8d7f8be658f9ef3839e0cf68836/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/NicolaSpadari/onyx/9d6c1a26007bb8d7f8be658f9ef3839e0cf68836/docs/showcase.png"
+}
