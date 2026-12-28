@@ -1,0 +1,10 @@
+{
+  "name": "Rollcopy",
+  "description": "A Linux app that copies photos and videos from an iPhone over USB, converting HEIC to JPG and MOV to MP4.",
+  "category": "Apps",
+  "tags": ["Files", "Media", "Utilities"],
+  "repo_url": "https://github.com/ankurk91/rollcopy-desktop-app",
+  "website_url": "https://flatpark.org/apps/io.github.ankurk91.rollcopy-desktop-app/",
+  "icon": "https://raw.githubusercontent.com/ankurk91/rollcopy-desktop-app/a9e44e9f6245e546d6187925bfd3af30c69a3ed7/packaging/icons/io.github.ankurk91.rollcopy-desktop-app.svg",
+  "screenshot": "https://raw.githubusercontent.com/ankurk91/rollcopy-desktop-app/a9e44e9f6245e546d6187925bfd3af30c69a3ed7/.github/screenshot.jpg"
+}
