@@ -4,6 +4,7 @@
   "category": "Apps",
   "tags": ["AI", "Developer Tools"],
   "repo_url": "https://github.com/ensemblr-hq/ensemblr",
+  "website_url": "https://www.ensemblr.dev/",
   "icon": "https://raw.githubusercontent.com/ensemblr-hq/ensemblr/2f8b8d885e7d00b91554f49e958ae09a81ce973d/packaging/linux/ensemblr-icons/512.png",
-  "screenshot": "https://github.com/user-attachments/assets/1556ceeb-1623-4659-8d80-784b2b5362c1"
+  "screenshot": "https://raw.githubusercontent.com/ensemblr-hq/ensemblr/6f6b2473136f7591b17b026954f41ab43971083a/docs/guide/ensemblr/images/review-diff-split.png"
 }
