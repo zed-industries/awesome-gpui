@@ -1,0 +1,10 @@
+{
+  "name": "Odist",
+  "description": "A fast, keyboard-driven document editor for writers, students and TTRPG designers.",
+  "category": "Apps",
+  "tags": ["Productivity", "Text Editors", "Writing"],
+  "repo_url": "https://github.com/superarsenic/odist",
+  "website_url": "https://superarsenic.github.io/odist/",
+  "icon": "https://raw.githubusercontent.com/superarsenic/odist/a5f521bd0b81da0c726113898ad963581e0b9336/static/img/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/superarsenic/odist/a5f521bd0b81da0c726113898ad963581e0b9336/static/img/preview.png"
+}
