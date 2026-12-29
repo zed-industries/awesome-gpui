@@ -6,12 +6,14 @@ Copy this example and keep the fields in the order shown. Omit unused fields ins
 
 ```json
 {
-  "name": "My App",
-  "description": "A Markdown editor built with GPUI.",
+  "name": "Raix Explorer",
+  "description": "A fast lightweight file manager for linux written with Rust and GPUI",
   "category": "Apps",
   "tags": ["Text Editors", "Writing"],
-  "repo_url": "https://github.com/your-name/my-app",
-  "website_url": "https://example.com/"
+  "repo_url": "https://github.com/raiyan323/Raix-Explorer.git",
+  "website_url": "https://github.com/raiyan323/Raix-Explorer.git",
+   "icon": "https://github.com/raiyan323/Raix-Explorer/blob/main/assets/raix-explorer.png",
+  "screenshot": "https://github.com/raiyan323/Raix-Explorer/blob/main/assets/ss1.png"
 }
 ```
 
