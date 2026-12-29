@@ -1,0 +1,8 @@
+{
+  "name": "Lumen Lab",
+  "description": "Audio-reactive visuals and projection mapping for Windows. Live audio is split into kick, bass, mids and highs to drive shader simulations, with four-corner warping, camera-assisted masks, MIDI and gamepad input, and MP4 capture.",
+  "category": "Apps",
+  "tags": ["Audio", "Media"],
+  "repo_url": "https://github.com/grahamton/Lumen-Lab",
+  "website_url": "https://rainbowfetch.com/lumen-lab/"
+}
