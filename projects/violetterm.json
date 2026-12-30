@@ -1,0 +1,9 @@
+{
+  "name": "VioletTerm",
+  "description": "Cross-platform SSH, SFTP, Telnet, Serial, and RDP desktop client for macOS, Windows, and Linux with agentless monitoring, port forwarding, an AI ops assistant, and optional self-hosted E2EE sync.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Remote Access", "Terminals"],
+  "repo_url": "https://github.com/CNVioletTech/VioletTerm",
+  "icon": "https://raw.githubusercontent.com/CNVioletTech/VioletTerm/9ffbf9bd47a7a30adaf66036ea611b9c00e77d0b/assets/images/logo.svg",
+  "screenshot": "https://raw.githubusercontent.com/CNVioletTech/VioletTerm/9ffbf9bd47a7a30adaf66036ea611b9c00e77d0b/docs/screenshots/home.png"
+}
