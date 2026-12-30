@@ -1,0 +1,9 @@
+{
+  "name": "Yaltri",
+  "description": "A tray toolbox for Windows and Linux: app, file and game search with a calculator, a color picker, wireless device battery levels and media key control.",
+  "category": "Apps",
+  "tags": ["Files", "Productivity", "Utilities"],
+  "repo_url": "https://github.com/emrebal98/yaltri",
+  "icon": "https://raw.githubusercontent.com/emrebal98/yaltri/0d283749637b2cf42339e34e65fd9ca5656bf3d8/design/brand/app-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/emrebal98/yaltri/0d283749637b2cf42339e34e65fd9ca5656bf3d8/docs/media/launcher.gif"
+}
