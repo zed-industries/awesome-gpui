@@ -1,0 +1,10 @@
+{
+  "name": "Arko",
+  "description": "An open-source Chromium browser with a collapsible sidebar, 3-pane split views, built-in uBlock Origin, one-click Arc migration, and encrypted sync.",
+  "category": "Apps",
+  "tags": ["Browsers", "Developer Tools", "Productivity"],
+  "repo_url": "https://github.com/MistBreak/arko",
+  "website_url": "https://mistbreak.github.io/arko/",
+  "icon": "https://raw.githubusercontent.com/MistBreak/arko/917d4d0f3749f72bc847e7779bbeaad4ff0145de/apps/site/src/assets/app-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/MistBreak/arko/917d4d0f3749f72bc847e7779bbeaad4ff0145de/apps/site/src/assets/shots/window.webp"
+}
