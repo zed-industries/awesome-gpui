@@ -1,0 +1,9 @@
+{
+  "name": "triad",
+  "description": "A Jujutsu-first three-way merge and diff tool supporting split, absorb, converge, stacks and more, with full Git compatibility.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/lookbusy1344/triad-merge",
+  "icon": "https://raw.githubusercontent.com/lookbusy1344/triad-merge/db8a07ec3ad2178d716120e3f27ed969667c7562/images/triad-icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/lookbusy1344/triad-merge/db8a07ec3ad2178d716120e3f27ed969667c7562/images/split.png"
+}
