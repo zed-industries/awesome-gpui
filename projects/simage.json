@@ -1,0 +1,10 @@
+{
+  "name": "simage",
+  "description": "A high-performance, GPU-accelerated image viewer built with Rust and GPUI 0.3.",
+  "category": "Apps",
+  "tags": ["Files","Media"],
+  "repo_url": "https://github.com/lovebai/Simage",
+  "website_url": "https://simage.bducds.de",
+  "icon": "https://raw.githubusercontent.com/lovebai/Simage/351d3f1c986849cd9e6c3fd40f6a626d8ba4fc9a/assets/simage.png",
+  "screenshot": "https://raw.githubusercontent.com/lovebai/Simage/314f805cedd4f08b5c10451a0fe77dc1cc70b188/docs/assets/screenshot-main.png"
+}
