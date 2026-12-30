@@ -1,0 +1,9 @@
+{
+  "name": "Saga",
+  "description": "Keeps a coding agent to a list of steps, each with a check it must pass.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/whaaaley/saga",
+  "icon": "https://raw.githubusercontent.com/whaaaley/saga/21e2ca0fc1b8b0d4346a00261ac3bb03022705ec/assets/saga-icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/whaaaley/saga/59cd120f49b94ed4acac0ffd57b38429e5770a0e/assets/window.png"
+}
