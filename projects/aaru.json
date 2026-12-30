@@ -1,0 +1,9 @@
+{
+  "name": "Aaru",
+  "description": "An unofficial Genshin Impact companion: live DPS from the game's network traffic, an in-game overlay, fight history, characters, wishes and Discord presence.",
+  "category": "Apps",
+  "tags": ["Gaming"],
+  "repo_url": "https://github.com/JiveOff/aaru",
+  "icon": "https://raw.githubusercontent.com/JiveOff/aaru/51a4a0bea88b77652ab07874beefa73c4d8da4b5/app/assets/logo/aaru.svg",
+  "screenshot": "https://raw.githubusercontent.com/JiveOff/aaru/51a4a0bea88b77652ab07874beefa73c4d8da4b5/docs/images/fight.png"
+}
