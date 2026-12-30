@@ -1,0 +1,11 @@
+{
+  "name": "Reze",
+  "description": "Native GPUI Markdown notes app with Material 3 Expressive design, LaTeX, diagrams and PDF export, and no web engine.",
+  "category": "Apps",
+  "tags": [
+    "Text Editors",
+    "Writing"
+  ],
+  "repo_url": "https://github.com/YashMahawa/reze",
+  "website_url": "https://reze.vexlor.dev"
+}
