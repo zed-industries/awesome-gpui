@@ -1,0 +1,9 @@
+{
+  "name": "Raix Explorer",
+  "description": "A fast, lightweight file manager for Linux written with Rust and GPUI.",
+  "category": "Apps",
+  "tags": ["Files"],
+  "repo_url": "https://github.com/raiyan323/Raix-Explorer",
+  "icon": "https://raw.githubusercontent.com/raiyan323/Raix-Explorer/68af26b847b38508fe4ef7bb3287e40c51b23e23/assets/raix-explorer.png",
+  "screenshot": "https://raw.githubusercontent.com/raiyan323/Raix-Explorer/68af26b847b38508fe4ef7bb3287e40c51b23e23/assets/ss1.png"
+}
