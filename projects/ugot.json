@@ -1,0 +1,10 @@
+{
+  "name": "Ugot",
+  "description": "An email client for Gmail, Outlook, iCloud and any IMAP account, driven from the keyboard, with a command palette, scheduled sending and an encrypted local mailbox.",
+  "category": "Apps",
+  "tags": ["Communication", "Productivity"],
+  "repo_url": "https://github.com/WizenPainter/ugot",
+  "website_url": "https://ugotmai.co/",
+  "icon": "https://raw.githubusercontent.com/WizenPainter/ugot/3fefa2e69b108e4d329c30eb1f79c05603783d41/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/WizenPainter/ugot/3fefa2e69b108e4d329c30eb1f79c05603783d41/docs/screenshot.jpg"
+}
