@@ -1,0 +1,9 @@
+{
+  "name": "AmberBeak",
+  "description": "A dbui fork with per-connection workspaces for PostgreSQL, MySQL and SQLite, a standalone Redis browser, and imports from DataGrip, DBeaver and Sequel Ace.",
+  "category": "Apps",
+  "tags": ["Data", "Developer Tools"],
+  "repo_url": "https://github.com/chainofdive/AmberBeak",
+  "icon": "https://raw.githubusercontent.com/chainofdive/AmberBeak/a7b982cba83729f0b0167abfaf54e5d16ca694cd/packaging/icons/Lagoon.svg",
+  "screenshot": "https://raw.githubusercontent.com/chainofdive/AmberBeak/a7b982cba83729f0b0167abfaf54e5d16ca694cd/docs/screenshots/sales-query.png"
+}
