@@ -1,0 +1,9 @@
+{
+  "name": "DwarFS Studio",
+  "description": "Create and browse compressed DwarFS images, compare them with folders, and restore individual files on Linux.",
+  "category": "Apps",
+  "tags": ["Files", "Utilities"],
+  "repo_url": "https://github.com/Retengart/dwarfs-studio",
+  "icon": "https://raw.githubusercontent.com/Retengart/dwarfs-studio/f6da003c317586c987f07498ec19eea17d22c175/assets/dwarfs.png",
+  "screenshot": "https://raw.githubusercontent.com/Retengart/dwarfs-studio/f6da003c317586c987f07498ec19eea17d22c175/docs/screenshots/create-en.png"
+}
