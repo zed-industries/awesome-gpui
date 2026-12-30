@@ -1,0 +1,10 @@
+{
+  "name": "SOCode",
+  "description": "An IDE for coding agents, with a browser, databases and a debugger they can use.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/socodehq/socode",
+  "website_url": "https://socode.dev/",
+  "icon": "https://raw.githubusercontent.com/socodehq/socode/b2be63d176bc74169995db5d9a19beddab2d9031/crates/socode-gpui/assets/app-icon-dark.png",
+  "screenshot": "https://raw.githubusercontent.com/socodehq/socode/d5a707c14efff808a25f01b2dbe65d9e3fd872c7/docs/media/screenshot.png"
+}
