@@ -1,0 +1,8 @@
+{
+  "name": "ZMC",
+  "description": "A two-panel file manager with the panels, keys and dialogs of GNU Midnight Commander, on Zed's engines: an editor, a real terminal under the panels, and remote hosts over SSH.",
+  "category": "Apps",
+  "tags": ["Files", "Remote Access", "Terminals"],
+  "repo_url": "https://github.com/zmc-project/zmc",
+  "website_url": "https://aag.qland.page/"
+}
