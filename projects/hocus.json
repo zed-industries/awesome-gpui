@@ -1,0 +1,9 @@
+{
+  "name": "Hocus",
+  "description": "A keyboard launcher for macOS with file search, clipboard history, snippets, window management, extensions and AI chat.",
+  "category": "Apps",
+  "tags": ["AI", "Productivity", "Utilities"],
+  "website_url": "https://gethocus.com/",
+  "icon": "https://raw.githubusercontent.com/georgevibing/hocus-extensions/47a436f3c20a997956e2621960f78e288ba184be/assets/hocus-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/georgevibing/hocus-extensions/ca266fbe04cf8ac6be458f050ec5b76ff1f156ce/assets/screenshots/store.png"
+}
