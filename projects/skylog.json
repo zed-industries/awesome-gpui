@@ -1,0 +1,10 @@
+{
+  "name": "Skylog",
+  "description": "A log viewer for macOS that stays fast with huge files, with filters, highlighters, tabs and live following.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Files"],
+  "repo_url": "https://github.com/skyaktech/skylog",
+  "website_url": "https://skylog.skyak.tech/",
+  "icon": "https://raw.githubusercontent.com/skyaktech/skylog/1b1846cbb1089593ecd6a822d165bb2b74884f1f/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/skyaktech/skylog/1b1846cbb1089593ecd6a822d165bb2b74884f1f/docs/screenshot-dark.png"
+}
