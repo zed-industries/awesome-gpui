@@ -1,0 +1,9 @@
+{
+  "name": "Note",
+  "description": "A native Markdown editor with Vim mode and Agent Review. Edit the rendered document or its Markdown source and embed Excalidraw sketches.",
+  "category": "Apps",
+  "tags": ["Text Editors", "Writing"],
+  "repo_url": "https://github.com/feeiyu/note",
+  "icon": "https://raw.githubusercontent.com/feeiyu/note/a63fc609dbd8c0b56862b9ce46f05842fe129652/crates/ui/assets/app/note.png",
+  "screenshot": "https://raw.githubusercontent.com/feeiyu/note/a63fc609dbd8c0b56862b9ce46f05842fe129652/docs/images/markdown-editing.png"
+}
