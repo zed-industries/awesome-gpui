@@ -1,0 +1,10 @@
+{
+  "name": "Worship Badi",
+  "description": "A church projection app for song lyrics and Bible verses.",
+  "category": "Apps",
+  "tags": ["Media", "Productivity"],
+  "repo_url": "https://github.com/rnldsalili/worship-badi",
+  "website_url": "https://worship.tellbadi.com/",
+  "icon": "https://raw.githubusercontent.com/rnldsalili/worship-badi/a26586ab36c6e7544ca4416060fcc592e67fde46/assets/icon/hicolor/512x512/apps/org.worshipbadi.WorshipBadi.png",
+  "screenshot": "https://raw.githubusercontent.com/rnldsalili/worship-badi/a26586ab36c6e7544ca4416060fcc592e67fde46/site/public/img/window-dark-1280.b19c09f3.webp"
+}
