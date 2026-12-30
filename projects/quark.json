@@ -1,0 +1,11 @@
+{
+  "name": "Quark",
+  "description": "A native coding agent with its own GPU-drawn window built with Rust and GPUI. Ships as a single 32 MB binary with seven tools, branchable conversation threads, and a compact agent core.",
+  "category": "Apps",
+  "tags": [
+    "AI",
+    "Developer Tools"
+  ],
+  "repo_url": "https://github.com/anxkhn/quark",
+  "website_url": "https://labs.anaskhan.me/quark"
+}
