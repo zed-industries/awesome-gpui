@@ -1,0 +1,10 @@
+{
+  "name": "DeskMesh",
+  "description": "Connects your coding agent to paired macOS, Windows, Linux, and Android devices on your LAN through one MCP server.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools", "Remote Access"],
+  "repo_url": "https://github.com/Leonezz/deskmesh",
+  "website_url": "https://deskmesh.zhuwenq.cc/",
+  "icon": "https://raw.githubusercontent.com/Leonezz/deskmesh/7bbaf3824f0ee3e650769b61a88d98ca4f91c5b9/landing/media/deskmesh.png",
+  "screenshot": "https://raw.githubusercontent.com/Leonezz/deskmesh/7bbaf3824f0ee3e650769b61a88d98ca4f91c5b9/landing/media/topology.webp"
+}
