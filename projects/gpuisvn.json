@@ -1,0 +1,8 @@
+{
+  "name": "GpuiSVN",
+  "description": "A cross-platform SVN client built with GPUI: working-copy status, diff review, log history, commit, update, branch merge and migration to Git.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/sn01r/GpuiSVN",
+  "screenshot": "https://raw.githubusercontent.com/sn01r/GpuiSVN/649d052ebad670bd208a6ddc737601653638fc9d/docs/images/screenshots/en-workspace-light.png"
+}
