@@ -1,0 +1,9 @@
+{
+  "name": "Oxel",
+  "description": "A native GitHub and Git client with a multi-account inbox, pull request reviews and offline access to cached pages.",
+  "category": "Apps",
+  "tags": ["Developer Tools"],
+  "repo_url": "https://github.com/froziiik/Oxel",
+  "icon": "https://raw.githubusercontent.com/froziiik/Oxel/f629153836c845957fd63fa55297adb51eac33fb/assets/icon.webp",
+  "screenshot": "https://raw.githubusercontent.com/froziiik/Oxel/f629153836c845957fd63fa55297adb51eac33fb/docs/screenshots/pull-request.webp"
+}
