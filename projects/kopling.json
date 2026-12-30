@@ -1,0 +1,9 @@
+{
+  "name": "kopling",
+  "description": "Read and approve code changes. See why a change was made, how the files connect, and what the code does.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "repo_url": "https://github.com/Stjerna/kopling",
+  "website_url": "https://kopling.dev/",
+  "icon": "https://raw.githubusercontent.com/Stjerna/kopling/00ee0414fa5fc9860dd0820f3a78ba72a689603d/crates/desktop/icon/kopling.png"
+}
