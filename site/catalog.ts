@@ -10,6 +10,7 @@ export interface Project {
   stars?: number;
   archived?: boolean;
   last_commit_at?: string | null;
+  added_at?: string | null;
 }
 
 export interface Catalog {
@@ -17,8 +18,17 @@ export interface Catalog {
   projects: Project[];
 }
 
-export const sorts = { stars: "Stars", az: "Name" };
+export const sorts = {
+  stars: "Stars",
+  updated: "Updated",
+  added: "Added",
+  az: "Name",
+};
 export type Sort = keyof typeof sorts;
+
+function isSort(value: string | null): value is Sort {
+  return value !== null && Object.hasOwn(sorts, value);
+}
 
 export interface Filters {
   category: string;
@@ -37,12 +47,13 @@ export function readFilters(categories: string[], names: string[], defaultCatego
   const request = params.get("category");
   const category = request !== null && categories.includes(request) ? request : defaultCategory;
   const tag = params.get("tag") ?? "";
+  const sort = params.get("sort");
   return {
     category,
     tag: supportsTags(category) && names.includes(tag) ? tag : "",
     query: params.get("q") ?? "",
     archived: params.get("archived") === "1",
-    sort: params.get("sort") === "az" ? "az" : "stars",
+    sort: isSort(sort) ? sort : "stars",
   };
 }
 
@@ -60,11 +71,24 @@ export function writeFilters(filters: Filters, defaultCategory: string) {
 
 export const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 
-export function projectOrders(projects: Project[]) {
+function compareNewest(a?: string | null, b?: string | null): number {
+  const left = a ? Date.parse(a) : Number.NaN;
+  const right = b ? Date.parse(b) : Number.NaN;
+  const hasLeft = Number.isFinite(left);
+  const hasRight = Number.isFinite(right);
+  if (hasLeft && hasRight) return right - left;
+  if (hasLeft) return -1;
+  if (hasRight) return 1;
+  return 0;
+}
+
+export function projectOrders(projects: Project[]): Record<Sort, Project[]> {
   const az = projects.toSorted((a, b) => collator.compare(a.name, b.name));
-  // Stable sort preserves name order for ties, including missing counts.
+  // Stable sort preserves name order for ties, including missing counts or dates.
   const stars = az.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
-  return { az, stars };
+  const updated = az.toSorted((a, b) => compareNewest(a.last_commit_at, b.last_commit_at));
+  const added = az.toSorted((a, b) => compareNewest(a.added_at, b.added_at));
+  return { az, stars, updated, added };
 }
 
 export function filterProjects(projects: Project[], names: string[], filters: Filters) {

@@ -26,7 +26,7 @@ Vite fingerprints the JS and CSS, uses relative asset paths and copies
 `site/public/` unchanged. `dist/` and the generated catalog are disposable.
 No GitHub login, metadata fetch or deployment is required.
 
-To try **Stars** with live counts, supply `GITHUB_TOKEN` through your
+To try **Stars** and **Updated** with live GitHub metadata, supply `GITHUB_TOKEN` through your
 environment or local `.env`, then run `uv run scripts/build_site.py --github-metadata`.
 Metadata builds read the previous [published catalog](https://zed-industries.github.io/awesome-gpui/catalog.json)
 without credentials, then refresh all GitHub metadata. If a lookup fails, the previous
@@ -38,13 +38,20 @@ For directory links, only commits affecting that directory count. The dot is gre
 through 30 days, amber through six months, gray after that, and hollow for archived
 repositories.
 
-Projects without a star count sort after projects with
-a count (including zero); ties sort alphabetically.
+Build scripts also derive each project's catalog addition date (`added_at`) from
+full git history (`projects/` additions and renames, falling back to earlier
+entries in `projects.json` and `README.md`). On shallow clones without full
+history, the build emits a warning and omits `added_at`.
+
+Sort supports **Stars**, **Updated** (most recent `last_commit_at`), **Added**
+(most recent `added_at`), and **Name**. Projects without a star count or date
+sort after projects that have one (including zero stars); ties sort
+alphabetically.
 
 Use the category tabs to browse the catalog. **App tags** is available in Apps
 and All. Archived projects are hidden unless you check **Include archived**.
-Search matches project names and descriptions. Filters and sorting by stars or
-name are shareable through the URL.
+Search matches project names and descriptions. Filters and sorting by stars,
+date updated, date added, or name are shareable through the URL.
 
 Click a screenshot or cover to open the project dialog with the complete
 description and links. Press Escape or click outside to return to the same spot.

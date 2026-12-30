@@ -20,7 +20,7 @@ def url_key(url):
     return parts._replace(netloc=parts.netloc.lower(), path=parts.path.rstrip("/"))
 
 
-def load_catalog(directory=ROOT / "projects"):
+def load_projects_with_paths(directory=ROOT / "projects"):
     schema = json.loads((ROOT / "projects.schema.json").read_text(encoding="utf-8"))
     properties = schema["$defs"]["project"]["properties"]
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
@@ -28,7 +28,7 @@ def load_catalog(directory=ROOT / "projects"):
     if not paths:
         raise ValueError(f"No project JSON files found in {directory}")
 
-    projects = []
+    entries = []
     invalid_images = []
     urls = {}
     for path in paths:
@@ -64,7 +64,7 @@ def load_catalog(directory=ROOT / "projects"):
             raise ValueError(f"{path}: expected field order: {', '.join(fields)}")
 
         invalid_images.extend(image_errors(path, entry))
-        projects.append(entry)
+        entries.append((path, entry))
 
     if invalid_images:
         raise ValueError(
@@ -72,7 +72,12 @@ def load_catalog(directory=ROOT / "projects"):
             "(see CONTRIBUTING.md):\n" + "\n".join(invalid_images)
         )
     categories = properties["category"]["enum"]
-    return {"categories": categories, "projects": projects}
+    return categories, entries
+
+
+def load_catalog(directory=ROOT / "projects"):
+    categories, entries = load_projects_with_paths(directory)
+    return {"categories": categories, "projects": [entry for _, entry in entries]}
 
 
 if __name__ == "__main__":
