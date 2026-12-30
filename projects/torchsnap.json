@@ -1,0 +1,10 @@
+{
+  "name": "Torchsnap",
+  "description": "A keyboard-first launcher for macOS and Linux with sandboxed WebAssembly gadgets you can write in any language, and an owl mascot with more costumes than you have apps. Strike a key, light the way.",
+  "category": "Apps",
+  "tags": ["Productivity", "Utilities"],
+  "repo_url": "https://github.com/jakobwesthoff/torchsnap",
+  "website_url": "https://torchsnap.app/",
+  "icon": "https://raw.githubusercontent.com/jakobwesthoff/torchsnap/d3d33b2fbc3a03fd097ceb01f07ff6fe9becdad5/assets/app-icon/compiled/app-icon-1024.png",
+  "screenshot": "https://raw.githubusercontent.com/jakobwesthoff/torchsnap/f25f79bcf139a1938b4970b9c600d5c1101eadb9/assets/showcase/showcase.png"
+}
