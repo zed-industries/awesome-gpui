@@ -1,7 +1,0 @@
-{
-  "name": "atw",
-  "description": "Native Windows terminal for China A-share research with real-time quotes, K-line charts, screening, backtesting, AI multi-agent research, local SQLite history, and a 43-tool MCP server.",
-  "tags": ["AI", "Data"],
-  "homepage": "https://github.com/yaoyue123/atw",
-  "repo": "https://github.com/yaoyue123/atw"
-}

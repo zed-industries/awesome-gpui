@@ -1,0 +1,10 @@
+{
+  "name": "Vernier",
+  "description": "Native Windows and Linux terminal for China A-share research with real-time quotes, K-line charts, screening, backtesting, AI multi-agent research, local SQLite history, and a 43-tool MCP server.",
+  "category": "Apps",
+  "tags": ["AI", "Data"],
+  "repo_url": "https://github.com/yaoyue123/vernier",
+  "website_url": "https://yaoyue123.github.io/vernier/",
+  "icon": "https://raw.githubusercontent.com/yaoyue123/vernier/ee899f37ac4293560aa262fdd58a18f8c3bcbf47/crates/app/assets/vernier-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/yaoyue123/vernier/ee899f37ac4293560aa262fdd58a18f8c3bcbf47/docs/screenshots/01_dashboard_dark.png"
+}
