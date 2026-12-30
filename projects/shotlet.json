@@ -1,0 +1,10 @@
+{
+  "name": "Shotlet",
+  "description": "A fast screenshot tool that captures, annotates and records, with a searchable library.",
+  "category": "Apps",
+  "tags": ["Media", "Productivity", "Utilities"],
+  "repo_url": "https://github.com/lejylabs/shotlet",
+  "website_url": "https://shotlet.net",
+  "icon": "https://raw.githubusercontent.com/lejylabs/shotlet/75827751fd69aa8ddb8a0b7e0751c323cab5405d/book/theme/favicon.png",
+  "screenshot": "https://raw.githubusercontent.com/lejylabs/shotlet/75827751fd69aa8ddb8a0b7e0751c323cab5405d/book/src/images/capture.png"
+}
