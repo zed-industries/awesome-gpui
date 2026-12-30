@@ -1,0 +1,10 @@
+{
+  "name": "RustTake",
+  "description": "A Windows screen recorder and editor with 30-second replay, automatic zoom on clicks and local text masking for GIF and MP4 exports.",
+  "category": "Apps",
+  "tags": ["Media"],
+  "repo_url": "https://github.com/ShiroKSH/RustTake",
+  "website_url": "https://shiroksh.github.io/RustTake/",
+  "icon": "https://raw.githubusercontent.com/ShiroKSH/RustTake/b1b82b6e768289a4dd9107fb4b4c8f7e5ec2b294/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/ShiroKSH/RustTake/b1b82b6e768289a4dd9107fb4b4c8f7e5ec2b294/docs/editor.png"
+}
