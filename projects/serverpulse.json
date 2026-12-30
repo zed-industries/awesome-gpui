@@ -1,0 +1,9 @@
+{
+  "name": "ServerPulse",
+  "description": "A native SSH/Telnet client, dual-pane SFTP/FTP/FTPS file manager, agentless server and uptime monitor, Docker dashboard, and embedded IronRDP/VNC workspace built with GPUI.",
+  "category": "Apps",
+  "tags": ["Infrastructure", "Remote Access", "Terminals"],
+  "website_url": "https://3ar-soft.com/server-pulse/",
+  "icon": "https://raw.githubusercontent.com/3AR-Soft/serverpulse/d52909a38db36b931ad3fe90834bd69f10ad2b95/assets/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/3AR-Soft/serverpulse/d52909a38db36b931ad3fe90834bd69f10ad2b95/assets/01-status.png"
+}
