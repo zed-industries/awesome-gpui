@@ -1,0 +1,10 @@
+{
+  "name": "Termlet",
+  "description": "A lightweight SSH & SFTP client built with Rust and GPUI, with a CLI/MCP server for AI tools, host monitoring, Telnet, and serial.",
+  "category": "Apps",
+  "tags": ["AI", "Remote Access", "Terminals"],
+  "repo_url": "https://github.com/termlet/termlet",
+  "website_url": "https://termlet.dev/en/",
+  "icon": "https://raw.githubusercontent.com/termlet/termlet/9c2b8181a8f00e66191f4c1f722bb295a72eda52/docs/brand/web/favicon.svg",
+  "screenshot": "https://raw.githubusercontent.com/termlet/termlet/9c2b8181a8f00e66191f4c1f722bb295a72eda52/docs/images/home-en.webp"
+}
