@@ -1,0 +1,9 @@
+{
+  "name": "Tunrook",
+  "description": "A macOS menu bar client for WireGuard, OpenVPN, IPsec/IKEv2 and OpenConnect, built with Rust, GPUI and AppKit.",
+  "category": "Apps",
+  "tags": ["Remote Access", "Utilities"],
+  "repo_url": "https://github.com/mikolajjucha/tunrook",
+  "icon": "https://raw.githubusercontent.com/mikolajjucha/tunrook/cd7f91fdf4c6ccaeb58e2f0c84ba5119e615f640/assets/rook.png",
+  "screenshot": "https://raw.githubusercontent.com/mikolajjucha/tunrook/cd7f91fdf4c6ccaeb58e2f0c84ba5119e615f640/docs/images/tunrook.png"
+}
