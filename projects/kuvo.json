@@ -1,0 +1,10 @@
+{
+  "name": "Kuvo",
+  "description": "One app for all your coding agents on all your computers. Bots hand work to Claude Code, Codex and others, check it, and ask you when something is yours to decide. For Mac, Windows and Linux.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "repo_url": "https://github.com/serhatandic/kuvo",
+  "website_url": "https://www.kuvo.run/",
+  "icon": "https://raw.githubusercontent.com/serhatandic/kuvo/6a3cd1e8a23722bb6d91c469b21c104cd2203507/docs/images/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/serhatandic/kuvo/6a3cd1e8a23722bb6d91c469b21c104cd2203507/docs/images/screenshot-dark.webp"
+}
