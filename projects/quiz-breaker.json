@@ -1,0 +1,9 @@
+{
+  "name": "QuizBreaker",
+  "description": "Real-time AI quiz solver via screen capture or webcam.",
+  "category": "Apps",
+  "tags": ["AI", "Utilities"],
+  "repo_url": "https://github.com/shiyanalex/quiz-breaker",
+  "icon": "https://raw.githubusercontent.com/shiyanalex/quiz-breaker/e17e5cfc9bf5447fdf72d85328ef20c101283378/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/shiyanalex/quiz-breaker/e17e5cfc9bf5447fdf72d85328ef20c101283378/assets/screenshot.png"
+}
