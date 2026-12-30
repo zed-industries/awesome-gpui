@@ -1,0 +1,10 @@
+{
+  "name": "Samrr",
+  "description": "Manage the achievements and statistics of your Steam games, on Windows, Linux and macOS.",
+  "category": "Apps",
+  "tags": ["Gaming", "Utilities"],
+  "repo_url": "https://github.com/eoussama/samrr",
+  "website_url": "https://samrr.ouss.es/",
+  "icon": "https://raw.githubusercontent.com/eoussama/samrr/ce76e98c8b8e5decbd7eb1df6fa22725077f9355/assets/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/eoussama/samrr/ce76e98c8b8e5decbd7eb1df6fa22725077f9355/assets/screenshots/dark.webp"
+}
