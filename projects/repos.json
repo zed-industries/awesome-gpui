@@ -1,0 +1,9 @@
+{
+  "name": "Repos",
+  "description": "A fast desktop Git client for macOS and Windows, built for very large repositories and diffs, with a commit graph, line-level staging, side-by-side conflict resolution, and a command palette.",
+  "category": "Apps",
+  "tags": ["Version Control"],
+  "website_url": "https://repos-app.com/",
+  "icon": "https://raw.githubusercontent.com/ajhsu/repos/5393643fd9d56a38b275f87d72e9150ba7725677/public/assets/icon.svg",
+  "screenshot": "https://raw.githubusercontent.com/ajhsu/repos/5393643fd9d56a38b275f87d72e9150ba7725677/assets/repos-aurora-light.webp"
+}
