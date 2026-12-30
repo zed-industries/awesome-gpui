@@ -1,0 +1,9 @@
+{
+  "name": "GFiles",
+  "description": "A file manager for Windows with the layout of Files and Glint's engine: tabs with up to six panes, previews and tags, SFTP and cloud connections, encrypted folders, file conversion, and extensions.",
+  "category": "Apps",
+  "tags": ["Files"],
+  "repo_url": "https://github.com/Musiker15/GFiles",
+  "icon": "https://raw.githubusercontent.com/Musiker15/GFiles/dda9b1ee763d3903936635a61dca4ddf46772c44/assets/logo/GFiles-256.png",
+  "screenshot": "https://raw.githubusercontent.com/Musiker15/GFiles/dda9b1ee763d3903936635a61dca4ddf46772c44/screenshots/hero.png"
+}
