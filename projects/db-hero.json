@@ -1,0 +1,9 @@
+{
+  "name": "DB Hero",
+  "description": "A native database client for Windows, Linux, and macOS that keeps all connections in one window and gives each SQL console its own session.",
+  "category": "Apps",
+  "tags": ["Data"],
+  "repo_url": "https://github.com/dvislobokov/dbhero",
+  "icon": "https://raw.githubusercontent.com/dvislobokov/dbhero/09780b0a5a5f1d9d08742aa0f22163ad093b1326/assets/app/title.png",
+  "screenshot": "https://raw.githubusercontent.com/dvislobokov/dbhero/09780b0a5a5f1d9d08742aa0f22163ad093b1326/docs/screenshots/workspace.png"
+}
