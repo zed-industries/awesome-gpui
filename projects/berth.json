@@ -1,0 +1,9 @@
+{
+  "name": "Berth",
+  "description": "A desktop app for Podman containers, grouped by project, on your box and others over SSH.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Infrastructure"],
+  "repo_url": "https://github.com/Pattinam/berth",
+  "icon": "https://raw.githubusercontent.com/Pattinam/berth/eb20c3b84b2bbaf6dfd0aef5826ed0c53542b0e5/assets/desktop/berth.svg",
+  "screenshot": "https://raw.githubusercontent.com/Pattinam/berth/85a1fc13e08c4772613b4ff52b0818e55c448d3e/design/projects.png"
+}
