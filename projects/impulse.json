@@ -1,0 +1,9 @@
+{
+  "name": "Impulse",
+  "description": "A trainer launcher for your games on Windows and Linux. Trainers, Cheat Engine tables, maps and an overlay in one lightweight app, with control from your phone.",
+  "category": "Apps",
+  "tags": ["Gaming"],
+  "repo_url": "https://github.com/tweak-for-me/impulse",
+  "icon": "https://raw.githubusercontent.com/tweak-for-me/impulse/bc95a9ac7b983f28738357e10ed4b33d24f00ecb/.github/media/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/tweak-for-me/impulse/bc95a9ac7b983f28738357e10ed4b33d24f00ecb/.github/media/desktop.webp"
+}
