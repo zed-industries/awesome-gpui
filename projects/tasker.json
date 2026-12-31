@@ -1,0 +1,9 @@
+{
+  "name": "Tasker",
+  "description": "A native task manager for Windows, Linux, and macOS to inspect processes, resource usage, services, and system logs in one window.",
+  "category": "Apps",
+  "tags": ["Utilities"],
+  "repo_url": "https://github.com/dvislobokov/tasker",
+  "icon": "https://raw.githubusercontent.com/dvislobokov/tasker/fcf6b1aaef5e1bca16c08d8f0fbd6aa7147da28e/assets/apps/tasker.png",
+  "screenshot": "https://raw.githubusercontent.com/dvislobokov/tasker/fcf6b1aaef5e1bca16c08d8f0fbd6aa7147da28e/docs/screenshots/processes.png"
+}
