@@ -1,6 +1,6 @@
 {
   "name": "RuxtUI",
-  "description": "A UI component library in the style of shadcn/ui, with light and dark themes, keyboard navigation, and live previews in the browser.",
+  "description": "A UI component library with light and dark themes, keyboard navigation, and live previews in the browser.",
   "category": "Libraries",
   "repo_url": "https://github.com/RuxtUI/ruxtui-core",
   "website_url": "https://ruxtui.com/",
