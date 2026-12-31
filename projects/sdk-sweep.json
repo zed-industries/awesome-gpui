@@ -1,0 +1,9 @@
+{
+  "name": "SDK Sweep",
+  "description": "Finds the SDKs, package caches and project dependencies your development tools leave behind, and cleans what you choose.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Files", "Utilities"],
+  "repo_url": "https://github.com/alifmufthi91/sdk-sweep",
+  "icon": "https://raw.githubusercontent.com/alifmufthi91/sdk-sweep/91c5f7185d483af941340a913976e41464e7f4da/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/alifmufthi91/sdk-sweep/91c5f7185d483af941340a913976e41464e7f4da/docs/screenshots/browse.png"
+}
