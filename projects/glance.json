@@ -1,0 +1,9 @@
+{
+  "name": "Glance",
+  "description": "A fast Git client for Windows, built for large repositories, with a commit graph, line staging, interactive rebase, a merge editor, worktree tabs, Git LFS, and GitHub and GitLab reviews.",
+  "category": "Apps",
+  "tags": ["Developer Tools", "Version Control"],
+  "website_url": "https://github.com/onmcore/glance-releases",
+  "icon": "https://raw.githubusercontent.com/onmcore/glance-releases/c5ad4356506e1a1d33c2f98c7dc53bc06a4676b1/docs/assets/glance-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/onmcore/glance-releases/c5ad4356506e1a1d33c2f98c7dc53bc06a4676b1/docs/manual/img/en/home.png"
+}
