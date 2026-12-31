@@ -1,0 +1,10 @@
+{
+  "name": "DeskPulse",
+  "description": "A native mail and calendar app for Windows. Works with Exchange, iCloud, Gmail and any IMAP mailbox.",
+  "category": "Apps",
+  "tags": ["Communication", "Productivity"],
+  "repo_url": "https://github.com/TrolloPassi/deskpulse-windows",
+  "website_url": "https://deskpulse.passitech.de/",
+  "icon": "https://raw.githubusercontent.com/TrolloPassi/deskpulse-windows/85254e9116cc94e1a11a480ad6d21d00e62e8742/docs/bilder/logo.png",
+  "screenshot": "https://raw.githubusercontent.com/TrolloPassi/deskpulse-windows/85254e9116cc94e1a11a480ad6d21d00e62e8742/docs/bilder/mail.png"
+}
