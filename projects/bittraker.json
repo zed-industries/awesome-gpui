@@ -1,0 +1,9 @@
+{
+  "name": "Bittraker",
+  "description": "Shows what you still need for 100% in Elden Ring, Dark Souls, Baldur's Gate 3, Cyberpunk 2077 and Abiotic Factor, right on the in-game map. It reads your save, so there's no checklist to tick by hand.",
+  "category": "Apps",
+  "tags": ["Gaming"],
+  "repo_url": "https://github.com/madebybit/bittraker",
+  "icon": "https://raw.githubusercontent.com/madebybit/bittraker/aa4c37b78008b5ccb74c9628a3347284ac907db3/docs/img/icone.png",
+  "screenshot": "https://raw.githubusercontent.com/madebybit/bittraker/aa4c37b78008b5ccb74c9628a3347284ac907db3/docs/img/en/janela-gpui.png"
+}
