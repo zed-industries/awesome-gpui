@@ -1,0 +1,9 @@
+{
+  "name": "ViewRS",
+  "description": "Fast, minimalist GPU-accelerated cross-platform image viewer with 24 RAW previews, SVG/JXL/AVIF, native OCR, EXIF/GPS/AI metadata, light editing, batch convert, and print preview.",
+  "category": "Apps",
+  "tags": ["Media", "Utilities"],
+  "repo_url": "https://github.com/pandaJS404/ViewRS",
+  "icon": "https://raw.githubusercontent.com/pandaJS404/ViewRS/d66696c9f223dd460e39abf9478a9ec261289352/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/pandaJS404/ViewRS/d66696c9f223dd460e39abf9478a9ec261289352/docs/images/screenshot-dark.webp"
+}
