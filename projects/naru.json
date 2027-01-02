@@ -1,0 +1,9 @@
+{
+  "name": "Naru",
+  "description": "A lightweight remote access app for Windows with SSH, SFTP, FTP, S3, Remote Desktop, VNC, Telnet and serial sessions in tabs and split views, plus tmux sessions and Docker or Podman containers over SSH.",
+  "category": "Apps",
+  "tags": ["Files", "Remote Access", "Terminals"],
+  "website_url": "https://onmcore.github.io/naru-releases/",
+  "icon": "https://raw.githubusercontent.com/onmcore/naru-releases/8796afe71959d97cdb0a245e15094e4451f0b5a3/docs/assets/naru-icon.png",
+  "screenshot": "https://raw.githubusercontent.com/onmcore/naru-releases/5fa89149774c21a811b54fd21ddc064fc6cd5561/docs/assets/naru-hero.png"
+}
