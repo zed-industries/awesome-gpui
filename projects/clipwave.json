@@ -1,0 +1,8 @@
+{
+  "name": "ClipWave",
+  "description": "A native GPUI desktop app for clipping Twitch, Kick and YouTube streams, downloading clips and editing them in Studio.",
+  "category": "Apps",
+  "tags": ["Gaming", "Media", "Utilities"],
+  "website_url": "https://clipwave.site/",
+  "icon": "https://raw.githubusercontent.com/clipwaveapp/clipwave-releases/fbf02921bcf122b438664db222d7899769ea6ce9/assets/logo.png"
+}
