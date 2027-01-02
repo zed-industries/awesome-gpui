@@ -1,0 +1,9 @@
+{
+  "name": "Routey",
+  "description": "Run AI models for chat, images, video and voice on your own computers. Routey sets them up, manages all your machines from one app, and can use a friend's GPU over an encrypted connection. Free, for Windows, macOS and Linux.",
+  "category": "Apps",
+  "tags": ["AI", "Developer Tools"],
+  "website_url": "https://routey.cc/",
+  "icon": "https://raw.githubusercontent.com/Kwarkly/routey/b7ab3c40f9a653f94a9809f0b04b94bcf0d49cf6/assets/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/Kwarkly/routey/b7ab3c40f9a653f94a9809f0b04b94bcf0d49cf6/assets/routey.png"
+}
