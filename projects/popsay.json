@@ -1,0 +1,8 @@
+{
+  "name": "PopSay",
+  "description": "Offline dictation for Apple silicon Macs that supports mixed Chinese and English speech and uses text in the active window to help spell project names.",
+  "category": "Apps",
+  "tags": ["Audio", "Productivity", "Writing"],
+  "repo_url": "https://github.com/GCWing/PopSay",
+  "icon": "https://raw.githubusercontent.com/GCWing/PopSay/1027479415217ba2a6ea073b7f5121411532d473/design/brand/PopSay-AppIcon.png"
+}
